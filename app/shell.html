@@ -282,7 +282,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.2.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
+  const VERSION = "1.3.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
   const STORAGE_KEY = "baurbug_v1";
   const MAX_TOUCH_VOICES = 4;
   const REST_TIMEOUT_MS = 45000;
@@ -1214,6 +1214,18 @@
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.ibo);
   }
 
+  // A thing can be lit one bit at a time, or along with something else
+  function partAmount(tn, sm) {
+    let a = tn.amount;
+    if (tn.partLit) for (const g of sm.groupChain || []) if (tn.partLit.has(g.name)) return Math.max(a, smoothstep(0, 0.8, playClock - tn.partLit.get(g.name)));
+    if (tn.def.litWith) { const o = storyNodeById.get(tn.def.litWith); if (o) a = Math.max(a, o.amount); }
+    return a;
+  }
+  function partPulse(tn, sm) {
+    if (!tn.partTouched) return 0;
+    for (const g of sm.groupChain || []) if (g === tn.partTouched.g) return Math.max(0, 0.8 - (playClock - tn.partTouched.at) * 0.7);
+    return 0;
+  }
   const NO_BRUSH = new Float32Array(56);
   const whereabouts = new Map();
   function lookUp(prog, name, how) {
@@ -1225,7 +1237,22 @@
   const uniformAt = (prog, name) => lookUp(prog, name, () => gl.getUniformLocation(prog, name));
   const attribAt = (prog, name) => lookUp(prog, name, () => gl.getAttribLocation(prog, name));
 
+  // Is any of it in front of us? If not, there's no need to draw it
+  function inView(m, vp, model) {
+    if (!m.bounds) return true;
+    const M = mat4Mul(vp, model), pad = m.batches ? 0.8 : 0.02, a = m.bounds.min, b = m.bounds.max;
+    let out = 63;
+    for (let i = 0; i < 8; i++) {
+      const x = i & 1 ? b[0] + pad : a[0] - pad, y = i & 2 ? b[1] + pad : a[1] - pad, z = i & 4 ? b[2] + pad : a[2] - pad;
+      const X = M[0] * x + M[4] * y + M[8] * z + M[12], Y = M[1] * x + M[5] * y + M[9] * z + M[13], Z = M[2] * x + M[6] * y + M[10] * z + M[14], W = M[3] * x + M[7] * y + M[11] * z + M[15];
+      out &= (X < -W ? 1 : 0) | (X > W ? 2 : 0) | (Y < -W ? 4 : 0) | (Y > W ? 8 : 0) | (Z < -W ? 16 : 0) | (Z > W ? 32 : 0);
+      if (!out) return true;
+    }
+    return false;
+  }
+
   function drawGpuMesh(m, vp, modelMat, uniforms) {
+    if (!inView(m, vp, modelMat)) return;
     const isInst = !!(m.batches && m.batches.length);
     const prog = isInst ? progInst : progStatic;
     gl.useProgram(prog);
@@ -1533,7 +1560,10 @@
     const staticAcc = makeMeshAccum();
     let hasStatic = false;
     for (const p of parts) {
-      if (p.type === "group") {
+      if (p.type === "group" && p.fixed) { // never moves by itself, so it can be drawn along with everything else
+        const bake = (list, mat) => { for (const q of list) { const m = mat4Mul(mat, mat4Compose(q.pos, q.rot, q.scale)); if (q.type === "group") bake(q.children || [], m); else { const g = buildPrimitiveGeom(q); if (g) { pushTriMesh(staticAcc, g.v, g.n, g.idx, hexToRgb(q.color), q.emissive || 0, m); hasStatic = true; } } } };
+        bake(p.children || [], mat4Mul(parentMat, mat4Compose(p.pos, p.rot, p.scale)));
+      } else if (p.type === "group") {
         const gLocal = mat4Compose(p.pos, p.rot, p.scale);
         const gSub = [];
         const entry = {
@@ -1945,6 +1975,8 @@
     const dur = Math.max(0.1, act.dur || 2.0);
     const t = smoothstep(0, dur, elapsed);
     const targets = (act.byThing && act.byThing[tn.id]) || act.targets || [];
+    if (act.also && !act.byThing) for (const id of Object.keys(act.also)) { const o = storyNodeById.get(id); if (o) pose(o, { dur: act.dur, targets: act.also[id], hop: act.hop }, elapsed); }
+    const u = clamp(elapsed / dur, 0, 1), hop = act.hop ? Math.abs(Math.sin(u * Math.PI * act.hop)) * 0.055 : 0;
     for (const trg of targets) {
       if (trg.part == null) {
         if (typeof trg.idleScale === "number") tn.idleScale = lerp(tn.idleScale, trg.idleScale, t);
@@ -1959,7 +1991,7 @@
         const grp = tn.namedGroups.get(trg.part);
         if (grp) {
           if (trg.pos) {
-            grp.curPos = [lerp(grp.curPos[0], trg.pos[0], t), lerp(grp.curPos[1], trg.pos[1], t), lerp(grp.curPos[2], trg.pos[2], t)];
+            grp.curPos = [lerp(grp.curPos[0], trg.pos[0], t), lerp(grp.curPos[1], trg.pos[1], t) + hop, lerp(grp.curPos[2], trg.pos[2], t)];
           }
           if (trg.rot) {
             grp.curRot = [lerp(grp.curRot[0], trg.rot[0], t), lerp(grp.curRot[1], trg.rot[1], t), lerp(grp.curRot[2], trg.rot[2], t)];
@@ -2079,8 +2111,47 @@
     for (const tn of storyNodes) if (tn.dabs) tn.dabs.forEach((d, i) => { const k = smoothstep(0, 0.7, playClock - d.born); tn.brush.set([d.x, d.y, d.z, d.r * k], i * 4); });
   }
   // Returns true if the finger was for this, and not for turning the place round
+  // Which named bit of a thing is under the finger, near enough
+  function partAt(tn, x, y, names, reach) {
+    for (const d of [0, 8, 16, reach]) for (let k = 0; k < (d ? 10 : 1); k++) {
+      const ray = rayAt(x + Math.cos(k * Math.PI / 5) * d, y + Math.sin(k * Math.PI / 5) * d);
+      let best = null, bt = Infinity;
+      for (const sm of tn.subMeshes) {
+        const g = (sm.groupChain || []).find(q => names.includes(q.name));
+        if (!g) continue;
+        const t = rayHit({ visible: true, subMeshes: [sm] }, ray);
+        if (t < bt) { bt = t; best = g.name; }
+      }
+      if (best) return best;
+    }
+    return null;
+  }
+  function whereIs(tn, name) { // the middle of a named bit, in the world
+    const g = tn.namedGroups.get(name), sm = tn.subMeshes.find(q => (q.groupChain || []).includes(g) && q.lastModel);
+    if (!sm) return transformPoint(tn.lastMat || mat4Identity(), g.curPos);
+    const b = sm.mesh.bounds;
+    return transformPoint(sm.lastModel, [0, 1, 2].map(i => (b.min[i] + b.max[i]) / 2)).slice(0, 3);
+  }
+  const unlitParts = () => gate.w.parts.filter(n => !(gate.tn.partLit && gate.tn.partLit.has(n)));
+  // The ones a finger can get to. If a phone's too thin to show the last few, they follow the others by themselves
+  function reachable() {
+    return unlitParts().filter(n => { const q = projectToCss(currentVP, whereIs(gate.tn, n), cssWidth, cssHeight); return q && q.x > 8 && q.x < cssWidth - 8 && q.y > 56 && q.y < cssHeight - 10; });
+  }
+  function lightPart(tn, name) {
+    if (!tn.partLit) tn.partLit = new Map();
+    tn.partLit.set(name, playClock);
+    playTouchTone("soft", null, isAnyoneSpeaking(getStoryPosition() || 0));
+  }
+  function eachAt(x, y) {
+    const left = unlitParts(), name = partAt(gate.tn, x, y, left, 22);
+    if (!name) return false;
+    lightPart(gate.tn, name);
+    if (!reachable().length) { for (const n of unlitParts()) gate.tn.partLit.set(n, playClock + 0.25); const ln = gate.ln, tn = gate.tn; tn.allTogether = true; colourIn(tn, null); gateDone(ln, true); painting = false; }
+    return true;
+  }
   function gateDown(x, y) {
     if (!gate || !gate.tn) return false;
+    if (gate.w.type === "each") { painting = eachAt(x, y); return painting; }
     if (gate.w.type === "carry") {
       let best = null, bd = 58;
       for (const p of pieces) if (p.ln === gate.ln && p.state === "loose" && p.pos) {
@@ -2108,7 +2179,7 @@
       if (h && p.moved && Math.hypot(h.x - x, h.y - (y - 14)) < 34) { carrying = null; sendHome(p); }
       return true;
     }
-    if (painting && gate) { gatePaint(x, y); return true; }
+    if (painting && gate) { if (gate.w.type === "each") eachAt(x, y); else if (gate.w.type === "paint") gatePaint(x, y); return true; }
     return painting;
   }
   function gateUp() {
@@ -2144,6 +2215,7 @@
   function gateHelp() {
     if (!gate || !gate.tn) return false;
     if (gate.w.type === "carry") { const p = pieces.find(q => q.ln === gate.ln && q.state === "loose"); if (p) sendHome(p); return true; }
+    if (gate.w.type === "each") { const left = reachable(); if (left.length) lightPart(gate.tn, left[0]); if (left.length > 1) return true; for (const n of unlitParts()) lightPart(gate.tn, n); }
     if (gate.w.type !== "touch" || gate.ln.what === "do") { const ln = gate.ln; colourIn(gate.tn, null); gateDone(ln, true); return true; }
     return false;
   }
@@ -2151,12 +2223,15 @@
   function showHint() {
     const el = document.getElementById("hint");
     let at = null;
-    if (holding && gate && gate.tn && holdSec > (gate.w.type === "find" ? 9 : HINT_SEC) && !carrying && !painting) {
+    if (holding && gate && gate.tn && holdSec > (gate.w.quiet ? 16 : gate.w.type === "find" ? 9 : HINT_SEC) && !carrying && !painting) {
       const t = playClock, s = gate.tn;
       if (gate.w.type === "carry") {
         const p = pieces.find(q => q.ln === gate.ln && q.state === "loose" && q.pos);
         const a = p && projectToCss(currentVP, p.pos, cssWidth, cssHeight), b = p && projectToCss(currentVP, homeOf(p), cssWidth, cssHeight);
         if (a && b) { const c = (t % 3.2) / 3.2, k = smoothstep(0.15, 0.75, c); at = [lerp(a.x, b.x, k), lerp(a.y, b.y, k), c < 0.9 ? 1 : 0]; }
+      } else if (gate.w.type === "each") {
+        const n = reachable()[0], q = n && projectToCss(currentVP, whereIs(s, n), cssWidth, cssHeight);
+        if (q) at = [q.x, q.y, 1];
       } else if (gate.w.type === "find") {
         const name = gate.w.parts.find(n => !(gate.ln.found || []).includes(n)), g = s.namedGroups.get(name);
         const q = g && projectToCss(currentVP, transformPoint(s.lastMat || mat4Identity(), g.curPos), cssWidth, cssHeight);
@@ -2446,6 +2521,8 @@
     }
 
     if (tn.state === "coloured" || tn.state === "colouring" || tn.state === "dimmed") {
+      const crowd = tn.def.crowd && lastTap && partAt(tn, lastTap[0], lastTap[1], tn.def.crowd, 14);
+      if (crowd) { tn.partTouched = { g: tn.namedGroups.get(crowd), at: playClock }; playTouchTone("soft", null, speaking); return true; }
       tn.touchAnimDur = (tn.def.touch && tn.def.touch.dur) || 1.1;
       tn.touchAnimTimer = tn.touchAnimDur;
       tn.pulseTimer = 0.7;
@@ -2469,7 +2546,9 @@
     return false;
   }
 
+  let lastTap = null;
   function handleStoryTap(cssX, cssY) {
+    lastTap = [cssX, cssY];
     if (gateTap(cssX, cssY)) return;
     // M12: the invited thing wins if the finger lands on it, or within 28 CSS px of its outline.
     const at = (dx, dy) => rayAt(cssX + dx, cssY + dy);
@@ -2684,7 +2763,9 @@
       if (!activeStory.voice && audioPlaying && !holding) {
         storyClockSec = Math.min(activeStory.length, storyClockSec + dt);
       }
-      const pos = getStoryPosition();
+      let pos = getStoryPosition();
+      // a moment that's being waited for comes before whatever's next, even if the voice ran on a bit
+      if (waits() && gate && gate.ln.done == null && pos > gate.ln.until && pos < gate.ln.until + 1.5) pos = Math.min(pos, gate.ln.until + 0.12);
       const jumped = Math.abs(pos - lastStoryPosSeen) > 3.0;
       lastStoryPosSeen = pos;
       if (audioPlaying) playClock += dt;
@@ -2917,12 +2998,12 @@
         sm.lastModel = model;
         drawGpuMesh(sm.mesh, vp, model, {
           ...baseUniforms,
-          colorAmount: tn.amount,
+          colorAmount: partAmount(tn, sm),
           spreadOrigin: tn.spreadOrigin,
           spreadRadius: tn.spreadRadius,
-          inviteGlow: tn.inviteGlow * (tn.def.glow ?? 1),
+          inviteGlow: (gate && gate.tn === tn && gate.w.quiet && holdSec < 12 ? 0 : 1) * tn.inviteGlow * (tn.def.glow ?? 1),
           dimFactor: tn.dimFactor * (tn.idleLight || 1),
-          pulse: Math.max(tn.pulseTimer, tn.ask || 0),
+          pulse: Math.max(tn.pulseTimer, tn.ask || 0, partPulse(tn, sm)),
           brush: tn.brush,
           ripple: tn.rippleTimer,
           keepsake: tn.keepsakeActive
@@ -3151,6 +3232,7 @@
       const css = q => projectToCss(currentVP, q, cssWidth, cssHeight);
       let at = null;
       if (gate && gate.tn && gate.w.type === "carry") at = pieces.filter(p => p.ln === gate.ln && p.state === "loose" && p.pos).map(p => { const a = css(p.pos), b = css(p.home); return a && b ? { x: a.x, y: a.y, hx: b.x, hy: b.y } : null; }).filter(Boolean);
+      if (gate && gate.tn && gate.w.type === "each") at = reachable().map(n => css(whereIs(gate.tn, n))).filter(Boolean).map(q => ({ x: q.x, y: q.y }));
       if (gate && gate.tn && gate.w.type === "find") at = gate.w.parts.filter(n => !(gate.ln.found || []).includes(n)).map(n => { const g = gate.tn.namedGroups.get(n), c = transformPoint(gate.tn.lastMat || mat4Identity(), g.curPos); return css([c[0], c[1] + 0.1, c[2]]); }).filter(Boolean).map(q => ({ x: q.x, y: q.y }));
       return { holding, dozing, for: gate ? gate.ln.thing : null, how: gate ? gate.w.type : null, at };
     }

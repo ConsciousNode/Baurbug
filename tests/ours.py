@@ -5,16 +5,17 @@ import sys,io,os,json
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import numpy as np
-html,story=os.path.abspath(sys.argv[1]),sys.argv[2];J=json.load(open(os.path.join(os.path.dirname(html),'audio',story+'.json')));bad=[];PLAY=json.load(open(os.path.join(os.path.dirname(html),'scenes',story+'.json'))).get('play',{})
+html,story=os.path.abspath(sys.argv[1]),sys.argv[2];J=json.load(open(os.path.join(os.path.dirname(html),'audio',story+'.json')));bad=[];SC=json.load(open(os.path.join(os.path.dirname(html),'scenes',story+'.json')));WU=SC.get('waitsUntil',1e9);PLAY=json.load(open(os.path.join(os.path.dirname(html),'scenes',story+'.json'))).get('play',{})
 lin=lambda a:np.where(a<=.04045,a/12.92,((a+.055)/1.055)**2.4)
 def lum(b):return lin(np.asarray(Image.open(io.BytesIO(b)).convert('RGB'))/255.)@[.2126,.7152,.0722]
 def say(n,ok,m):
     print(('ok    ' if ok else 'BROKEN'),n,m);ok or bad.append(n)
 COUNT="""()=>{const P=WebGL2RenderingContext.prototype;window.__n={now:[0,0,0],last:[0,0,0]};const add=(c,i)=>{const t=c/3*i,n=window.__n.now;n[0]++;n[1]+=t;n[2]=Math.max(n[2],t)};
 const a=P.drawElements,b=P.drawElementsInstanced,c=P.clear;P.drawElements=function(m,n,...r){add(n,1);return a.call(this,m,n,...r)};P.drawElementsInstanced=function(m,n,t,o,i){add(n,i);return b.call(this,m,n,t,o,i)};P.clear=function(x){window.__n.last=window.__n.now;window.__n.now=[0,0,0];return c.call(this,x)}}"""
+PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps([q for q in ['kevin-counts-sheep'] if q!=story])+",settings:{}}))}catch(_){}}"
 with sync_playwright() as p:
     B=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required']);cx=B.new_context(viewport=dict(width=390,height=844),has_touch=True)
-    cx.add_init_script('('+COUNT+')()');pg=cx.new_page();log=[];net=[];pg.on('pageerror',lambda e:log.append(str(e)));pg.on('console',lambda m:m.type in('error','warning') and 'GL Driver' not in m.text and log.append(m.text));pg.on('request',lambda q:q.url.startswith(('blob:','data:','file:')) or net.append(q.url))
+    cx.add_init_script('('+PRE+')()');cx.add_init_script('('+COUNT+')()');pg=cx.new_page();log=[];net=[];pg.on('pageerror',lambda e:log.append(str(e)));pg.on('console',lambda m:m.type in('error','warning') and 'GL Driver' not in m.text and log.append(m.text));pg.on('request',lambda q:q.url.startswith(('blob:','data:','file:')) or net.append(q.url))
     E=pg.evaluate;seek=lambda t,w=500:(E("t=>{const v=document.getElementById('voice');v.pause();v.currentTime=t;}",t),pg.wait_for_timeout(w),E("()=>document.getElementById('resume-audio').classList.remove('visible')"))
     def enter():
         pg.wait_for_timeout(900);w=[q for q in E("()=>window.baurbug.world()") if q['story']==story][0];pg.mouse.click(w['x'],w['y']);pg.wait_for_timeout(900)
@@ -23,7 +24,7 @@ with sync_playwright() as p:
     # touch everything, where it says it is
     miss=[];worst=[0,0,0];firsts={}
     for l in J['lines']:
-        if l.get('what')!='colour' or PLAY.get(str(l['n']),{'type':'touch'}) in(False,) or PLAY.get(str(l['n']),{}).get('type','touch')!='touch':continue   # rubbing, finding and carrying are in play.py
+        if l.get('what')!='colour' or l['at']>=WU or PLAY.get(str(l['n']),{'type':'touch'}) in(False,) or PLAY.get(str(l['n']),{}).get('type','touch')!='touch':continue   # rubbing, finding and carrying are in play.py
         seek(l['at']+.9,900);t=th(l['thing'])
         if t['x'] is None or not(0<=t['x']<=390 and 0<=t['y']<=844):miss.append((l['thing'],'not on screen'));continue
         if t['state']=='coloured':firsts[l['thing']]='already';continue

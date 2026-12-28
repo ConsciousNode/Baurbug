@@ -25,7 +25,8 @@ def kevin():
     for s in(-1,1):
         body+=[cone(.095,.05,.2,(s*.13,.13,0),SKIN,seg=10),ball((.05,.045,.06),(s*.13-.035,.035,.02),BONE,seg=9),ball((.05,.045,.06),(s*.13+.035,.035,.02),BONE,seg=9)]
     for i,(x,y) in enumerate(((-.14,.42),(.12,.36),(-.1,.56),(.17,.52),(-.19,.3),(.07,.68),(.2,.4),(-.06,.33))):
-        zz=math.sqrt(max(.004,.305**2-x*x))*(1 if y<.55 else .82);body.append(ball(.011,(x,y,zz),SKIN2,seg=5))
+        prof=((0,.01),(.03,.17),(.13,.275),(.27,.315),(.42,.29),(.55,.215),(.63,.135));h=y-.17
+        r=next(a[1]+(b[1]-a[1])*(h-a[0])/(b[0]-a[0]) for a,b in zip(prof,prof[1:]) if h<=b[0]);body.append(ball(.011,(x,y,math.sqrt(max(0,r*r-x*x))-.003),SKIN2,seg=5))
     head=[ball((.225,.215,.27),(0,0,0),GREEN,seg=20),                                                   # the front of him
           ball((.232,.222,.2),(0,-.004,-.075),GREEN2,seg=18),                                              # the scaly bit
           cone(.045,.17,.2,(0,.03,.27),GREEN,seg=16,rot=(1.571,0,0)),cone(.03,.14,.17,(0,-.075,.235),GREEN,seg=14,rot=(1.72,0,0)),

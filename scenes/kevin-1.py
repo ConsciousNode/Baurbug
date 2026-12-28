@@ -146,4 +146,4 @@ CAM=[K(0,0,(0,1.75,8.3),(0,1.45,0),47),K(8,20,(-.14,1.6,7.9),(-.14,1.4,0),46),
  K(257.,9.,(.2,10.2,-1.5),(-.1,2.2,-15.5),56),K(282.,8.,(.55,4.0,-7.9),(.6,3.5,-14),53),K(303.,7.,(.6,4.3,-8.),(.35,5.0,-15),56),
  K(319.5,6.5,(-1.2,3.2,-7.6),(-7.5,9.5,-5.),54),K(325.,8.5,(-.16,1.9,-6.9),(-.1,1.62,-1),46),K(342.,9.,(-.42,1.72,-4.5),(-.4,1.5,-1),44),K(357.,9.,(-.1,1.95,-7.2),(-.05,1.7,-1),46),
  K(379.,9.,(-.2,1.6,-4.9),(-.2,1.38,-1),42)]
-out(dict(format='scene-format/1',sky='#15121c',fog=dict(color='#191522',near=22.,far=60.),light=dict(dir=[-.35,.8,.5],color='#e8c46a',ambient='#4a4152'),camera=dict(keyframes=CAM),things=T,actions=AC,cues=CU,waitsUntil=280,play=PLAY,scenery=scenery,keepsakes={}),os.path.join(os.path.dirname(os.path.abspath(__file__)),'kevin-counts-sheep.json'))
+if __name__=="__main__":out(dict(format='scene-format/1',sky='#15121c',fog=dict(color='#191522',near=22.,far=60.),light=dict(dir=[-.35,.8,.5],color='#e8c46a',ambient='#4a4152'),camera=dict(keyframes=CAM),things=T,actions=AC,cues=CU,waitsUntil=280,play=PLAY,scenery=scenery,keepsakes={}),os.path.join(os.path.dirname(os.path.abspath(__file__)),'kevin-counts-sheep.json'))

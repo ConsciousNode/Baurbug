@@ -3,10 +3,11 @@
 import sys,io,os,json,math
 from playwright.sync_api import sync_playwright
 from PIL import Image
-html,story=os.path.abspath(sys.argv[1]),sys.argv[2];to=sys.argv[3] if len(sys.argv)>3 else None
+html,story=os.path.abspath(sys.argv[1]),sys.argv[2];to=next((q for q in sys.argv[3:] if not q.startswith('--')),None)
 S=json.load(open(f'{os.path.dirname(html)}/scenes/{story}.json'));PLAY=S.get('play',{});shots=[];bad=[]
+PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps([q for q in ['kevin-counts-sheep'] if q!=story])+",settings:{}}))}catch(_){}}"
 with sync_playwright() as p:
-    B=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required']);pg=B.new_page(viewport=dict(width=390,height=844));log=[];pg.on('pageerror',lambda e:log.append(str(e)))
+    B=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required']);pg=B.new_page(viewport=dict(width=390,height=844));pg.add_init_script('('+PRE+')()');log=[];pg.on('pageerror',lambda e:log.append(str(e)))
     E=pg.evaluate;st=lambda:E("()=>({...window.baurbug.state(),...window.baurbug.waiting()})")
     def enter():
         pg.goto('file://'+html);pg.wait_for_timeout(900);w=[q for q in E("()=>window.baurbug.world()") if q['story']==story][0];pg.mouse.click(w['x'],w['y']);pg.wait_for_timeout(500);E("()=>{document.getElementById('voice').playbackRate=5}")
@@ -16,7 +17,7 @@ with sync_playwright() as p:
         if s['screen']!='story':break
         if not s['holding'] or not s['for']:pg.wait_for_timeout(120);continue
         k=(s['line'],s['for'],s['how']);done[k]=done.get(k,0)+1
-        if done[k]>12:bad.append(k);E("()=>{document.getElementById('voice').currentTime+=4}");done[k]=0
+        if done[k]>30:bad.append(k);E("()=>{document.getElementById('voice').currentTime+=4}");done[k]=0
         pg.wait_for_timeout(250 if done[k]>1 else 700)
         if to and done[k]==1:shots.append((k,pg.screenshot()))
         s=st();m=pg.mouse
@@ -31,7 +32,7 @@ with sync_playwright() as p:
                 m.up()
         elif s['at']:
             q=s['at'][0]
-            if s['how']=='find':m.click(q['x'],q['y'])
+            if s['how'] in('find','each'):m.click(q['x'],q['y'])
             else:
                 m.move(q['x'],q['y']);m.down()
                 for i in range(1,16):m.move(q['x']+(q['hx']-q['x'])*i/15,q['y']+(q['hy']+14-q['y'])*i/15);pg.wait_for_timeout(20)

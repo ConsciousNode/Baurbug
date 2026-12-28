@@ -247,7 +247,16 @@ The story waits at every `colour` line for a touch. `scene.play` says when somet
 - `paint`: rub it with a finger. `size` is how big each dab is, and `dabs` is how many before the rest fills in.
 - `find`: touch each of these named groups.
 - `carry`: drag each named group to where it goes. With `from`, it starts at that part of the screen (across, down, 0 to 1) and goes home to wherever the scene has it. With `home`, it starts wherever the scene has it, and `home` is where it goes. The groups have to be at the top of the thing, not inside another group.
+- `each`: light these named groups one by one, by touching them or rubbing over them. Nice for bricks, leaves, stepping stones. Any that are off the edge of the screen follow by themselves when the others are done.
 - `waitsUntil`: after this many seconds, it never waits again. Put the doing in the first half, and leave the second half for falling asleep in.
+
+More, from 1.3.0:
+
+- `"quiet": true` on a `find`: nothing glows, and the ring waits a good while. For when finding it is the point.
+- `also`, on an action: `{ "gate": [ ...targets ] }` moves another thing at the same time. `hop`: how many little steps to take on the way.
+- `litWith`, on a thing: it's coloured in when that other thing is.
+- `crowd`, on a thing: a list of its groups. Touch one, and only that one stirs.
+- `"fixed": true` on a group that never moves: it's baked in with its neighbours, so the phone has less to draw.
 
 `python3 tests/play.py baurbug.html <story>` plays it through with a mouse, and says if there's anything it couldn't do.
 

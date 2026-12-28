@@ -2,6 +2,17 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.3.0, 28 December 2026
+
+**The second story, "Taking the bell back".** The hill's still coloured in from last night, and this time you go up it.
+
+- A new sort of thing to do: `each`. Light the stepping stones one by one, or the bricks, or the lumps on a tree. Tap them, or rub over them. Kham asked for it.
+- `quiet` finding, where nothing glows and you have to look.
+- A movement waits its turn: Kevin can't set off before his hat's on.
+- Things off the edge of the screen aren't drawn, and things that never move are drawn together.
+
+**Mended:** Kevin's freckles were floating just off him.
+
 ## 1.2.0, 28 December 2026
 
 **It waits for you.** The spec said the voice never waits, whatever you do. That was Kehai's rule, and it was wrong: it was so kind to people who'd fallen asleep that it left out everybody who was awake. Kham said so. Now:
