@@ -5,7 +5,7 @@ import sys,io,os,json
 from playwright.sync_api import sync_playwright
 from PIL import Image
 import numpy as np
-html,story=os.path.abspath(sys.argv[1]),sys.argv[2];J=json.load(open(os.path.join(os.path.dirname(html),'audio',story+'.json')));bad=[]
+html,story=os.path.abspath(sys.argv[1]),sys.argv[2];J=json.load(open(os.path.join(os.path.dirname(html),'audio',story+'.json')));bad=[];PLAY=json.load(open(os.path.join(os.path.dirname(html),'scenes',story+'.json'))).get('play',{})
 lin=lambda a:np.where(a<=.04045,a/12.92,((a+.055)/1.055)**2.4)
 def lum(b):return lin(np.asarray(Image.open(io.BytesIO(b)).convert('RGB'))/255.)@[.2126,.7152,.0722]
 def say(n,ok,m):
@@ -23,14 +23,14 @@ with sync_playwright() as p:
     # touch everything, where it says it is
     miss=[];worst=[0,0,0];firsts={}
     for l in J['lines']:
-        if l.get('what')!='colour':continue
+        if l.get('what')!='colour' or PLAY.get(str(l['n']),{'type':'touch'}) in(False,) or PLAY.get(str(l['n']),{}).get('type','touch')!='touch':continue   # rubbing, finding and carrying are in play.py
         seek(l['at']+.9,900);t=th(l['thing'])
         if t['x'] is None or not(0<=t['x']<=390 and 0<=t['y']<=844):miss.append((l['thing'],'not on screen'));continue
         if t['state']=='coloured':firsts[l['thing']]='already';continue
         pg.mouse.click(t['x'],t['y']);pg.wait_for_timeout(250);s=th(l['thing'])['state']
         if s not in('colouring','coloured'):miss.append((l['thing'],s,t['x'],t['y']))
         worst=[max(a,b) for a,b in zip(worst,E("()=>window.__n.last"))]
-    say('every thing can be seen and touched',not miss,miss or f"{sum(l.get('what')=='colour' for l in J['lines'])} of them, already coloured by a movement: {firsts}")
+    say('every thing can be seen and touched',not miss,miss or f"all of them, already coloured by a movement: {firsts}")
     # start again and touch nothing
     E("()=>localStorage.clear()");pg.reload();enter();L=J['length'];over=[];dark=[];mean=[]
     for t in range(2,int(L)-2,9):

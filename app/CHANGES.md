@@ -2,6 +2,22 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.2.0, 28 December 2026
+
+**It waits for you.** The spec said the voice never waits, whatever you do. That was Kehai's rule, and it was wrong: it was so kind to people who'd fallen asleep that it left out everybody who was awake. Kham said so. Now:
+
+- The story stops at the end of a line that wants something, and goes on when you've done it. The music carries on.
+- There's more to do than touching: rubbing colour in, finding things, and carrying things to where they go.
+- Nothing can be got wrong. A thing you drop floats back, and a tap sends it home.
+- If you wonder for a few seconds, a small ring shows you what sort of thing's wanted.
+- After 40 seconds it does it for you. If that happens twice running, you've probably nodded off, so it stops waiting till you touch something. It doesn't wait if the phone's locked, either, or near the end of the story.
+- *Wait for me* in Settings turns all that off, and then it's how it was.
+- Going back to a finished place asks if you'd like to do it again, or just listen.
+
+**Mended:** Kevin's chin and beak went through the window sill. Things very near the eye were cut off.
+
+**The music** is two and a half minutes that goes round, and ebbs away each time, so it doesn't matter how long you take. It made the file 3 MB smaller too.
+
 ## 1.1.0, 28 December 2026
 
 **Mended**

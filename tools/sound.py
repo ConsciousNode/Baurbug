@@ -46,8 +46,9 @@ hz=lambda m:440*2**((m-69)/12)
 CH=[[53,57,60,64,67,72],[52,55,59,62,67,71],[48,55,59,62,64,74],[45,55,59,60,64,72],[53,60,64,67,69,76],[50,53,57,60,64,69]]
 # each road's own air: how high the wind is, how wide, how fast it breathes, how loud, how high the notes sit, how often something small gets touched
 AIR=dict(kevin=(420,.95,11.3,.0028,0,(7,15)),woods=(650,.8,9.1,.0026,0,(9,18)),coast=(330,1.25,8.2,.0062,0,(10,20)),snow=(900,.55,14.7,.0022,0,(11,22)),stars=(260,.7,19.,.0016,5,(6,13)))
+LOOP=156                                                                            # seconds of music. It ebbs right away at both ends, so it can go round and round
 def mix(x,name,road,seed,rings):
-    N=len(x);M=2**int(np.ceil(np.log2(N+FS*7)));fr=np.fft.rfftfreq(M,1/FS);ctr,wid,per,lev,up,often=AIR[road]
+    n_story=len(x);N=int(FS*LOOP);M=2**int(np.ceil(np.log2(N+FS*7)));fr=np.fft.rfftfreq(M,1/FS);ctr,wid,per,lev,up,often=AIR[road]
     def room(sig,sec,sd,dark):
         r=np.random.RandomState(sd);m=int(FS*sec);ir=r.randn(m)*np.exp(-np.arange(m)/FS*6.9/sec);a=int(FS*.03*sec);ir[:a]*=np.linspace(0,1,a)
         F=np.fft.rfft(ir,M);F*=1/(1+(fr/dark)**2);ir=np.fft.irfft(F,M)[:m];F/=np.sqrt((ir**2).sum());return np.fft.irfft(np.fft.rfft(sig,M)*F,M)[:N]
@@ -58,10 +59,10 @@ def mix(x,name,road,seed,rings):
         for dt in(-.0045,-.0014,.0019,.0051):o+=np.sin(ph*(1+dt)+r.rand()*6)+.10*np.sin(2*ph*(1+dt)+r.rand()*6)*env
         o*=env*r.uniform(.5,1)*(60/m)**2;pad[0,i:i+len(q)]+=o*np.sqrt(1-p);pad[1,i:i+len(q)]+=o*np.sqrt(p);tt+=r.uniform(1.6,3.6)
     tt=3.
-    while tt<N/FS-30:                                           # and now and then something small gets touched, a long way off
-        late=tt/(N/FS);c=CH[int(tt/19)%6];i=int(tt*FS);p=r.uniform(.15,.85)
+    while tt<N/FS-10:                                           # and now and then something small gets touched, a long way off
+        c=CH[int(tt/19)%6];i=int(tt*FS);p=r.uniform(.15,.85)
         for j in range(r.randint(1,4)):
-            m=c[r.randint(2,6)]+12+up;q=np.arange(min(FS*4,N-i))/FS;o=(np.sin(2*np.pi*hz(m)*q)+.18*np.sin(2*np.pi*hz(m)*3.93*q)*np.exp(-q*9))*np.exp(-q*1.5)*np.clip(q/.018,0,1)*r.uniform(.3,1)*(1-.75*late)
+            m=c[r.randint(2,6)]+12+up;q=np.arange(min(FS*4,N-i))/FS;o=(np.sin(2*np.pi*hz(m)*q)+.18*np.sin(2*np.pi*hz(m)*3.93*q)*np.exp(-q*9))*np.exp(-q*1.5)*np.clip(q/.018,0,1)*r.uniform(.3,1)*(.62)
             mal[0,i:i+len(q)]+=o*(1-p);mal[1,i:i+len(q)]+=o*p;i+=int(FS*r.uniform(.5,1.1))
             if i>N-FS*5:break
         tt+=r.uniform(*often)
@@ -69,10 +70,11 @@ def mix(x,name,road,seed,rings):
         g=np.random.RandomState(sd);F=np.fft.rfft(g.randn(M));w=np.fft.irfft(F*np.exp(-(np.log2(np.maximum(fr,1)/ctr)/wid)**2),M)[:N];w/=w.std();q=np.arange(N)/FS;s2=sd if road!='coast' else sd*.25
         return w*(.55+.3*np.sin(2*np.pi*q/per+s2)+.15*np.sin(2*np.pi*q/(per*.6283)+s2*2))
     bus=np.stack([room(pad[c]*.35+mal[c]*.5,5.5,20+c,1500)+pad[c]*.10+mal[c]*.06 for c in(0,1)],1);bus/=np.sqrt((bus**2).mean());bus=bus*.0135+np.stack([air(1),air(2)],1)*lev
-    q=np.arange(N)/FS;e=np.clip(q/7,0,1)*np.clip((N/FS-q)/45,0,1)**.8
+    q=np.arange(N)/FS;e=np.sin(np.clip(q/9,0,1)*np.pi/2)**1.4*np.sin(np.clip((N/FS-q)/11,0,1)*np.pi/2)**1.4;bed=bus*e[:,None]
+    N=n_story;M=2**int(np.ceil(np.log2(N+FS*7)));fr=np.fft.rfftfreq(M,1/FS);q=np.arange(N)/FS;e=np.clip((N/FS-q)/45,0,1)**.8;round_=np.tile(bed,(N//len(bed)+1,1))[:N]
     h=np.convolve(np.abs(x),np.ones(2400)/2400,'same')[::240];h=np.convolve(np.minimum(h/.03,1),np.ones(80)/80,'same');duck=1-.38*np.interp(np.arange(N),np.arange(len(h))*240,h)   # it leans back when somebody's talking
-    bed=bus*(e*duck)[:,None];wet=[room(x,1.6,c,3200) for c in(3,4)];voice=np.stack([x+wet[0]*.13,x+wet[1]*.13],1)
+    under=round_*(e*duck)[:,None];wet=[room(x,1.6,c,3200) for c in(3,4)];voice=np.stack([x+wet[0]*.13,x+wet[1]*.13],1)
     for at in rings:
         qq=np.arange(FS*4)/FS;w=sum(a*np.sin(2*np.pi*1318.5*z*qq)*np.exp(-qq*k) for a,z,k in((1,1,1.6),(.45,2.76,3),(.2,5.4,6)));w[:240]*=np.linspace(0,1,240);i=int(at*FS);w=w[:N-i]*.012;voice[i:i+len(w),0]+=w;voice[i:i+len(w),1]+=w*.6
-    for z,rate,what in((voice.mean(1),'48k','voice'),(bed,'64k','bed'),(voice+bed,'96k','listen')):
+    for z,rate,what in((voice.mean(1),'48k','voice'),(bed,'64k','bed'),(voice+under,'96k','listen')):
         subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(FS),'-ac','1' if z.ndim==1 else '2','-i','-','-c:a','libmp3lame','-b:a',rate,f'{name}-{what}.mp3'],input=np.clip(z,-1,1).astype('<f4').tobytes(),check=True)

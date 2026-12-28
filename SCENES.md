@@ -226,6 +226,31 @@ The format above is Neon's and still works as it was. These are extra:
 - `attachPart`: with `attachTo`, which named group to follow. A hat wants the head.
 - `idle` of `glow` and `shimmer` now do something.
 
+### Things to do (1.2.0)
+
+The story waits at every `colour` line for a touch. `scene.play` says when something else is wanted, by the line's number:
+
+```json
+"play": {
+  "5":  false,
+  "7":  { "type": "touch", "do": "open-shutters" },
+  "8":  { "type": "paint", "size": 1.5, "dabs": 7 },
+  "26": { "type": "carry", "pieces": [ { "part": "stone-0", "home": [-0.9, 2.0, -10.9], "rot": [0, 0.1, 0] } ] },
+  "35": { "type": "find", "parts": ["frog-one", "frog-two"], "size": 0.45 },
+  "45": { "type": "carry", "pieces": [ { "part": "hat-one-in", "from": [0.24, 0.86], "big": 1.7 } ] }
+},
+"waitsUntil": 280
+```
+
+- `false`: don't wait here.
+- `touch`: the ordinary one. On a `do` line, the movement starts when it's touched. `do` makes a `colour` line move something too.
+- `paint`: rub it with a finger. `size` is how big each dab is, and `dabs` is how many before the rest fills in.
+- `find`: touch each of these named groups.
+- `carry`: drag each named group to where it goes. With `from`, it starts at that part of the screen (across, down, 0 to 1) and goes home to wherever the scene has it. With `home`, it starts wherever the scene has it, and `home` is where it goes. The groups have to be at the top of the thing, not inside another group.
+- `waitsUntil`: after this many seconds, it never waits again. Put the doing in the first half, and leave the second half for falling asleep in.
+
+`python3 tests/play.py baurbug.html <story>` plays it through with a mouse, and says if there's anything it couldn't do.
+
 The easy way to write one is in Python: `scenes/parts.py` has shapes, a Kevin and a sheep in it, and `scenes/kevin-1.py` is a whole place made with them. Then `python3 app/build.py kevin-counts-sheep`, and `python3 tests/look.py baurbug.html kevin-counts-sheep look.png 5 40 120 300` takes its picture at those seconds.
 
 **A phone's tall and thin.** Put things above and below each other, not side by side. At ten steps away you can only see about two and a half steps to either side.

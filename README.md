@@ -2,7 +2,7 @@
 
 *baūr*, sleep. *bug*, material. The stuff that sleep's made of. (It's Thesuramos. It isn't about insects.)
 
-Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. If you stop touching it, it carries on by itself. If you fall asleep, you've won.
+Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. There are small things to do, and it waits while you do them. If you stop, it works out that you've nodded off, and carries on by itself. If you fall asleep, you've won.
 
 **[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. The first story's in it, and the others need their places building.
 

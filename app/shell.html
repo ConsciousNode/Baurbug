@@ -182,6 +182,9 @@
   #fallback-ui.active { display: flex; }
   #fallback-words { font-size: 19px; line-height: 1.5; max-width: 480px; min-height: 3em; }
   #fallback-list { display: flex; flex-direction: column; gap: 10px; width: 100%; max-width: 280px; }
+  #hint { position: fixed; left: 0; top: 0; z-index: 4; pointer-events: none; opacity: 0; transition: opacity .7s; }
+  #hint i { position: absolute; left: -22px; top: -22px; width: 44px; height: 44px; box-sizing: border-box; border: 2px solid #e8c46a; border-radius: 50%; animation: hint 1.9s ease-in-out infinite; }
+  @keyframes hint { 50% { transform: scale(.68); } }
   .sr-only {
     position: absolute; width: 1px; height: 1px; overflow: hidden;
     clip: rect(0 0 0 0); white-space: nowrap;
@@ -209,6 +212,7 @@
 
 <button id="resume-audio" class="modal-btn" type="button" aria-label="Continue">Continue</button>
 
+<div id="hint" aria-hidden="true"><i></i></div>
 <div id="end-fade" role="button" tabindex="-1" aria-label="Return to world"></div>
 
 <div id="sheet-settings" class="sheet" role="dialog" aria-modal="true" aria-labelledby="settings-title">
@@ -224,6 +228,10 @@
     <div class="row">
       <label for="tog-words">Words</label>
       <button id="tog-words" class="toggle-btn" type="button" role="switch" aria-checked="false" aria-label="Words"></button>
+    </div>
+    <div class="row">
+      <label for="tog-wait">Wait for me</label>
+      <button id="tog-wait" class="toggle-btn" type="button" role="switch" aria-checked="true" aria-label="Wait for me"></button>
     </div>
     <div class="modal-actions">
       <button id="btn-forget" class="modal-btn danger" type="button">Forget everything</button>
@@ -274,7 +282,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.1.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
+  const VERSION = "1.2.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
   const STORAGE_KEY = "baurbug_v1";
   const MAX_TOUCH_VOICES = 4;
   const REST_TIMEOUT_MS = 45000;
@@ -432,7 +440,7 @@
   // ---------- Storage (M7, M8) ----------
   const persist = {
     finished: [],
-    settings: { music: true, words: false }
+    settings: { music: true, words: false, wait: true }
   };
   const resumePoints = Object.create(null); // in-memory only for unfinished (<70%) exits
 
@@ -448,6 +456,7 @@
         if (parsed.settings && typeof parsed.settings === "object") {
           persist.settings.music = parsed.settings.music !== false;
           persist.settings.words = parsed.settings.words === true;
+          persist.settings.wait = parsed.settings.wait !== false;
         }
       }
     } catch (_) {
@@ -458,7 +467,7 @@
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
         finished: persist.finished,
-        settings: { music: !!persist.settings.music, words: !!persist.settings.words }
+        settings: { music: !!persist.settings.music, words: !!persist.settings.words, wait: persist.settings.wait !== false }
       }));
     } catch (_) {
       // ignore quota / security errors
@@ -1018,6 +1027,7 @@
     uniform float uRipple;
     uniform float uKeepsake;
     uniform vec3 uUnlitTint;
+    uniform vec4 uBrush[14];
 
     void main() {
       vec3 n = normalize(vNorm);
@@ -1037,6 +1047,12 @@
           float edge = max(0.12, uSpreadRadius * 0.12);
           cMask = smoothstep(front + edge, front - edge, dist);
         }
+      }
+
+      // Rubbed in with a finger
+      if (cMask < 0.999) for (int i = 0; i < 14; i++) {
+        float br = uBrush[i].w;
+        if (br > 0.001) cMask = max(cMask, smoothstep(br, br * 0.72, length(vWorld - uBrush[i].xyz)));
       }
 
       // Soft matte felt shading (no glossy specular)
@@ -1198,6 +1214,7 @@
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.ibo);
   }
 
+  const NO_BRUSH = new Float32Array(56);
   const whereabouts = new Map();
   function lookUp(prog, name, how) {
     let m = whereabouts.get(prog);
@@ -1233,6 +1250,7 @@
     gl.uniform1f(uniformAt(prog, "uKeepsake"), uniforms.keepsake ? 1 : 0);
     gl.uniform3fv(uniformAt(prog, "uUnlitTint"), uniforms.unlitTint);
 
+    gl.uniform4fv(uniformAt(prog, "uBrush[0]"), uniforms.brush || NO_BRUSH);
     bindMeshAttribs(prog, m);
 
     if (!isInst) {
@@ -1723,6 +1741,7 @@
   }
 
   function releaseAudioBlobs() {
+    try { bedEl.volume = 1; } catch (_) {}
     try { voiceEl.pause(); } catch (_) {}
     try { bedEl.pause(); } catch (_) {}
     voiceEl.removeAttribute("src");
@@ -1751,7 +1770,6 @@
     }
     if (startAtSec > 0 && story.voice) {
       try { voiceEl.currentTime = startAtSec; } catch (_) {}
-      if (story.bed) { try { bedEl.currentTime = startAtSec; } catch (_) {} }
     }
   }
 
@@ -1795,6 +1813,7 @@
   }
 
   voiceEl.addEventListener("pause", () => {
+    if (holding) return;
     if (screenMode === "story" && activeStory && activeStory.voice && !voiceEl.ended && voiceEl.currentTime < activeStory.length - 0.5) {
       audioPlaying = false;
       try { bedEl.pause(); } catch (_) {}
@@ -1805,7 +1824,7 @@
     audioPlaying = true;
     document.getElementById("resume-audio").classList.remove("visible");
     if (activeStory && activeStory.bed && persist.settings.music) {
-      try { bedEl.currentTime = voiceEl.currentTime; bedEl.play().catch(() => {}); } catch (_) {}
+      try { bedEl.loop = true; bedEl.play().catch(() => {}); } catch (_) {}
     }
   });
   voiceEl.addEventListener("ended", () => {
@@ -1815,12 +1834,19 @@
   // ---------- Story Opening, Leaving & Finishing (M15, M16) ----------
   let pendingResumeStory = null;
 
+  function askWhich(story, title, one, other) {
+    pendingResumeStory = story;
+    document.getElementById("resume-title").textContent = title;
+    document.getElementById("btn-resume-continue").textContent = one;
+    document.getElementById("btn-resume-restart").textContent = other;
+    document.getElementById("sheet-resume").classList.add("open");
+  }
   function handleSelectPlace(story) {
+    justListening = false;
+    if (isFinished(story.id)) { askWhich(story, story.title, "Again", "Just listen"); return; }
     const resumeAt = resumePoints[story.id];
     if (resumeAt && resumeAt > 1 && !isFinished(story.id)) {
-      pendingResumeStory = story;
-      document.getElementById("resume-title").textContent = story.title;
-      document.getElementById("sheet-resume").classList.add("open");
+      askWhich(story, story.title, "Continue", "From the beginning");
       return;
     }
     openStory(story, 0);
@@ -1829,7 +1855,6 @@
   function openStory(story, startAtSec) {
     activeStory = story;
     screenMode = "story";
-    const alreadyDone = isFinished(story.id);
     storyClockSec = startAtSec || 0;
     lastStoryPosSeen = storyClockSec;
     currentLineIndex = null;
@@ -1847,7 +1872,8 @@
     document.getElementById("end-fade").classList.remove("active");
     document.getElementById("end-fade").style.opacity = "0";
 
-    buildStoryScene(story, alreadyDone);
+    buildStoryScene(story, justListening);
+    resetWaiting();
     loadStoryAudio(story, startAtSec || 0);
     if (startAtSec > 0) evaluateStoryTimeline(startAtSec, true);
     startTracksFromGesture();
@@ -1890,7 +1916,7 @@
     screenMode = "end";
     endStartWallMs = performance.now();
     audioPlaying = false;
-    try { bedEl.pause(); } catch (_) {}
+    bedEl.loop = false; // it plays on, quieter, to the end of what it was playing
     document.getElementById("captions").classList.remove("visible");
     document.getElementById("btn-back").classList.add("dimmed");
     document.getElementById("end-fade").classList.add("active");
@@ -1911,6 +1937,234 @@
       if (pos >= ln.at && pos <= ln.until) return true;
     }
     return false;
+  }
+
+  // Moves a thing towards where an action puts it
+  function pose(tn, act, elapsed) {
+    if (!act) return;
+    const dur = Math.max(0.1, act.dur || 2.0);
+    const t = smoothstep(0, dur, elapsed);
+    const targets = (act.byThing && act.byThing[tn.id]) || act.targets || [];
+    for (const trg of targets) {
+      if (trg.part == null) {
+        if (typeof trg.idleScale === "number") tn.idleScale = lerp(tn.idleScale, trg.idleScale, t);
+        if (trg.pos) {
+          tn.rootOffset = [
+            lerp(tn.rootOffset[0], trg.pos[0], t),
+            lerp(tn.rootOffset[1], trg.pos[1], t),
+            lerp(tn.rootOffset[2], trg.pos[2], t)
+          ];
+        }
+      } else {
+        const grp = tn.namedGroups.get(trg.part);
+        if (grp) {
+          if (trg.pos) {
+            grp.curPos = [lerp(grp.curPos[0], trg.pos[0], t), lerp(grp.curPos[1], trg.pos[1], t), lerp(grp.curPos[2], trg.pos[2], t)];
+          }
+          if (trg.rot) {
+            grp.curRot = [lerp(grp.curRot[0], trg.rot[0], t), lerp(grp.curRot[1], trg.rot[1], t), lerp(grp.curRot[2], trg.rot[2], t)];
+          }
+          if (trg.scale) {
+            grp.curScale = [lerp(grp.curScale[0], trg.scale[0], t), lerp(grp.curScale[1], trg.scale[1], t), lerp(grp.curScale[2], trg.scale[2], t)];
+          }
+        }
+      }
+    }
+  }
+
+  // ---------- Waiting for you ----------
+  // The story stops at the end of a line that wants something, until you've done it. If you don't, it does it itself after a while.
+  // If you don't twice running, you've probably nodded off, so it stops waiting. Touching anything wakes it up again.
+  const GIVE_UP_SEC = 40, HINT_SEC = 4.5;
+  let playClock = 0, holdSec = 0, holding = false, missed = 0, dozing = false, gate = null, justListening = false;
+  const pieces = []; // things to be carried: { tn, grp, from, at, home, state }
+  let carrying = null, painting = false;
+  const waits = () => !dozing && !justListening && persist.settings.wait !== false && !document.hidden;
+  function resetWaiting() {
+    playClock = 0; holdSec = 0; holding = false; missed = 0; dozing = false; gate = null; carrying = null; painting = false; pieces.length = 0;
+    for (const ln of timeline) { ln.t0 = null; ln.done = null; ln.autoE = null; ln.laid = false; ln.found = null; }
+  }
+  // Seconds since a line began. Keeps going while the voice is waiting, so nobody stops with one foot in the air.
+  function since(ln, pos) {
+    if (ln.t0 == null) ln.t0 = playClock - (pos - ln.at);
+    return playClock - ln.t0;
+  }
+  function wants(ln) {
+    const sc = activeStory.scene;
+    if (ln.at >= (sc.waitsUntil ?? Infinity) || !ln.thing) return null;
+    const p = sc.play && sc.play[ln.n];
+    if (p === false) return null;
+    return p || (ln.what === "colour" ? { type: "touch" } : null);
+  }
+  function gateDone(ln, byHand) {
+    if (ln.done != null) return;
+    ln.done = playClock;
+    if (byHand) { missed = 0; } else if (holding && ++missed >= 2) dozing = true;
+    const tn = storyNodeById.get(ln.thing);
+    if (tn) tn.ask = 0;
+    for (const p of pieces) if (p.ln === ln && p.state !== "home") { p.state = "going"; p.t = 0; }
+  }
+  const GATE_REST = 1.1; // a moment to look at what you did
+  function wait(dt, pos) {
+    gate = null;
+    if (screenMode !== "story" || !activeStory) return;
+    for (const ln of timeline) {
+      if (ln.at > pos) break;
+      if (ln.done != null) continue;
+      const w = wants(ln);
+      if (w) { gate = { ln, w, tn: storyNodeById.get(ln.thing) }; break; }
+    }
+    const last = timeline.findLast(l => l.done != null && wants(l));
+    const settling = last && playClock - last.done < GATE_REST;
+    const stop = waits() && (gate && pos >= gate.ln.until + 0.1 || holding && settling);
+    if (stop && !holding && audioPlaying) { holding = true; holdSec = 0; if (activeStory.voice) voiceEl.pause(); }
+    else if (!stop && holding) letGo();
+    if (holding && gate) {
+      holdSec += dt;
+      if (holdSec > GIVE_UP_SEC) { gate.ln.autoE = since(gate.ln, pos); gateDone(gate.ln, false); holdSec = 0; }
+    }
+    if (gate && gate.tn) gate.tn.ask = gate.ln.what === "do" ? 0.35 + 0.35 * Math.sin(playClock * 2.4) : 0;
+  }
+  function letGo() {
+    holding = false; holdSec = 0;
+    if (activeStory && activeStory.voice) { const p = voiceEl.play(); if (p && p.catch) p.catch(() => { audioPlaying = false; document.getElementById("resume-audio").classList.add("visible"); }); }
+  }
+  // Things to carry start off somewhere on the screen, and get dragged home
+  function layOut(g) {
+    if (g.w.type !== "carry" || g.ln.laid) return;
+    g.ln.laid = true;
+    for (const p of g.w.pieces) { const grp = g.tn.namedGroups.get(p.part); if (grp) pieces.push({ ln: g.ln, tn: g.tn, grp, spec: p, from: p.from, big: p.big || 1, pos: null, home: [0, 0, 0], state: g.ln.done != null ? "home" : "loose", t: 0 }); }
+  }
+  const homeOf = p => p.home;
+  function onScreenAt(u, v, like) { // the point on the screen, as far away as `like`
+    return computeWorldRayPoint(u * cssWidth, v * cssHeight, like);
+  }
+  function movePieces(dt) {
+    for (const p of pieces) {
+      const M = p.tn.lastMat || mat4Identity(), was = p.grp.curPos.slice(), wasRot = p.grp.curRot.slice(), hl = p.spec.home || was;
+      const home = p.home = transformPoint(M, hl).slice(0, 3);
+      if (p.state === "home") { p.grp.curPos = hl.slice(); if (p.spec.home) p.grp.curRot = p.spec.rot || [0, 0, 0]; continue; }
+      if (p.state === "loose" && p !== carrying) {
+        const w = p.from ? onScreenAt(p.from[0], p.from[1] + Math.sin(playClock * 1.3 + p.from[0] * 9) * 0.006, home) : transformPoint(M, was).slice(0, 3);
+        const q = projectToCss(currentVP, w, cssWidth, cssHeight); // never out of reach
+        if (q && (q.x < 34 || q.x > cssWidth - 34 || q.y < 80 || q.y > cssHeight - 60)) { const c = computeWorldRayPoint(clamp(q.x, 34, cssWidth - 34), clamp(q.y, 80, cssHeight - 60), w); w[0] = c[0]; w[1] = c[1]; w[2] = c[2]; }
+        p.pos = p.pos ? p.pos.map((q, i) => lerp(q, w[i], Math.min(1, dt * 5))) : w;
+      } else if (p.state === "going") {
+        p.t += dt / 0.9; const k = smoothstep(0, 1, p.t);
+        p.pos = (p.pos || home).map((q, i) => lerp(q, home[i], k));
+        if (p.spec.home) p.grp.curRot = wasRot.map((q, i) => lerp(q, (p.spec.rot || [0, 0, 0])[i], k));
+        if (p.t >= 1) p.state = "home";
+      }
+      const inv = invertMat4(p.tn.lastMat || mat4Identity());
+      if (p.state !== "home" && inv) { p.grp.curPos = transformPoint(inv, p.pos).slice(0, 3); const b = p.state === "going" ? lerp(p.big, 1, clamp(p.t, 0, 1)) : p.big; p.grp.curScale = p.grp.curScale.map(q => q * b); }
+    }
+  }
+  function sendHome(p) {
+    p.state = "going"; p.t = 0;
+    const speaking = isAnyoneSpeaking(getStoryPosition() || 0);
+    playTouchTone("chime", null, speaking);
+    if (!pieces.some(q => q.ln === p.ln && q.state === "loose")) { colourIn(p.tn, null); gateDone(p.ln, true); }
+  }
+  function colourIn(tn, at) {
+    if (tn.state === "invited" || tn.state === "unlit") { tn.state = "invited"; triggerThingTouch(tn, at); }
+  }
+  function dab(tn, at, rad) {
+    if (!tn.brush) { tn.brush = new Float32Array(56); tn.dabs = []; }
+    if (tn.dabs.length >= 14 || tn.dabs.some(d => Math.hypot(d.x - at[0], d.y - at[1], d.z - at[2]) < rad * 0.55)) return false;
+    tn.dabs.push({ x: at[0], y: at[1], z: at[2], r: rad, born: playClock });
+    playTouchTone("soft", null, isAnyoneSpeaking(getStoryPosition() || 0));
+    return true;
+  }
+  function dryPaint() {
+    for (const tn of storyNodes) if (tn.dabs) tn.dabs.forEach((d, i) => { const k = smoothstep(0, 0.7, playClock - d.born); tn.brush.set([d.x, d.y, d.z, d.r * k], i * 4); });
+  }
+  // Returns true if the finger was for this, and not for turning the place round
+  function gateDown(x, y) {
+    if (!gate || !gate.tn) return false;
+    if (gate.w.type === "carry") {
+      let best = null, bd = 58;
+      for (const p of pieces) if (p.ln === gate.ln && p.state === "loose" && p.pos) {
+        const q = projectToCss(currentVP, p.pos, cssWidth, cssHeight);
+        const d = q ? Math.hypot(q.x - x, q.y - y) : 1e9;
+        if (d < bd) { bd = d; best = p; }
+      }
+      if (best) { carrying = best; best.start = [x, y]; best.moved = false; return true; }
+    }
+    if (gate.w.type === "paint") { painting = gatePaint(x, y); return painting; }
+    return false;
+  }
+  function gatePaint(x, y) {
+    const t = nearHit(gate.tn, x, y, SLEEPY_MARGIN_PX - 1);
+    if (!t) return false;
+    if (dab(gate.tn, t, gate.w.size || 1) && gate.tn.dabs.length >= (gate.w.dabs || 6)) { colourIn(gate.tn, t); gateDone(gate.ln, true); painting = false; }
+    return true;
+  }
+  function gateMove(x, y) {
+    if (carrying) {
+      const p = carrying;
+      if (Math.hypot(x - p.start[0], y - p.start[1]) > 8) p.moved = true;
+      p.pos = computeWorldRayPoint(x, y - 14, homeOf(p));
+      const h = projectToCss(currentVP, homeOf(p), cssWidth, cssHeight);
+      if (h && p.moved && Math.hypot(h.x - x, h.y - (y - 14)) < 34) { carrying = null; sendHome(p); }
+      return true;
+    }
+    if (painting && gate) { gatePaint(x, y); return true; }
+    return painting;
+  }
+  function gateUp() {
+    if (carrying) { const p = carrying; carrying = null; if (!p.moved) sendHome(p); return true; } // a tap sends it home by itself
+    if (painting) { painting = false; return true; }
+    return false;
+  }
+  function gateTap(x, y) {
+    if (!gate || !gate.tn) return false;
+    if (gate.w.type === "find") {
+      for (const name of gate.w.parts) {
+        const g = gate.tn.namedGroups.get(name);
+        if (!g || (gate.ln.found || []).includes(name)) continue;
+        const c = transformPoint(gate.tn.lastMat || mat4Identity(), g.curPos), q = projectToCss(currentVP, [c[0], c[1] + 0.1, c[2]], cssWidth, cssHeight);
+        if (q && Math.hypot(q.x - x, q.y - y) < 44) {
+          (gate.ln.found = gate.ln.found || []).push(name);
+          dab(gate.tn, [c[0], c[1] + 0.1, c[2]], gate.w.size || 0.5);
+          if (gate.ln.found.length >= gate.w.parts.length) { colourIn(gate.tn, c); gateDone(gate.ln, true); }
+          return true;
+        }
+      }
+      return false;
+    }
+    if (gate.ln.what === "do" && nearHit(gate.tn, x, y, SLEEPY_MARGIN_PX - 1)) {
+      const ln = gate.ln, tn = gate.tn;
+      if (tn.state === "invited" || tn.state === "unlit") colourIn(tn, null); else { tn.pulseTimer = 0.7; playTouchTone("soft", null, isAnyoneSpeaking(getStoryPosition() || 0)); }
+      gateDone(ln, true);
+      return true;
+    }
+    return false;
+  }
+  // The keyboard, and anybody who'd sooner tap
+  function gateHelp() {
+    if (!gate || !gate.tn) return false;
+    if (gate.w.type === "carry") { const p = pieces.find(q => q.ln === gate.ln && q.state === "loose"); if (p) sendHome(p); return true; }
+    if (gate.w.type !== "touch" || gate.ln.what === "do") { const ln = gate.ln; colourIn(gate.tn, null); gateDone(ln, true); return true; }
+    return false;
+  }
+  // A small ring that shows you what sort of thing's wanted, if you've been wondering for a bit. No words.
+  function showHint() {
+    const el = document.getElementById("hint");
+    let at = null;
+    if (holding && gate && gate.tn && holdSec > (gate.w.type === "find" ? 9 : HINT_SEC) && !carrying && !painting) {
+      const t = playClock, s = gate.tn;
+      if (gate.w.type === "carry") {
+        const p = pieces.find(q => q.ln === gate.ln && q.state === "loose" && q.pos);
+        const a = p && projectToCss(currentVP, p.pos, cssWidth, cssHeight), b = p && projectToCss(currentVP, homeOf(p), cssWidth, cssHeight);
+        if (a && b) { const c = (t % 3.2) / 3.2, k = smoothstep(0.15, 0.75, c); at = [lerp(a.x, b.x, k), lerp(a.y, b.y, k), c < 0.9 ? 1 : 0]; }
+      } else if (gate.w.type === "find") {
+        const name = gate.w.parts.find(n => !(gate.ln.found || []).includes(n)), g = s.namedGroups.get(name);
+        const q = g && projectToCss(currentVP, transformPoint(s.lastMat || mat4Identity(), g.curPos), cssWidth, cssHeight);
+        if (q) at = [q.x, q.y - 6, 1];
+      } else if (s.screenX != null) at = gate.w.type === "paint" ? [s.screenX + Math.sin(t * 2.1) * 46, s.screenY + Math.sin(t * 4.2) * 14, 1] : [s.screenX, s.screenY, 1];
+    }
+    el.style.opacity = at ? at[2] * 0.75 : 0;
+    if (at) el.style.transform = `translate(${at[0].toFixed(1)}px,${at[1].toFixed(1)}px)`;
   }
 
   // ---------- Timeline Evaluation (M9, M10, M19) ----------
@@ -1943,7 +2197,12 @@
       const tn = storyNodeById.get(ln.thing);
       if (!tn) continue;
 
-      const elapsed = pos - ln.at;
+      if (jumped) { ln.t0 = playClock - (pos - ln.at); if (ln.done == null && wants(ln) && pos > ln.until + 0.1) { ln.done = playClock - (pos - ln.until); if (ln.autoE == null) ln.autoE = ln.until - ln.at; } }
+      let elapsed = since(ln, pos);
+      const w = wants(ln), open = w && ln.done == null && waits();
+      if (w && (ln === (gate && gate.ln) || ln.done != null)) layOut({ ln, w, tn });
+      if (ln.what === "do" && w) { if (open) continue; if (ln.done == null) ln.done = playClock; elapsed = playClock - ln.done; }
+      if (w && w.do && ln.done != null) pose(tn, actions[w.do], playClock - ln.done);
 
       if (ln.what === "colour") {
         tn.visible = true;
@@ -1952,21 +2211,24 @@
           tn.inviteStartPos = ln.at;
         }
         if (tn.state === "invited") {
-          if (elapsed >= 6.0) {
+          const autoAt = ln.autoE ?? (open ? Infinity : 6.0);
+          if (elapsed >= autoAt) {
+            ln.autoE = autoAt;
+            if (ln.done == null) ln.done = playClock;
             // Auto-colour from middle over 6.0 s (M10: 5..8 s)
             tn.state = "colouring";
             tn.colourMode = "auto";
             tn.spreadOrigin = tn.worldCenter.slice();
             tn.spreadRadius = tn.radius;
             tn.colourDurSec = 6.0;
-            tn.colourStartWallMs = nowWall - Math.max(0, (elapsed - 6.0) * 1000);
+            tn.colourStartWallMs = nowWall;
           } else {
             latestInvited = tn.id;
           }
         }
         if (tn.state === "colouring") {
           if (tn.colourMode === "auto") {
-            const p = clamp((elapsed - 6.0) / tn.colourDurSec, 0, 1);
+            const p = clamp((elapsed - (ln.autoE ?? 6.0)) / tn.colourDurSec, 0, 1);
             tn.amount = Math.max(tn.amount, p);
           } else if (jumped && elapsed >= 12.0) {
             tn.amount = 1.0;
@@ -1996,37 +2258,7 @@
           tn.amount = Math.max(tn.amount, p);
           if (tn.amount >= 0.999) { tn.amount = 1.0; tn.state = "coloured"; }
         }
-        const act = actions[ln.do];
-        if (act) {
-          const dur = Math.max(0.1, act.dur || 2.0);
-          const t = smoothstep(0, dur, elapsed);
-          const targets = (act.byThing && act.byThing[tn.id]) || act.targets || [];
-          for (const trg of targets) {
-            if (trg.part == null) {
-              if (typeof trg.idleScale === "number") tn.idleScale = lerp(tn.idleScale, trg.idleScale, t);
-              if (trg.pos) {
-                tn.rootOffset = [
-                  lerp(tn.rootOffset[0], trg.pos[0], t),
-                  lerp(tn.rootOffset[1], trg.pos[1], t),
-                  lerp(tn.rootOffset[2], trg.pos[2], t)
-                ];
-              }
-            } else {
-              const grp = tn.namedGroups.get(trg.part);
-              if (grp) {
-                if (trg.pos) {
-                  grp.curPos = [lerp(grp.curPos[0], trg.pos[0], t), lerp(grp.curPos[1], trg.pos[1], t), lerp(grp.curPos[2], trg.pos[2], t)];
-                }
-                if (trg.rot) {
-                  grp.curRot = [lerp(grp.curRot[0], trg.rot[0], t), lerp(grp.curRot[1], trg.rot[1], t), lerp(grp.curRot[2], trg.rot[2], t)];
-                }
-                if (trg.scale) {
-                  grp.curScale = [lerp(grp.curScale[0], trg.scale[0], t), lerp(grp.curScale[1], trg.scale[1], t), lerp(grp.curScale[2], trg.scale[2], t)];
-                }
-              }
-            }
-          }
-        }
+        pose(tn, actions[ln.do], elapsed);
       } else if (ln.what === "dim") {
         // M10: down to <= 25% of lit brightness over 6..10 s (use 8.0 s)
         const dT = smoothstep(0, 8.0, elapsed);
@@ -2060,6 +2292,7 @@
       else tn.inviteGlow += (wantGlow - tn.inviteGlow) * 0.38;
     }
 
+    dryPaint();
     currentLineIndex = activeLine ? activeLine.n : null;
     currentInvitedId = latestInvited;
 
@@ -2186,6 +2419,8 @@
     const speaking = isAnyoneSpeaking(getStoryPosition() || 0);
 
     if (tn.state === "invited") {
+      const ln = timeline.find(l => l.thing === tn.id && l.what === "colour" && l.done == null && l.t0 != null);
+      if (ln) gateDone(ln, true);
       tn.state = "colouring";
       tn.colourMode = "touch";
       tn.colourDurSec = 2.2; // 1.5..3 s (M10)
@@ -2235,11 +2470,12 @@
   }
 
   function handleStoryTap(cssX, cssY) {
+    if (gateTap(cssX, cssY)) return;
     // M12: the invited thing wins if the finger lands on it, or within 28 CSS px of its outline.
     const at = (dx, dy) => rayAt(cssX + dx, cssY + dy);
     const point = (r, t) => [lerp(r.a[0], r.b[0], t), lerp(r.a[1], r.b[1], t), lerp(r.a[2], r.b[2], t)];
     for (const tn of storyNodes) {
-      if (tn.state !== "invited") continue;
+      if (tn.state !== "invited" || gate && gate.tn === tn && gate.w.type !== "touch") continue;
       for (const reach of [0, 9, 18, SLEEPY_MARGIN_PX - 1]) {
         for (let k = 0; k < (reach ? 12 : 1); k++) {
           const r = at(Math.cos(k * Math.PI / 6) * reach, Math.sin(k * Math.PI / 6) * reach);
@@ -2260,21 +2496,35 @@
     if (best) triggerThingTouch(best, point(br, bt));
   }
 
+  function nearHit(tn, x, y, reach) {
+    for (const d of [0, 9, 18, reach]) for (let k = 0; k < (d ? 12 : 1); k++) {
+      const ray = rayAt(x + Math.cos(k * Math.PI / 6) * d, y + Math.sin(k * Math.PI / 6) * d), t = rayHit(tn, ray);
+      if (t < Infinity) return [lerp(ray.a[0], ray.b[0], t), lerp(ray.a[1], ray.b[1], t), lerp(ray.a[2], ray.b[2], t)];
+    }
+    return null;
+  }
+
   function wakeFromRest() {
+    dozing = false; missed = 0;
     lastTouchWallMs = performance.now();
     resting = false;
   }
 
+  let mine = false;
+  canvas.addEventListener("pointercancel", () => { isDragging = false; mine = false; carrying = null; painting = false; pointerDownPos = null; });
   canvas.addEventListener("pointerdown", e => {
     wakeFromRest();
     if (screenMode === "end") { leaveStory(); return; }
     pointerDownPos = { x: e.clientX, y: e.clientY };
     pointerMoved = false;
     isDragging = true;
+    if (screenMode === "story" && gateDown(e.clientX, e.clientY)) { mine = true; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} return; }
+    mine = false;
     try { canvas.setPointerCapture(e.pointerId); } catch (_) {}
   });
   canvas.addEventListener("pointermove", e => {
     if (!isDragging || !pointerDownPos) return;
+    if (mine) { gateMove(e.clientX, e.clientY); return; }
     const dx = e.clientX - pointerDownPos.x;
     const dy = e.clientY - pointerDownPos.y;
     if (Math.hypot(dx, dy) > 10) pointerMoved = true;
@@ -2288,6 +2538,7 @@
   canvas.addEventListener("pointerup", e => {
     if (!isDragging) return;
     isDragging = false;
+    if (mine) { mine = false; gateUp(); pointerDownPos = null; return; }
     if (!pointerMoved && screenMode === "story") {
       handleStoryTap(e.clientX, e.clientY);
     } else if (!pointerMoved && screenMode === "world") {
@@ -2320,6 +2571,7 @@
     }
     if (screenMode === "story" && e.code === "Space") {
       e.preventDefault();
+      if (gateHelp()) return;
       if (currentInvitedId) {
         const inv = storyNodeById.get(currentInvitedId);
         if (inv) triggerThingTouch(inv, inv.worldCenter);
@@ -2338,9 +2590,10 @@
     let cur = { pos: kfs[0].pos.slice(), target: kfs[0].target.slice(), fov: kfs[0].fov || 48 };
     for (let i = 1; i < kfs.length; i++) {
       const k = kfs[i];
-      if (pos < k.at) break;
+      if (pos < k.at) { k.t0 = null; continue; }
       const dur = Math.max(0.01, k.dur || 6.0);
-      const t = smoothstep(0, dur, pos - k.at);
+      if (k.t0 == null) k.t0 = playClock - (pos - k.at);
+      const t = smoothstep(0, dur, playClock - k.t0);
       cur.pos = [lerp(cur.pos[0], k.pos[0], t), lerp(cur.pos[1], k.pos[1], t), lerp(cur.pos[2], k.pos[2], t)];
       cur.target = [lerp(cur.target[0], k.target[0], t), lerp(cur.target[1], k.target[1], t), lerp(cur.target[2], k.target[2], t)];
       cur.fov = lerp(cur.fov, k.fov || 48, t);
@@ -2422,25 +2675,23 @@
     if (screenMode === "end" && endStartWallMs != null) {
       endFadeAlpha = clamp((nowWall - endStartWallMs) / (END_FADE_SEC * 1000), 0, 1);
       document.getElementById("end-fade").style.opacity = endFadeAlpha.toFixed(3);
+      const fade = 1 - clamp((nowWall - endStartWallMs) / 25000, 0, 1);
+      try { bedEl.volume = fade; if (fade <= 0) bedEl.pause(); } catch (_) {}
     }
 
     // Advance story clock
     if (screenMode === "story" && activeStory) {
-      if (!activeStory.voice && audioPlaying) {
+      if (!activeStory.voice && audioPlaying && !holding) {
         storyClockSec = Math.min(activeStory.length, storyClockSec + dt);
       }
       const pos = getStoryPosition();
       const jumped = Math.abs(pos - lastStoryPosSeen) > 3.0;
       lastStoryPosSeen = pos;
+      if (audioPlaying) playClock += dt;
+      if (jumped) { for (const ln of timeline) if (ln.at > pos) { ln.t0 = null; ln.done = null; ln.autoE = null; } for (const k of (activeStory.scene.camera || {}).keyframes || []) k.t0 = null; }
       evaluateStoryTimeline(pos, jumped);
+      wait(dt, pos);
 
-      // M22: sync bed to voice during silence if drift > 0.5 s
-      if (activeStory.voice && activeStory.bed && persist.settings.music && !voiceEl.paused && nowWall - lastBedSyncWallMs > 400) {
-        lastBedSyncWallMs = nowWall;
-        if (Math.abs(bedEl.currentTime - voiceEl.currentTime) > 0.5 && !isAnyoneSpeaking(pos)) {
-          try { bedEl.currentTime = voiceEl.currentTime; } catch (_) {}
-        }
-      }
     }
 
     if (!gl || webglLost) return;
@@ -2454,6 +2705,7 @@
       renderWorld(nowWall);
     } else if (activeStory) {
       renderStory(nowWall, dt);
+      showHint();
     }
 
     frameStats.buffers = liveBuffers.size;
@@ -2540,7 +2792,7 @@
 
     const cam = evalStoryCamera(pos);
     const aspect = cssWidth / Math.max(1, cssHeight);
-    const proj = mat4Perspective((cam.fov || 48) * Math.PI / 180, aspect, 0.15, 80);
+    const proj = mat4Perspective((cam.fov || 48) * Math.PI / 180, aspect, 0.06, 80);
     const view = mat4LookAt(cam.pos, cam.target, [0, 1, 0]);
     const vp = mat4Mul(proj, view);
     currentVP = vp;
@@ -2561,6 +2813,7 @@
       unlitTint: [0.19, 0.20, 0.27]
     };
 
+    if (audioPlaying) movePieces(dt);
     // Pass 1: compute world matrices for each thing (resolving attachTo)
     const thingWorldMat = new Map();
     for (const tn of storyNodes) {
@@ -2624,7 +2877,7 @@
       for (const sm of sn.subMeshes) {
         let model = m;
         for (const g of sm.groupChain || []) model = mat4Mul(model, mat4Compose(g.curPos, g.curRot, g.curScale));
-        drawGpuMesh(sm.mesh, vp, model, { ...baseUniforms, colorAmount: w ? w.amount : (sn.def.amount ?? 1), spreadOrigin: w ? w.spreadOrigin : [0, 0, 0], spreadRadius: w ? w.spreadRadius : 1,
+        drawGpuMesh(sm.mesh, vp, model, { ...baseUniforms, colorAmount: w ? w.amount : (sn.def.amount ?? 1), spreadOrigin: w ? w.spreadOrigin : [0, 0, 0], spreadRadius: w ? w.spreadRadius : 1, brush: w ? w.brush : null,
           inviteGlow: w ? w.inviteGlow * (w.def.glow ?? 1) : 0, dimFactor: w ? w.dimFactor : (sn.def.dim ?? 1), pulse: 0, ripple: 0, keepsake: false });
       }
     }
@@ -2636,6 +2889,7 @@
         continue;
       }
       const baseM = thingWorldMat.get(tn.id) || mat4Identity();
+      tn.lastMat = baseM;
       let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
       let sumX = 0, sumY = 0, visCount = 0;
       const seen = [];
@@ -2668,7 +2922,8 @@
           spreadRadius: tn.spreadRadius,
           inviteGlow: tn.inviteGlow * (tn.def.glow ?? 1),
           dimFactor: tn.dimFactor * (tn.idleLight || 1),
-          pulse: tn.pulseTimer,
+          pulse: Math.max(tn.pulseTimer, tn.ask || 0),
+          brush: tn.brush,
           ripple: tn.rippleTimer,
           keepsake: tn.keepsakeActive
         });
@@ -2771,6 +3026,7 @@
 
   // ---------- Visibility Handling (M19) ----------
   document.addEventListener("visibilitychange", () => {
+    if (document.hidden && holding) { if (gate) gateDone(gate.ln, true); letGo(); } // the phone's been locked: carry on without them
     if (!document.hidden && screenMode === "story" && activeStory) {
       const pos = getStoryPosition();
       if (pos != null) {
@@ -2784,6 +3040,7 @@
   function syncSettingsUI() {
     document.getElementById("tog-music").setAttribute("aria-checked", String(persist.settings.music));
     document.getElementById("tog-words").setAttribute("aria-checked", String(persist.settings.words));
+    document.getElementById("tog-wait").setAttribute("aria-checked", String(persist.settings.wait !== false));
   }
   document.getElementById("btn-settings").addEventListener("click", () => {
     syncSettingsUI();
@@ -2799,7 +3056,7 @@
     syncSettingsUI();
     if (activeStory && activeStory.bed) {
       if (persist.settings.music && audioPlaying) {
-        try { bedEl.currentTime = voiceEl.currentTime; bedEl.play().catch(() => {}); } catch (_) {}
+        try { bedEl.loop = true; bedEl.play().catch(() => {}); } catch (_) {}
       } else {
         try { bedEl.pause(); } catch (_) {}
       }
@@ -2810,6 +3067,11 @@
     saveStorage();
     syncSettingsUI();
     if (activeStory) evaluateStoryTimeline(getStoryPosition() || 0, false);
+  });
+  document.getElementById("tog-wait").addEventListener("click", () => {
+    persist.settings.wait = persist.settings.wait === false;
+    saveStorage();
+    syncSettingsUI();
   });
   document.getElementById("btn-forget").addEventListener("click", () => {
     document.getElementById("confirm-forget").classList.add("open");
@@ -2838,7 +3100,7 @@
     const s = pendingResumeStory;
     pendingResumeStory = null;
     document.getElementById("sheet-resume").classList.remove("open");
-    if (s) { delete resumePoints[s.id]; openStory(s, 0); }
+    if (s) { justListening = isFinished(s.id); delete resumePoints[s.id]; openStory(s, 0); }
   });
 
   // ---------- Read-Only Test-Facing Contract (§4) ----------
@@ -2884,6 +3146,13 @@
         textures: liveTextures.size,
         pixelRatio: frameStats.pixelRatio
       };
+    },
+    waiting() { // what it's waiting for, if it's waiting, and where on the screen
+      const css = q => projectToCss(currentVP, q, cssWidth, cssHeight);
+      let at = null;
+      if (gate && gate.tn && gate.w.type === "carry") at = pieces.filter(p => p.ln === gate.ln && p.state === "loose" && p.pos).map(p => { const a = css(p.pos), b = css(p.home); return a && b ? { x: a.x, y: a.y, hx: b.x, hy: b.y } : null; }).filter(Boolean);
+      if (gate && gate.tn && gate.w.type === "find") at = gate.w.parts.filter(n => !(gate.ln.found || []).includes(n)).map(n => { const g = gate.tn.namedGroups.get(n), c = transformPoint(gate.tn.lastMat || mat4Identity(), g.curPos); return css([c[0], c[1] + 0.1, c[2]]); }).filter(Boolean).map(q => ({ x: q.x, y: q.y }));
+      return { holding, dozing, for: gate ? gate.ln.thing : null, how: gate ? gate.w.type : null, at };
     }
   });
   Object.defineProperty(window, "baurbug", { value: api, writable: false, configurable: false });

@@ -13,7 +13,7 @@ WX,WW,WY,WH=-.3,1.36,.98,1.12                                         # the wind
 L,Rr=-1.62,1.62
 back=[box((WX-WW/2-L,2.5,.1),((L+WX-WW/2)/2,1.25,-1.05),WALL),box((Rr-(WX+WW/2),2.5,.1),((Rr+WX+WW/2)/2,1.25,-1.05),WALL),box((WW,WY,.1),(WX,WY/2,-1.05),WALL),box((WW,2.5-WY-WH,.1),(WX,(2.5+WY+WH)/2,-1.05),WALL)]
 # a little window in the kitchen, only seen from outside: a warm square
-back+=[box((.5,.5,.02),(1.12,1.5,-1.115),'#caa25a',emissive=.35),box((.6,.05,.05),(1.12,1.23,-1.13),WOOD),box((.6,.05,.05),(1.12,1.77,-1.13),WOOD),box((.05,.56,.05),(.84,1.5,-1.13),WOOD),box((.05,.56,.05),(1.4,1.5,-1.13),WOOD),box((.03,.5,.03),(1.12,1.5,-1.13),WOOD)]
+back+=[box((.5,.5,.02),(1.33,1.5,-1.115),'#caa25a',emissive=.35),box((.6,.05,.05),(1.33,1.23,-1.13),WOOD),box((.6,.05,.05),(1.33,1.77,-1.13),WOOD),box((.05,.56,.05),(1.05,1.5,-1.13),WOOD),box((.05,.56,.05),(1.61,1.5,-1.13),WOOD),box((.03,.5,.03),(1.33,1.5,-1.13),WOOD)]
 T['house']=dict(center=[0,1.4,0],glow=.3,touch=dict(type='pulse'),parts=back+[
     box((3.34,.12,2.2),(0,-.06,0),FLOOR),box((.1,2.5,2.1),(L-.03,1.25,0),WALL2),box((.1,2.5,2.1),(Rr+.03,1.25,0),WALL2),
     box((.07,2.5,.95),(.62,1.25,-.56),WALL2),                                                       # between the bedroom and the kitchen
@@ -36,7 +36,7 @@ T['bed']=dict(center=[BX,.4,BZ],touch=dict(type='pulse'),parts=[
 k=kevin();k[0]['pos']=[BX+.42,.6,BZ];k[0]['rot']=[0,1.5,1.571]
 T['kevin']=dict(center=[BX-.1,.62,BZ],idle=dict(type='breathe',amp=.012,speed=1.1),touch=dict(type='hop',amp=.07,dur=1.1),parts=k)
 T['hat']=dict(center=[BX-.7,.62,BZ],attachTo='kevin',attachPart='head',attachOffset=[0,0,0],touch=dict(type='nod',amp=.12,dur=1.),parts=[group('crown',(-.05,.175,-.03),crown(),rot=(-.12,0,.38))])
-sh=lambda s:[group('shutter-'+('l' if s<0 else 'r'),(WX+s*WW/2,WY+WH/2,-1.12),[box((.5,WH,.04),(s*.25,0,0),'#5f8f7d')]+[box((.4,.03,.05),(s*.25,-.42+i*.12,0),'#4d7a69') for i in range(8)],rot=(0,s*.25,0))]
+sh=lambda s:[group('shutter-'+('l' if s<0 else 'r'),(WX+s*WW/2,WY+WH/2,-1.12),[box((WW/2-.01,WH-.03,.04),(s*WW/4,0,0),'#5f8f7d')]+[box((WW/2-.12,.03,.055),(s*WW/4,-.42+i*.12,0),'#4d7a69') for i in range(8)]+[ball(.03,(s*(WW/2-.08),0,.03 if s<0 else .03),'#e8c46a',seg=8)],rot=(0,3.1416*(1 if s>0 else -1),0))]
 T['window']=dict(center=[WX,WY+WH/2,-1.05],touch=dict(type='pulse'),parts=[box((WW+.2,.07,.3),(WX,WY-.035,-1.05),WOOD),box((WW+.16,.07,.14),(WX,WY+WH+.035,-1.05),WOOD),box((.07,WH,.14),(WX-WW/2-.035,WY+WH/2,-1.05),WOOD),box((.07,WH,.14),(WX+WW/2+.035,WY+WH/2,-1.05),WOOD)]+sh(-1)+sh(1))
 T['hill']=dict(center=[0,1.2,-9],glow=.22,idle=dict(type='breathe',amp=.0),touch=dict(type='pulse'),parts=[dict(type='ground',size=[30,34],segments=[52,58],pos=[0,-.13,-15],hills=HILLS,color='#5f8a62')])
 # the wall wanders across, with the gate in it
@@ -46,7 +46,14 @@ for i,x in enumerate(wx):
     z=GZ+.22*math.sin(x*1.1+.6)-.2*math.sin(GX*1.1+.6)
     if GX-.52<x<GX+.52:continue
     for row in range(2):stones.append(box((.34+R.uniform(-.05,.04),.17,.24),on(x+row*.12+R.uniform(-.03,.03),z,.08+row*.16),R.choice(['#8b8791','#7c7883','#96919a']),rot=(0,R.uniform(-.2,.2),R.uniform(-.07,.07))))
-T['wall']=dict(center=list(on(-1.2,GZ,.2)),touch=dict(type='pulse'),parts=stones)
+zz=lambda x:GZ+.22*math.sin(x*1.1+.6)-.2*math.sin(GX*1.1+.6)
+FALLEN=[];kept=[]
+for st in stones:
+    x,y,z=st['pos']
+    if len(FALLEN)<3 and y-g(x,z)>.2 and any(abs(x-t)<.19 for t in(-.95,-.6,-.22)) and all(abs(x-f['pos'][0])>.3 for f in FALLEN):FALLEN.append(st)
+    else:kept.append(st)
+LIE=((-.8,GZ+.6),(-.3,GZ+.95),(.35,GZ+.62));fallen=[group('stone-'+str(i),on(*LIE[i],.07),[dict(st,pos=[0,0,0],rot=[0,0,0],size=[.36,.18,.25])],rot=(.1,.5-i*.7,.06)) for i,st in enumerate(FALLEN)]
+T['wall']=dict(center=list(on(-1.0,GZ,.2)),touch=dict(type='pulse'),parts=kept+fallen)
 gy=g(GX,GZ);bars=[box((.8,.035,.03),(.42,.1+i*.105,0),'#9a7354') for i in range(5)]+[box((.05,.56,.04),(.03,.3,0),'#9a7354'),box((.05,.56,.04),(.8,.3,0),'#9a7354'),box((.9,.03,.028),(.42,.31,0),'#8a6547',rot=(0,0,.5))]
 T['gate']=dict(center=[GX,gy+.35,GZ],touch=dict(type='pulse'),parts=[box((.09,.8,.09),(GX-.46,gy+.36,GZ),'#8a6547'),box((.09,.8,.09),(GX+.46,gy+.36,GZ),'#8a6547'),group('gate-leaf',(GX+.46,gy+.02,GZ+.04),bars,rot=(0,-1.05,0))])
 PX,PZ=-1.0,-12.0;py=g(PX,PZ)
@@ -97,7 +104,7 @@ scenery=[dict(parts=[dict(type='copies',maxBatchTriangles=9000,template=[box((.0
     dict(**{'with':'hill'},parts=[box((3.8,.5,2.6),(0,-.38,0),'#5f8a62'),box((9,.3,9),(0,-.34,5.4),'#5f8a62')]+[ball((.2,.16,.16),(x,.04,-1.3),'#6f9a62',seg=9) for x in(-1.5,-1.2,.75,1.45)]+[ball(.045,(x,.16+.03*(i%2),-1.36),c,seg=7) for i,(x,c) in enumerate(((-1.55,'#d98aa8'),(-1.35,'#e8c46a'),(-1.12,'#d98aa8'),(.7,'#e8c46a'),(.85,'#d98aa8'),(1.42,'#e8c46a'),(1.55,'#d98aa8')))])]
 r3=lambda v:[round(q,3) for q in v]
 def mv(part,pos=None,rot=None,scale=None):return dict(part=part,**({'pos':r3(pos)} if pos else {}),**({'rot':r3(rot)} if rot else {}),**({'scale':r3(scale)} if scale else {}))
-KW=(WX-.3,.2,-.66)                                                      # where he stands to look out
+KW=(WX-.3,.2,-.48)                                                      # where he stands to look out
 GF=on(GX+.05,GZ+.8,-.02);GB=on(GX,GZ-.75,-.02);GF2=on(GX-.75,GZ+.95,-.02);U1=on(TX-.42,TZ+.95,-.02);U2=on(TX+.42,TZ+1.0,-.02);UB=on(TX-.6,TZ+.4,-.02)
 top1=on(-.35,-13.35,-.02);top2=on(-1.55,-13.5,-.02)
 AC={'roll-one-side':dict(dur=2.6,targets=[mv('kevin',(BX+.42,.6,BZ),(0,.25,1.571))]),'roll-other-side':dict(dur=3.,targets=[mv('kevin',(BX+.42,.6,BZ),(0,2.85,1.571))]),
@@ -117,20 +124,26 @@ AC={'roll-one-side':dict(dur=2.6,targets=[mv('kevin',(BX+.42,.6,BZ),(0,.25,1.571
  'sit-beside':dict(dur=5.2,targets=[mv('sheep-two',(U2[0],U2[1]-.12,U2[2]),(0,-2.75,0)),mv('sheep-two-legs',None,None,(1,.45,1))]),
  'lie-down':dict(dur=3.4,byThing={'sheep-one':[mv('sheep-one',(U1[0],U1[1]-.2,U1[2])),mv('sheep-one-legs',None,None,(1,.1,1)),mv('sheep-one-head',(.27,.34,.03),(.2,-.3,-.35))],'sheep-two':[mv('sheep-two',(U2[0],U2[1]-.2,U2[2])),mv('sheep-two-legs',None,None,(1,.1,1)),mv('sheep-two-head',(.27,.34,.03),(.2,.3,-.35))],'bell':[mv('bell',(.03,-.02,.02),(.5,0,.9))]}),
  'shut-eyes':dict(dur=2.,byThing={'sheep-one':[mv('sheep-one-awake',None,None,(1,.1,1))],'sheep-two':[mv('sheep-two-awake',None,None,(1,.1,1))]}),
- 'chin-on-sill':dict(dur=3.6,targets=[mv('kevin',(WX-.2,.2,-.66),(.1,3.14,0)),mv('head',(0,.95,.3),(-.06,0,0))]),
- 'shut-one-eye':dict(dur=2.2,targets=[mv('lid-one',None,None,(1,1,1))]),'shut-other-eye':dict(dur=2.6,targets=[mv('lid-other',None,None,(1,1,1)),mv('head',(0,.93,.31),(.04,0,.13))])}
-AC['put-the-wall-back']=dict(dur=.2,targets=[mv('front',None,None,(1,1,1))]);AC['get-up']['targets']=AC['get-up']['targets'][:1]
+ 'chin-on-sill':dict(dur=3.6,targets=[mv('kevin',(WX-.2,.31,-.6),(.06,3.14,0)),mv('head',(0,.95,.42),(-.04,0,0))]),
+ 'shut-one-eye':dict(dur=2.2,targets=[mv('lid-one',None,None,(1,1,1))]),'shut-other-eye':dict(dur=2.6,targets=[mv('lid-other',None,None,(1,1,1)),mv('head',(0,.935,.42),(.02,0,.1))])}
+AC['open-shutters']=dict(dur=2.8,targets=[mv('shutter-l',None,(0,-.22,0)),mv('shutter-r',None,(0,.22,0))]);AC['put-the-wall-back']=dict(dur=.2,targets=[mv('front',None,None,(1,1,1))]);AC['get-up']['targets']=AC['get-up']['targets'][:1]
 C=lambda at,thing,do:dict(at=at,thing=thing,do=do)
-CU=[C(318.,'house','put-the-wall-back'),C(26.4,'kevin','lie-back'),C(29.6,'bed','fold-back'),C(30.0,'kevin','get-up'),C(32.1,'hat','straighten'),C(34.3,'kevin','go-to-window'),
+CU=[C(318.,'house','put-the-wall-back'),C(26.4,'kevin','lie-back'),C(29.6,'bed','fold-back'),C(30.0,'kevin','get-up'),C(34.3,'kevin','go-to-window'),
  C(52.0,'sheep-one','walk-on-one'),C(62.2,'sheep-two','walk-on-two'),C(101.4,'sheep-two','look-up'),C(114.6,'sheep-two','look-down'),
  C(138.4,'sheep-one','to-the-gate'),C(147.,'sheep-two','to-the-gate'),C(159.6,'sheep-two','and-out'),C(196.4,'sheep-one','back-up'),C(206.6,'sheep-two','back-up'),
  C(305.6,'sheep-two','shut-eyes'),C(300.,'sheep-one','shut-eyes')]
+# what there is to do. Anything not in here just wants touching
+PLAY={3:dict(type='touch'),4:dict(type='touch'),5:False,6:dict(type='touch',do='straighten'),7:dict(type='touch',do='open-shutters'),8:dict(type='paint',size=1.5,dabs=7),
+ 21:dict(type='paint',size=.62,dabs=7),26:dict(type='carry',pieces=[dict(part='stone-'+str(i),home=r3(st['pos']),rot=r3(st.get('rot',(0,0,0)))) for i,st in enumerate(FALLEN)]),
+ 30:dict(type='touch'),32:dict(type='touch'),34:dict(type='paint',size=.42,dabs=6),35:dict(type='find',parts=['frog-one','frog-two'],size=.45),38:dict(type='touch'),39:dict(type='paint',size=.5,dabs=7),
+ 45:dict(type='carry',pieces=[dict(part='hat-one-in',**{'from':[.24,.86]},big=1.7)]),47:dict(type='carry',pieces=[dict(part='hat-two-in',**{'from':[.72,.86]},big=1.7)]),
+ 51:dict(type='paint',size=3.4,dabs=8),53:dict(type='paint',size=3.4,dabs=6)}
 K=lambda at,dur,pos,target,fov:dict(at=at,dur=dur,pos=r3(pos),target=r3(target),fov=fov)
 CAM=[K(0,0,(0,1.75,8.3),(0,1.45,0),47),K(8,20,(-.14,1.6,7.9),(-.14,1.4,0),46),
- K(35.6,6.4,(.12,1.6,.1),(.1,1.72,-8),50),K(39.8,7.5,(.1,3.7,-5.2),(-.05,3.25,-14),56),
- K(100.,7.,(-.1,3.9,-5.6),(-.3,4.3,-14),54),K(117.,7.,(.1,3.7,-5.2),(.05,3.0,-14),56),
+ K(35.6,6.4,(.0,1.6,2.2),(-.2,1.5,-8),50),K(39.0,7.5,(.1,3.7,-5.2),(-.05,3.25,-14),56),
+ K(100.,7.,(-.1,3.9,-5.6),(-.45,4.5,-14),50),K(117.,7.,(.1,3.7,-5.2),(.05,3.0,-14),56),
  K(163.,7.,(-.85,3.5,-7.7),(-1.02,2.1,-12.4),50),K(190.,7.5,(.45,4.1,-7.2),(.5,3.75,-14),56),
  K(257.,9.,(.2,10.2,-1.5),(-.1,2.2,-15.5),56),K(282.,8.,(.55,4.0,-7.9),(.6,3.5,-14),53),K(303.,7.,(.6,4.3,-8.),(.35,5.0,-15),56),
  K(319.5,6.5,(-1.2,3.2,-7.6),(-7.5,9.5,-5.),54),K(325.,8.5,(-.16,1.9,-6.9),(-.1,1.62,-1),46),K(342.,9.,(-.42,1.72,-4.5),(-.4,1.5,-1),44),K(357.,9.,(-.1,1.95,-7.2),(-.05,1.7,-1),46),
  K(379.,9.,(-.2,1.6,-4.9),(-.2,1.38,-1),42)]
-out(dict(format='scene-format/1',sky='#15121c',fog=dict(color='#191522',near=22.,far=60.),light=dict(dir=[-.35,.8,.5],color='#e8c46a',ambient='#4a4152'),camera=dict(keyframes=CAM),things=T,actions=AC,cues=CU,scenery=scenery,keepsakes={}),os.path.join(os.path.dirname(os.path.abspath(__file__)),'kevin-counts-sheep.json'))
+out(dict(format='scene-format/1',sky='#15121c',fog=dict(color='#191522',near=22.,far=60.),light=dict(dir=[-.35,.8,.5],color='#e8c46a',ambient='#4a4152'),camera=dict(keyframes=CAM),things=T,actions=AC,cues=CU,waitsUntil=280,play=PLAY,scenery=scenery,keepsakes={}),os.path.join(os.path.dirname(os.path.abspath(__file__)),'kevin-counts-sheep.json'))
