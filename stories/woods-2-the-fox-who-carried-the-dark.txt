@@ -1,0 +1,61 @@
+title: The fox who carried the dark
+road: woods 2
+voice: george
+finds: acorn
+leaves: tin-lantern | a tin lantern | a small tin lantern, not lit
+---
+wood | There was a fox, who had a very important job. | 2
+fox | Nobody had given it to him. He'd just noticed that it needed doing. | 3
+dusk | Every evening, somebody had to bring the dark. | 2.4
+. | And as far as he could see, it was him. | 3
+hill | He'd worked it out. He'd start at the top of the hill, when the sun was going. | 1.8
+fox>run | And he'd run down through the trees. | 1.6
+dusk+ | And when he looked behind him, there it was. It had followed him down. | 3
+. | So it was heavy work. | 1.6
+. | He had to do the oak trees, and he had to do the ditch. | 1.4
+ditch | You can't miss the ditch. It fills up from the bottom. | 2.6
+hedge | He had to do under the hedge, and he had to do behind the shed. | 1.8
+river | And he had to do the river last, because it hangs on to the light as long as it can. | 3
+. | And then he had to stay up, all night, in case it slipped. | 3
+fox+ | And he never told anybody he was tired. | 1.8
+. | He thought, if I stop, it won't get dark. | 1.6
+. | And if it doesn't get dark, nobody'll be able to go to sleep. | 2
+. | And it'll be my fault. | 4
+owl | The owl said, you look dreadful. | 1.8
+. | He said, I'm fine. | 2.4
+hedgehog | The hedgehog said, have you thought about having a lie down? | 1.8
+. | He said, I can't. I've got the dark to do. | 2.4
+. | And the hedgehog looked at him for a long time. Hedgehogs do know things, but they like you to get there by yourself. | 3.6
+hill+ | And then one evening he got to the top of the hill, and he sat down, just for a second. | 2.4
+acorn | He found an acorn, and he looked at that. | 2.4
+. | And the sun was very low, and the grass was still warm. | 3
+fox>lie-down | And he put his chin on his paws. | 3
+. | Just for a second. | 4
+fox>sleep | And he went to sleep. | 4.4
+sky | And the sky went orange. | 3
+. | And it went pink. | 3
+. | And then it went that blue that hasn't got a name. | 4
+ditch+ | And the ditch filled up, from the bottom. | 3.4
+hedge+ | And it got dark under the hedge. And it got dark behind the shed. | 3
+river+ | And the river hung on to the light, as long as it could. And then it let go. | 4
+stars | And the stars came out, in no particular order. | 3.4
+. | And it was a lovely dark. It was one of the best they'd ever had. | 4
+owl+ | And the owl looked down, and saw him, and didn't say a word. | 3
+hedgehog+ | And the hedgehog came all the way up the hill. It took ages. | 1.8
+. | And it lay down next to him, but not too near. | 4
+fox>wake-a-bit | And in the very middle of the night, the fox opened one eye. | 2.4
+. | And it was dark. | 3.4
+. | And he hadn't done it. | 4
+. | And he lay there, and waited to feel terrible. | 3
+. | And it didn't come. | 3.4
+. | What came was, oh. | 3
+. | It knows the way. | 4.4
+. | It always did. I was only ever running in front of it. | 4.6
+sky- | He could have got up. But there wasn't anything that needed him to. | 4
+river- | It was all being done. | 4
+tin-lantern* | There was a little tin lantern, by the path, that nobody had lit. Nobody had needed to. | 4.6
+fox>sleep | So he put his chin back where it had been. The place was still warm. | 4.6
+. | You can put it down, now. | 4
+. | Whatever it is. | 5
+. | It knows the way. | 7
+. | It's dark, and you didn't have to do a thing. | 12

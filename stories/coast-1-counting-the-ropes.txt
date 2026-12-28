@@ -1,0 +1,62 @@
+title: Counting the ropes
+road: coast 1
+voice: emma
+finds: -
+leaves: small-knot | a small knot | a knot in a short end of rope, worn very smooth
+---
+sea | The sea had gone out for the night. | 2
+. | It hadn't gone far. It was only just down there, turning over. | 3
+houses | On this shore, the houses float. | 1.6
+. | Not all the time. Only when the water comes up to fetch them. | 2.4
+ropes | So every house has got a rope, and every rope's got a post. | 1.8
+. | And every night, before the lamps go out, somebody walks along and makes sure. | 3
+lamp | Tonight it's an old woman, with a lamp. | 1.6
+woman | She's done it a great many times. She doesn't hurry it. | 2.8
+rope-one | She puts her hand on the first rope. | 1.6
+. | Her grandmother made the middle of this one. | 1.8
+. | Somebody else's grandmother made the end. | 2.6
+. | It's a good rope. That's one. | 3
+house-one | In the first house, they've already gone to sleep. You can tell, because it's stopped creaking. | 3
+rope-two | She puts her hand on the second rope. | 1.8
+. | It's a bit damp. It's been thinking about the sea. | 2.6
+house-two | In the second house, somebody's still up, washing a bowl. | 1.6
+. | They wave through the window. She waves the lamp. | 3.2
+rope-three | The third rope's new. | 1.4
+. | It was finished this spring, and everybody on the shore put a bit in. | 1.8
+. | Even the baby. You can see which bit. | 3
+house-three | There's a small light in the third house, down near the floor. | 1.6
+. | Somebody little doesn't like the dark. | 1.6
+. | So the dark's agreed to stay outside, and wait for them there. | 3.4
+frogs | Behind the houses, in the wet ground, the frogs have started. | 1.8
+. | One goes first. There's always one that goes first. | 2.2
+. | And then all of them. | 3.4
+. | It sounds like laughing. It's where the word comes from. | 3
+rope-four | The fourth rope's got a knot in it, that nobody can undo. | 1.8
+. | Nobody's tried very hard. It isn't doing any harm. | 2.8
+house-four | It's a big house, the fourth one. There's nine of them in it. | 1.6
+. | And there's a pair of shoes outside for every one. She counts the shoes. | 2.8
+. | That's everybody. | 3.4
+rope-five | The last rope is hers. | 1.8
+. | She made this end of it herself. She was very small, and it's a bit lumpy. | 2.4
+. | It's held through every flood there's been. | 3.4
+stars | She puts the lamp down, and looks up for a minute. | 1.8
+. | There's a lot of them out. | 2.6
+. | She doesn't count those. They're not hers to tie up. | 3.6
+sea+ | The sea breathes in. | 3.4
+. | And out. | 4
+house-five | She goes up her own ladder. There's nine rungs. She knows them all by their voices. | 3
+. | And then she does the last thing. | 2
+bell-rope | She takes hold of the long line, that runs along the whole shore, from house to house to house. | 2
+bell-rope+ | And she gives it one pull. Only a little one. | 3
+. | And a long way down the dark, somebody gives it one pull back. | 4.4
+. | So that's all right, then. | 4
+lamp- | The lamp goes down. | 3.4
+house-two- | The bowl's been put away. | 3.4
+frogs- | The frogs have run out of things to laugh about. They'll think of some more tomorrow. | 4.4
+small-knot* | She's left a little knot on the step, for whoever's next. | 4.4
+sea+ | In. | 4.4
+. | And out. | 5.4
+. | You're tied on. | 3
+. | You can float, if you want to. | 7
+. | In. | 6
+. | And out. | 12

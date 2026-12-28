@@ -1,0 +1,63 @@
+title: The bear looks out
+road: snow 2
+voice: george
+finds: wooden-spoon
+leaves: blue-button | a blue button | a big blue coat button, with a bit of thread still in it
+---
+hill | There's a place on the hill where the snow's a slightly different shape. | 2
+. | That's the bear. | 3
+. | You can't see him. He's underneath. He's been in there since the leaves came down. | 2.8
+hole | There's just one small hole in the snow, about as big as a cup. | 1.8
+breath | And every now and again, a bit of warm comes out of it. | 3.4
+. | In. | 3
+. | And out. | 3.8
+den | It's not a bad place, inside. | 1.4
+. | It's exactly the same size as a bear. | 2
+leaves | He's got leaves, and he's got a bit of an old rug. | 1.8
+spoon | And he's got a wooden spoon, that he found. | 1.6
+. | It still smells a bit of beans. He's got his nose on it. | 3.4
+bear | And then, one day, right in the middle of the winter, the bear woke up. | 3
+. | He didn't mean to. | 1.8
+. | It was only half of him. It was mostly the ears. | 3
+. | He thought, is it time? | 2.6
+. | You can't tell, from the inside. That's the trouble with inside. | 3
+bear>push | So he put his nose up to the hole, and he pushed. | 2.8
+hole>open | And the snow went, flump. | 3
+sky | And there was the sky. | 2.4
+. | It was grey, and it was pink at the bottom. It hadn't quite made its mind up. | 3
+valley | And there was the whole valley. It was all still there. He was glad about that. | 3
+village | There were the houses, with their smoke going straight up. | 1.8
+porch | One of them had got its light on, in the daytime. He knew that one. | 3.2
+river | There was the river. It had got a lid on. | 1.6
+fish | And the fish were under it, going very slowly, and thinking about nothing. | 2.2
+. | He thought about the fish for a bit. | 3.4
+bird | There was one bird, on one tree. | 1.8
+. | It looked at the bear. The bear looked at it. | 2
+. | Neither of them had got anything they needed to say. | 3.4
+snowflake | And then a single bit of snow came down, and it landed on the end of his nose. | 2.4
+. | It sat there. | 2
+. | It was a very good one. It'd got all its corners. | 3
+. | And it didn't melt straight away. | 2.8
+. | And the bear thought, ah. | 2.4
+. | It's not time. | 3.4
+. | It's nobody's fault. It just isn't, yet. | 2.4
+. | And do you know, there's nothing nicer. | 1.8
+. | To wake up, and have a look, and find out there's still lots left. | 4
+bear>back-in | So he went back in, backwards. It's the only way to do it. | 2.6
+leaves+ | The leaves had kept his place. | 2
+. | They were still warm. | 3.4
+bear>curl | He went round once. | 2.4
+. | And he went round the other way. | 2.8
+. | And he let go of himself, all in one go, like a big coat coming off a hook. | 4
+snow | And it started to snow again. | 2.4
+hole>close | And it filled in the hole, very nearly. It left him the bit he needed. | 4
+village- | The smoke went on going up. | 3.4
+sky- | The sky made its mind up. It was going to be night. | 4
+bird- | The bird put its head away. | 4
+blue-button* | There's a blue button, out there on the snow. He's no idea where it's come from. He'll wonder about it in the spring. | 4.6
+porch+ | And down in the valley, that one little light's still on. | 4
+breath+ | In. | 5
+. | And out. | 6
+. | There's lots left. | 6
+. | In. | 7
+. | And out. | 12

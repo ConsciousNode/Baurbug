@@ -1,2 +1,34 @@
-# Baurbug
-Baūr,bug - Sleep Material
+# Baūrbug
+
+*baūr*, sleep. *bug*, material. The stuff that sleep's made of. (It's Thesuramos. It isn't about insects.)
+
+Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. If you stop touching it, it carries on by itself. If you fall asleep, you've won.
+
+**The app isn't here yet.** It's being built from [`spec/SPEC.md`](spec/SPEC.md). The stories are, though.
+
+## The stories
+
+| | road | read by |
+|---|---|---|
+| Kevin counts sheep | kevin 1 | George |
+| Taking the bell back | kevin 2 | George |
+| The night the fridge stopped | kevin 3 | George |
+| Counting the ropes | coast 1 | Emma |
+| The bath that went to sea | coast 2 | Emma |
+| A plate left out | snow 1 | George |
+| The bear looks out | snow 2 | George |
+| The stone in the wood | woods 1 | George |
+| The fox who carried the dark | woods 2 | George |
+| One window on | woods 3 | Emma |
+| The only star | stars 1 | Nicole |
+| The light who looked for the edge | stars 2 | Nicole |
+
+They're in [`stories/`](stories), as plain text you can just read. Some have been read out loud, in [`audio/`](audio). Each one leaves something small behind, and the next one on its road finds it.
+
+## Make your own
+
+**[MAKE-A-STORY.md](MAKE-A-STORY.md)** has all of it: how to write one, how to get the free voices, and how to read it yourself.
+
+## Who
+
+By Khamerron Kizer and Kehai Interim, [ConsciousNode SoftWorks](https://consciousnode.github.io). The language and the coast are Kham's. The stories are Kehai's. The voices are computers: [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0. The music was worked out by `tools/sound.py`, with no recordings in it. MIT.

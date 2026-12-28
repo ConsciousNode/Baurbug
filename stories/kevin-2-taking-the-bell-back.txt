@@ -1,0 +1,65 @@
+title: Taking the bell back
+road: kevin 2
+voice: george
+finds: little-bell
+leaves: bit-of-wool | a bit of wool | a small soft tuft of white wool, off a wall
+---
+bell | There was a bell on the window sill. | 1.6
+kevin | It wasn't Kevin's. | 1.4
+. | He'd looked, in case it had his name on. | 1.6
+. | It hadn't got anybody's name on. It was only a small bell. | 2.8
+. | But he knew whose it was. | 1.8
+hat | So he put his hat straight, and went out. | 3
+door | He left the door open behind him. He wasn't going to be long. | 2.8
+path | There's a path up the hill. | 1.2
+. | It doesn't go straight up. It goes round, and has a look at things. | 2.6
+bell+ | The bell went with him. Every time he took a step, it said something. | 1.8
+. | One. | 2.6
+. | Two. | 3.4
+puddle | There was a puddle in the way, with a star in it. | 1.8
+kevin>go-round | He went round. You can't step on a star. Somebody might be using it. | 3
+wall | Then there was the wall. | 1.4
+snail | There was a snail on the wall, going the other way. | 1.6
+. | They both stopped, to let each other past. | 2
+. | They were there for quite a long time. | 3.4
+gate | The gate was still open. | 1.4
+. | Nobody had shut it. | 2.6
+pond | The pond was asleep. | 1.4
+frogs | So were the frogs. They'd got one lily pad between them, and it was plenty. | 3
+kevin>tiptoe | Kevin went past on tiptoe. He's only got two toes on each foot, so it doesn't take long. | 3.4
+tree | And there was the tree. | 1.6
+flock | And there, underneath it, and all round it, and all down the other side, were the sheep. | 2.6
+. | They were all asleep. And they'd all still got their hats on. | 3
+kevin+ | Kevin looked at the first one. | 1.4
+. | It wasn't her. | 2
+. | He looked at the second one. | 1.4
+. | It wasn't her either. | 2.2
+. | So he started again. | 3.2
+sheep-one | And there she was. | 1.6
+. | She'd been the first one all along. He'd only been counting from the wrong side. | 3
+sheep-one+ | She opened one eye. | 2
+kevin>give-bell | He held out the bell. | 2.4
+bell>back-on | She put her head down, so he could reach. | 3
+bell+ | It didn't ring. It just sort of said, oh, there you are. | 3.6
+sheep-two | The second sheep moved over a bit. | 1.6
+. | There was a warm place in the grass, where she'd been. | 2.2
+kevin>sit-down | It was just about the size of a Kevin. | 3.4
+. | He wasn't stopping. He'd left the door open. | 2
+. | He was only going to see what it was like. | 3.2
+moon | The moon came round the side of the tree, very slowly, and had a look at them all. | 2.4
+. | It counted them. It got a different number. It didn't say anything. | 3.6
+flock>breathe | When a lot of sheep are asleep, the whole hill goes up and down. | 2.2
+. | Only a bit. | 1.8
+. | Up. | 3
+. | And down. | 4
+. | You wouldn't notice, unless you were lying on it. | 4
+door- | Down at the bottom, the door was still open. | 2
+. | Nothing went in. Nothing came out. It was just open, in case. | 4
+pond- | The pond went dark. | 3
+moon- | The moon went round to do the other side. | 4
+bit-of-wool* | In the morning, there'll be a bit of wool on Kevin's hat. | 2
+. | But he doesn't know that yet. | 5
+. | Up. | 5
+. | And down. | 6
+. | Up. | 7
+. | And down. | 12

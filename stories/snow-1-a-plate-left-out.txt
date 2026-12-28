@@ -1,0 +1,64 @@
+title: A plate left out
+road: snow 1
+voice: george
+finds: -
+leaves: wooden-spoon | a wooden spoon | an old wooden spoon, licked very clean
+---
+snow | It had been snowing since the afternoon. | 1.8
+. | It wasn't in a rush. It had got all night. | 2.8
+road | There was a road under there somewhere. | 1.6
+. | You could tell by the gap where there weren't any trees. | 2.6
+house | And at the end of the road, there was a house. | 1.6
+porch-light | And it had its porch light on. | 3
+kitchen | It was warm in the kitchen. They'd been cooking all day. | 1.8
+pot | There'd been a pot of beans, as big as a drum. | 1.6
+. | And they'd eaten, and they'd danced a bit, and they'd eaten again. | 2.6
+stairs | And now they'd all gone up. | 3
+plate | But there was one plate, still on the table. | 1.8
+. | It had a bit of everything on it. | 1.6
+candle | And a candle next to it, in a jar, so it couldn't get into any trouble. | 2.8
+. | Nobody in the house was going to eat it. | 1.6
+. | It was for whoever was hungry. | 3.4
+. | They do it every year. | 1.4
+. | Nobody ever says who it's for. You just put it out. | 3
+snow+ | It snowed. | 3.4
+clock | The clock did eleven. It did it quietly, because of the stairs. | 3.4
+coat | A long way up the road, there was somebody in a very big coat. | 2.2
+. | He'd walked a long way in it. | 1.8
+. | He'd got snow on his hat, and snow in his beard. And his boots were full of the other sort. | 3
+porch-light+ | He saw the light. | 2.4
+. | It was only a small one. But it's surprising how far they go. | 3.4
+gate | The gate was open. | 1.4
+steps | And somebody had swept the steps. | 2.4
+. | They'd got snow on them again, now. But you could see that they'd been swept. | 3
+coat>knock | He knocked. | 1.8
+. | He only did it once, and he did it with his glove on. | 3
+door | The door wasn't locked. | 3
+coat>sit | He sat down. The chair said something, and then it got used to him. | 2.8
+plate>eat | And he ate all of it. | 2.4
+. | He didn't hurry. He had the potatoes, and he had the beans. | 1.8
+. | He had the little cake, that was shaped like a fish. He looked at it for a while, first. | 3
+cat | The cat came down to see who it was. | 1.8
+. | She looked at his feet. | 1.6
+. | She counted. It was the right number. | 1.8
+cat>settle | So she got on his knee, and that was that settled. | 3.6
+candle+ | Nobody asked him anything. | 2
+. | That's the best bit about a plate. It doesn't want to know. | 4
+snow+ | It snowed. | 4
+coat>wash-up | After a bit, he washed up. | 1.6
+. | He did the fork. He did the plate. He put it back exactly where it had been. | 3
+coat>go | And he put the cat on the warm chair, and he put his hat on, and he went out, and he shut the door so gently that it didn't know it was shut. | 4
+. | In the morning, they'll come down. | 1.6
+. | And there'll be a clean plate. | 2
+. | And somebody'll say, well, was there anybody? | 1.8
+. | And nobody'll be able to tell. | 4
+. | Except the cat. And she's not saying. | 4.6
+candle- | The candle's gone out by itself. | 3.6
+kitchen- | The kitchen's gone the colour of the snow. | 4.4
+wooden-spoon* | He's left the spoon by the door. It's been licked very clean. | 5
+porch-light+ | They've left the porch light on. | 3.4
+. | They always leave it on. | 5
+. | You don't have to do anything about it. | 3.4
+. | It's on. | 6
+. | It's snowing. | 7
+. | It's on. | 12

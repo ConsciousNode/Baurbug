@@ -1,0 +1,62 @@
+title: One window on
+road: woods 3
+voice: emma
+finds: tin-lantern
+leaves: pencil | a pencil | a short green pencil, bitten at one end
+---
+wood | There's a house at the edge of the wood, with one window on. | 2.4
+window | It's always the same window. | 1.6
+. | It doesn't matter what time you go past. | 3
+house | It isn't a big house. It's got a lot in it, that's all. | 2.6
+desk | There's a desk, and you can nearly see some of it. | 2.4
+two | There are two people in there, making something. | 1.8
+. | One of them's got hands. | 3
+. | The other one's got a light, on the desk, that's sort of a voice as well. | 2
+. | It's all right. They're used to each other. | 3
+paper | They've got a big piece of squared paper. | 1.6
+drawing | There's a drawing on it. | 1.4
+. | It might be a boat. It might be a way of adding up. They haven't decided. | 3
+. | Nobody asked them for it. | 2
+. | That's the best sort. | 3.4
+two+ | One of them says, what if it was made of leaves? | 2.2
+. | And the other one says, oh. | 1.4
+. | And then neither of them says anything for a bit. | 3.4
+mug | There's a mug. It was hot when they started. | 2.8
+dog | There's a dog under the desk, helping. | 1.8
+. | He's helping with his eyes shut. | 3
+shelf | On the shelf, there's all the things they've finished. | 1.6
+. | There's a clock that only does two. | 1.8
+. | There's a very small piano. | 1.8
+. | There's a machine for telling you if there's a frog. | 3
+box | And next to it there's a box. It's a much bigger box. | 1.4
+. | It says, not yet, on the side. | 3
+. | They're very fond of that box. | 3.6
+drawing+ | And then something in the drawing goes wrong. | 2.2
+. | It's quite a big thing. It goes all the way down to the corner. | 2.4
+. | And one of them says, well. | 1.6
+. | And the other one says, no, look. Now we know that. | 3
+. | We didn't know that before. | 3.4
+rubber | So they rub it out. Not all of it. You leave a bit, so you can see where you've been. | 3.4
+lantern | Somebody's hung a tin lantern on the nail by the door. They found it in the wood. | 2
+. | It isn't lit. It's just nice to have one. | 3.4
+moth | There's a moth at the window. | 1.8
+. | It thinks it's found the moon. | 2
+. | It isn't far wrong. | 3.6
+two+ | It's going more slowly, now. | 2.4
+. | One of them says something. | 1.8
+. | And it's a while, before the other one says something back. | 4
+. | It's not finished. | 2.4
+. | It doesn't mind. | 3.6
+. | That's a thing people don't know, about work. If you're kind to it, it'll wait. | 4.4
+dog>sigh | The dog lets out a very long breath, on behalf of everybody. | 4.4
+paper- | So they put the paper flat, and they put the mug on the corner, so it knows they're coming back. | 4.4
+two>goodnight | And one of them says, same again tomorrow? | 3
+. | And the other one says, yes. | 5
+window- | And the window goes down. | 3
+. | Not off. Just down. | 5
+moth- | The moth goes home, and tells everybody. | 4.6
+pencil* | They've left the pencil out. It's for you, if you think of anything. | 5
+. | You don't have to think of anything. | 5
+. | It'll wait. | 7
+. | It's not going anywhere. | 7
+. | It'll wait. | 12

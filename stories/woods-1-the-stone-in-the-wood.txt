@@ -1,0 +1,56 @@
+title: The stone in the wood
+road: woods 1
+voice: george
+finds: -
+leaves: acorn | an acorn | one acorn, with its cup on
+---
+wood | In the middle of the wood, there was a stone. | 2
+stone | It was about as high as your knee, and it was flat on the top. | 2.6
+. | It had been there longer than the wood had. | 3
+. | And it was waiting. | 1.8
+. | It was quite sure it was waiting. It just couldn't remember what for. | 3.4
+beetle | In the mornings, a beetle came and stood on it, to get warm. | 1.8
+. | And the stone thought, is it you? Are you what I'm waiting for? | 2.2
+. | And the beetle said, no, I've just come for the sun. | 3
+bird | Then there was a bird, that came to crack a snail. | 1.4
+. | The snail got away, I'm glad to say. It wasn't a very serious bird. | 2.2
+. | And the stone thought, is it you? | 2
+. | And the bird said, no, I'm only stopping for a minute. | 3.2
+moss | And the moss came, and it didn't say anything. It just stayed. | 3
+rain | Then it rained for a year or two. | 1.8
+. | The stone thought that might be it. But it was only weather. | 3.4
+girl | There was a girl, once, who sat down on it to do up her shoe. | 1.8
+. | She'd been running, and she was all out of breath. | 1.8
+. | And she said, oh. Thank goodness for you. | 3
+. | And then she went. | 1.6
+. | And the stone thought about that all winter. | 3.8
+fox | A fox slept against it, on the side where the wind wasn't. | 2.6
+deer | A deer had her baby beside it, because it was somewhere to be beside. | 3
+mushrooms | Some mushrooms held a meeting. | 1.8
+. | It went on for three days. Nobody ever found out what was decided. | 3.4
+stone+ | And the stone went on waiting. | 2
+. | It asked every one of them. And they all said, no. No, I don't think so. I only came to sit down. | 4
+woman | And then one evening, when the light was going, an old woman came through the trees. | 2.2
+. | She was walking slowly. She'd got a good stick, and nowhere to be. | 2.6
+. | And she sat down on the stone, and put her hand flat on the moss. | 2.4
+. | And she said, oh. | 2
+. | There you are. | 3.6
+. | I sat on you once. I was only little. | 1.8
+. | I had to do up my shoe. | 3.6
+. | I've told people about you. | 2.4
+. | They say, how do you get through the wood? And I say, well, there's a stone. | 2.4
+. | You go as far as the stone. And you have a sit down. And then it isn't far. | 4
+stone+ | And the stone didn't say anything. | 2.4
+. | It was thinking. | 3
+. | It was thinking that perhaps it hadn't been waiting, at all. | 2.6
+. | Perhaps this was it. Perhaps it had been this the whole time. | 4.4
+woman>rest | They sat there, the two of them, and let it get dark. | 3.4
+stars | You can see the stars from there. There's a gap in the trees, just the shape of a stone. | 4
+fox- | The fox came back, and lay down on the side where the wind wasn't. | 3.6
+moss- | The moss stayed where it was. | 3.4
+wood- | And the wood got quieter and quieter, until you could hear the leaves deciding. | 4.4
+acorn* | One of them let go of an acorn. It landed in the middle of the stone, and it didn't roll off. | 4.4
+. | You've come far enough. | 3.4
+. | It isn't far, from here. | 5
+. | Have a sit down. | 7
+. | There isn't any hurry. | 12

@@ -1,0 +1,61 @@
+title: The light who looked for the edge
+road: stars 2
+voice: nicole
+finds: speck-of-light
+leaves: crumb-of-dark | a crumb of the dark | a small piece of night, smooth like a pebble, with one star in it
+tune: no
+---
+light | There was a little light, who wanted to find the edge. | 2.8
+. | Everything's got an edge, it thought. | 1.8
+. | A table's got one. A pond's got one. | 2.4
+dark | So all of this must have one, too. Somewhere. | 3.6
+light>set-off | And it set off to have a look. | 3.2
+moon | It went past a moon, that was all by itself, and quite happy. | 2.4
+. | It said, is this the edge? | 1.8
+. | And the moon said, no, this is just where I live. | 3.4
+rings | It went past a world with a hat brim on. | 2
+. | It said, is it near here? | 1.8
+. | And the world said, I've never seen one. But I've not been far. I mostly go round. | 3.6
+cloud | It went through a big, soft cloud, where the stars get made. | 2.4
+. | They were only half done. They were still warm in the middle. | 2.6
+. | It went through on tiptoe. | 3.8
+light+ | And it went on, and it went on. | 3
+. | And every time it thought, this is it. This'll be the edge, just here. | 2.6
+. | And it got there. | 2
+more | And there was some more. | 4
+whale | It met something very old, and very slow, going the other way. | 2.8
+. | It was like a whale, if a whale was mostly made of evening. | 3
+. | And the light said, excuse me. | 1.8
+. | Have you ever seen the edge? | 3
+whale+ | And it thought about that, for about a thousand years. | 3.4
+. | It didn't mind being asked. | 2.6
+. | And then it said, what would be on the other side? | 4
+. | And the light said, well. | 2.4
+. | Nothing, I suppose. | 2.6
+. | And it said, and where would you put that? | 5
+light+ | And the light opened its mouth, and it shut it again. | 3.6
+. | And they went along together, for a bit. | 4
+. | And the old thing said, you know, I looked for it too. When I was small. | 3
+. | And I'll tell you what I found. | 3
+. | Wherever I stopped, it went the same way off in every direction. | 3
+. | It went that far in front, and it went that far behind. | 2.6
+. | So I was always in the middle. | 4
+. | Every time. | 3.4
+. | I've never once been anywhere else. | 4.6
+light>stop | So the little light stopped. | 3.4
+. | Just where it was. | 2.4
+. | It wasn't anywhere special. | 3
+stars | And it looked round. | 2.6
+. | And it all went off, the same, in every direction. As far as there was. | 4
+. | And it was right in the middle. | 4.6
+. | It hadn't been lost, at all. | 3
+. | You can't be. There's nowhere to be lost to. It's all still in here. | 5
+whale- | And the old thing went on, very slowly, being evening. | 4.6
+rings- | And the world went round. | 4
+moon- | And the moon stayed where it lived. | 4.6
+crumb-of-dark* | There's a crumb of the dark, there, that got left over. It's quite soft. You can have it. | 5
+light>rest | And the little light lay down, in the middle of everything. | 5
+. | And so are you. | 5
+. | Right where you are. | 6
+. | That's the middle. | 7
+. | You're there. | 12

@@ -1,0 +1,61 @@
+title: The bath that went to sea
+road: coast 2
+voice: emma
+finds: small-knot
+leaves: wooden-boat | a very small boat | a carved wooden boat, as long as a thumb, with a string on it
+---
+house | In the third house along, somebody was having a bath. | 2
+child | They were very small, and they'd had a very big day. | 2.8
+bath | It's a good bath. It's wide, and it's made of wood, and it used to be the front half of a boat. | 2.2
+. | Every now and again, it remembers. | 3
+steam | There was steam on the window. | 1.4
+window | Somebody had drawn a fish in it. | 1.4
+. | It was a good fish. It was starting to run. | 3
+boat | There was a little boat in the bath, on a bit of string. | 1.8
+knot | And there was a knot in the string, so it couldn't go far. | 3
+grandfather | Grandfather was in the chair, being in charge. | 1.8
+. | He'd got his eyes shut, but he said he was still doing it. | 3
+plug | Then the plug came out. | 2
+bath+ | And the water started to leave. | 2.6
+. | Now, everybody on this shore knows what you do when the water's leaving. | 1.8
+child>sing | You sing. | 2.6
+. | It's a very old song. It's for pulling houses home. | 1.8
+. | It takes a hundred people, usually, and a rope as thick as your leg. | 2.4
+. | But you've got to learn it somewhere. | 3
+boat>pull | So they took hold of the string, in both hands. | 1.8
+. | Pull. | 2.6
+. | And rest. | 3
+. | Pull. | 2.6
+. | And rest. | 3.4
+grandfather+ | Grandfather did the low bit. He did it without opening his eyes. | 3
+house-next | And next door, somebody heard it through the wall, and did the bit after that. | 2.6
+houses | And then the house after. | 2
+. | You can't help it. If somebody starts, you've got to put your hand to it. | 3.4
+boat>turn | The little boat went round. | 1.8
+. | And round. | 2.6
+. | It was being very brave about it. | 3
+. | Pull. | 3
+. | And rest. | 3.8
+boat>land | And the last of the water went, and the boat came down on the bottom of the bath, just exactly in the middle. | 2
+. | Pup. | 2.6
+. | That's the word for down. It's the noise it makes. | 3.4
+. | So they'd saved it. | 2
+. | It was home, and it was the right way up, and nobody had got lost. | 3.6
+towel | There was a towel. It had been by the fire, and it was as warm as bread. | 3
+child>wrapped | It went round them twice. | 3
+grandfather>carry | Grandfather carried them up the ladder. He said the song had made him strong again. | 2.4
+. | It does do that. | 3.4
+bed | The bed's just a big basket, with everything soft they own in it. | 3
+. | You get in, and it closes up a bit, like a hand. | 4
+drain | Down in the pipe, the bath water was still going. | 1.8
+. | It went under the floor, and under the steps, and out through the reeds. | 2.4
+sea | And it got to the sea, and told it everything. | 3.6
+window- | The fish on the window had swum off. | 4
+steam- | The room got its corners back. | 3.6
+houses- | All along the shore, one at a time, they stopped singing. | 4.4
+wooden-boat* | The little boat's on the shelf, with its string wound round it. It's not going anywhere without you. | 4.6
+. | Pull. | 4.6
+. | And rest. | 5.6
+. | You've done the pulling. | 4
+. | So it's just the other one, now. | 6
+. | Rest. | 12

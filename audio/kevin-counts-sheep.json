@@ -1,0 +1,724 @@
+{
+ "format": "bedtime-story/1",
+ "id": "kevin-counts-sheep",
+ "title": "Kevin counts sheep",
+ "road": "kevin",
+ "place": 1,
+ "length": 458.3,
+ "voice": "kevin-counts-sheep-voice.mp3",
+ "bed": "kevin-counts-sheep-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "little-bell",
+  "name": "a little bell",
+  "look": "a very small brass bell on a scrap of string"
+ },
+ "things": [
+  {
+   "id": "house",
+   "name": "the house",
+   "look": "a small house on its own, night, seen as if one wall were lifted off so the bedroom shows"
+  },
+  {
+   "id": "fridge",
+   "name": "the fridge",
+   "look": "an old round-shouldered fridge in the room next door, door shut, one small light"
+  },
+  {
+   "id": "bed",
+   "name": "the bed",
+   "look": "a low bed with a rumpled blanket and one pillow"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "look": "see kevin-ref-1.jpg: a round, pale pink plucked chicken with a green fish's head, one big eye on each side"
+  },
+  {
+   "id": "hat",
+   "name": "his paper hat",
+   "look": "a bright pink folded paper crown"
+  },
+  {
+   "id": "window",
+   "name": "the window",
+   "look": "one window with a deep sill, looking out at the hill"
+  },
+  {
+   "id": "hill",
+   "name": "the hill",
+   "look": "one long, low, round hill outside the window"
+  },
+  {
+   "id": "sheep-one",
+   "name": "the first sheep",
+   "look": "a small woolly sheep, a dark face"
+  },
+  {
+   "id": "sheep-two",
+   "name": "the second sheep",
+   "look": "the same sort of sheep, but not the same sheep"
+  },
+  {
+   "id": "bell",
+   "name": "the bell",
+   "look": "a tiny bell at the first sheep's neck"
+  },
+  {
+   "id": "moon",
+   "name": "the moon",
+   "look": "a large, dim, warm moon, low down"
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "look": "a dry stone wall, wandering along the hill"
+  },
+  {
+   "id": "gate",
+   "name": "the gate",
+   "look": "a five-bar wooden gate, left open"
+  },
+  {
+   "id": "pond",
+   "name": "the pond",
+   "look": "a small still pond behind the gate, holding the moon"
+  },
+  {
+   "id": "frogs",
+   "name": "two frogs",
+   "look": "two small round frogs, sitting close"
+  },
+  {
+   "id": "lily-pad",
+   "name": "the lily pad",
+   "look": "one lily pad"
+  },
+  {
+   "id": "tree",
+   "name": "the only tree",
+   "look": "one very old, wide tree"
+  },
+  {
+   "id": "hat-one",
+   "name": "a paper hat",
+   "look": "the same hat, for the first sheep"
+  },
+  {
+   "id": "hat-two",
+   "name": "another one",
+   "look": "the same hat, for the second sheep"
+  },
+  {
+   "id": "flock",
+   "name": "all of them",
+   "look": "hundreds of sheep, all the way down the hill and up the next one"
+  },
+  {
+   "id": "flock-hats",
+   "name": "their hats",
+   "look": "a paper hat on every one"
+  },
+  {
+   "id": "little-bell",
+   "name": "a little bell",
+   "look": "a very small brass bell on a scrap of string"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 7.3,
+   "words": "It was late.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 8.5,
+   "until": 13.56,
+   "words": "Everybody in the house had gone to bed, except the fridge, who was humming.",
+   "thing": "fridge",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 15.96,
+   "until": 17.66,
+   "words": "Kevin couldn't sleep.",
+   "thing": "bed",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 19.26,
+   "until": 21.29,
+   "words": "He'd tried the one side.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "roll-one-side"
+  },
+  {
+   "n": 4,
+   "at": 22.49,
+   "until": 24.45,
+   "words": "He'd tried the other side.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "roll-other-side"
+  },
+  {
+   "n": 5,
+   "at": 25.65,
+   "until": 27.91,
+   "words": "That's all the sides he's got.",
+   "thing": "kevin",
+   "what": "again"
+  },
+  {
+   "n": 6,
+   "at": 30.91,
+   "until": 33.69,
+   "words": "So he got up, and put his hat straight,",
+   "thing": "hat",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 34.39,
+   "until": 37.01,
+   "words": "and went and looked out of the window.",
+   "thing": "window",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 40.01,
+   "until": 41.87,
+   "words": "There was a hill out there.",
+   "thing": "hill",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 43.27,
+   "until": 45.44,
+   "words": "He hadn't noticed it before.",
+   "thing": "hill",
+   "what": "again"
+  },
+  {
+   "n": 10,
+   "at": 46.84,
+   "until": 50.0,
+   "words": "It was just sitting in the dark, being a hill."
+  },
+  {
+   "n": 11,
+   "at": 53.0,
+   "until": 56.82,
+   "words": "And along the top of it, very slowly, came a sheep.",
+   "thing": "sheep-one",
+   "what": "colour"
+  },
+  {
+   "n": 12,
+   "at": 59.22,
+   "until": 60.16,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 13,
+   "at": 63.16,
+   "until": 65.93,
+   "words": "And after a bit, there was another sheep.",
+   "thing": "sheep-two",
+   "what": "colour"
+  },
+  {
+   "n": 14,
+   "at": 68.33,
+   "until": 69.33,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 15,
+   "at": 72.73,
+   "until": 74.38,
+   "words": "That was all of them."
+  },
+  {
+   "n": 16,
+   "at": 75.98,
+   "until": 77.71,
+   "words": "So he started again."
+  },
+  {
+   "n": 17,
+   "at": 80.71,
+   "until": 81.64,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 18,
+   "at": 84.64,
+   "until": 85.65,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 19,
+   "at": 89.65,
+   "until": 92.14,
+   "words": "The first one had a bell on.",
+   "thing": "bell",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 93.34,
+   "until": 98.68,
+   "words": "It's only a small bell. It doesn't ring, so much as mention something."
+  },
+  {
+   "n": 21,
+   "at": 101.68,
+   "until": 104.68,
+   "words": "The second one had stopped, to look at the moon.",
+   "thing": "moon",
+   "what": "colour"
+  },
+  {
+   "n": 22,
+   "at": 106.28,
+   "until": 109.04,
+   "words": "That's all right. There isn't any hurry."
+  },
+  {
+   "n": 23,
+   "at": 110.64,
+   "until": 114.73,
+   "words": "The moon's not going anywhere. It's only going round."
+  },
+  {
+   "n": 24,
+   "at": 118.13,
+   "until": 119.07,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 25,
+   "at": 122.07,
+   "until": 123.07,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 26,
+   "at": 127.07,
+   "until": 129.46,
+   "words": "There's a wall on the hill.",
+   "thing": "wall",
+   "what": "colour"
+  },
+  {
+   "n": 27,
+   "at": 130.66,
+   "until": 134.97,
+   "words": "And there's a gate in the wall, and somebody's left it open.",
+   "thing": "gate",
+   "what": "colour"
+  },
+  {
+   "n": 28,
+   "at": 136.97,
+   "until": 140.26,
+   "words": "It's nice, when somebody leaves a gate open.",
+   "thing": "gate",
+   "what": "again"
+  },
+  {
+   "n": 29,
+   "at": 141.46,
+   "until": 144.32,
+   "words": "It means they thought you might be along."
+  },
+  {
+   "n": 30,
+   "at": 147.72,
+   "until": 149.51,
+   "words": "A sheep went through it.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "through-gate"
+  },
+  {
+   "n": 31,
+   "at": 151.11,
+   "until": 152.05,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 32,
+   "at": 155.05,
+   "until": 157.44,
+   "words": "And another sheep went through it.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "through-gate"
+  },
+  {
+   "n": 33,
+   "at": 159.04,
+   "until": 160.04,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 34,
+   "at": 164.04,
+   "until": 166.64,
+   "words": "Behind the gate, there's a pond.",
+   "thing": "pond",
+   "what": "colour"
+  },
+  {
+   "n": 35,
+   "at": 168.24,
+   "until": 171.29,
+   "words": "There are two frogs in it, and they're busy.",
+   "thing": "frogs",
+   "what": "colour"
+  },
+  {
+   "n": 36,
+   "at": 176.29,
+   "until": 178.57,
+   "words": "They've stopped being busy now.",
+   "thing": "frogs",
+   "what": "do",
+   "do": "stop-being-busy"
+  },
+  {
+   "n": 37,
+   "at": 180.37,
+   "until": 183.45,
+   "words": "One's put his chin on a lily pad.",
+   "thing": "lily-pad",
+   "what": "colour"
+  },
+  {
+   "n": 38,
+   "at": 185.05,
+   "until": 188.65,
+   "words": "And the other one's put his chin on the first one.",
+   "thing": "frogs",
+   "what": "do",
+   "do": "chin-on-chin"
+  },
+  {
+   "n": 39,
+   "at": 192.65,
+   "until": 194.72,
+   "words": "There's only one tree.",
+   "thing": "tree",
+   "what": "colour"
+  },
+  {
+   "n": 40,
+   "at": 196.12,
+   "until": 201.99,
+   "words": "It's been there a very long time, and nobody's ever asked it to do anything else."
+  },
+  {
+   "n": 41,
+   "at": 204.99,
+   "until": 207.68,
+   "words": "A sheep sat down underneath it.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "sit-under-tree"
+  },
+  {
+   "n": 42,
+   "at": 209.48,
+   "until": 210.44,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 43,
+   "at": 213.84,
+   "until": 216.8,
+   "words": "And a sheep sat down next to that one.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "sit-beside"
+  },
+  {
+   "n": 44,
+   "at": 218.6,
+   "until": 219.63,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 45,
+   "at": 224.03,
+   "until": 228.72,
+   "words": "It was getting a bit cold. So Kevin gave the first sheep a hat.",
+   "thing": "hat-one",
+   "what": "colour"
+  },
+  {
+   "n": 46,
+   "at": 230.72,
+   "until": 235.54,
+   "words": "It was only a paper one. But it's nice to be given something."
+  },
+  {
+   "n": 47,
+   "at": 237.74,
+   "until": 240.79,
+   "words": "And then he gave the other sheep one as well.",
+   "thing": "hat-two",
+   "what": "colour"
+  },
+  {
+   "n": 48,
+   "at": 242.39,
+   "until": 243.84,
+   "words": "So they'd stay."
+  },
+  {
+   "n": 49,
+   "at": 247.84,
+   "until": 248.84,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 50,
+   "at": 252.44,
+   "until": 253.49,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 51,
+   "at": 258.49,
+   "until": 262.14,
+   "words": "If you'd been up on the moon, you'd have seen all of them.",
+   "thing": "flock",
+   "what": "colour"
+  },
+  {
+   "n": 52,
+   "at": 264.14,
+   "until": 271.03,
+   "words": "You'd have seen the whole hill, white with sheep, all the way down to the bottom, and up the other side."
+  },
+  {
+   "n": 53,
+   "at": 273.43,
+   "until": 277.99,
+   "words": "Hundreds and hundreds. And every one of them had a hat on.",
+   "thing": "flock-hats",
+   "what": "colour"
+  },
+  {
+   "n": 54,
+   "at": 281.39,
+   "until": 283.83,
+   "words": "But Kevin only saw two.",
+   "thing": "kevin",
+   "what": "again"
+  },
+  {
+   "n": 55,
+   "at": 285.63,
+   "until": 288.08,
+   "words": "He saw two, all night long."
+  },
+  {
+   "n": 56,
+   "at": 293.08,
+   "until": 295.4,
+   "words": "They were lying down, now.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 57,
+   "at": 297.2,
+   "until": 301.92,
+   "words": "The one with the bell lay down, and the bell lay down as well.",
+   "thing": "bell",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 58,
+   "at": 304.92,
+   "until": 308.25,
+   "words": "And the one who liked the moon had shut her eyes.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 59,
+   "at": 309.85,
+   "until": 311.98,
+   "words": "She can still tell it's there."
+  },
+  {
+   "n": 60,
+   "at": 316.58,
+   "until": 317.6,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 61,
+   "at": 321.6,
+   "until": 322.67,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 62,
+   "at": 327.67,
+   "until": 330.98,
+   "words": "Kevin's chin was on the window sill.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "chin-on-sill"
+  },
+  {
+   "n": 63,
+   "at": 332.98,
+   "until": 336.75,
+   "words": "He wasn't asleep. He was only resting his eyes."
+  },
+  {
+   "n": 64,
+   "at": 338.95,
+   "until": 342.92,
+   "words": "He's got one on each side, so it takes him two goes."
+  },
+  {
+   "n": 65,
+   "at": 345.92,
+   "until": 347.65,
+   "words": "He rested the one.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-one-eye"
+  },
+  {
+   "n": 66,
+   "at": 352.05,
+   "until": 354.18,
+   "words": "And he rested the other.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-other-eye"
+  },
+  {
+   "n": 67,
+   "at": 360.18,
+   "until": 362.12,
+   "words": "The hill went quiet.",
+   "thing": "hill",
+   "what": "dim"
+  },
+  {
+   "n": 68,
+   "at": 365.12,
+   "until": 367.11,
+   "words": "The house went quiet.",
+   "thing": "house",
+   "what": "dim"
+  },
+  {
+   "n": 69,
+   "at": 370.11,
+   "until": 375.21,
+   "words": "Even the fridge stopped, and thought about it, and didn't start again.",
+   "thing": "fridge",
+   "what": "dim"
+  },
+  {
+   "n": 70,
+   "at": 381.21,
+   "until": 385.47,
+   "words": "In the morning, there'll be a little bell on the window sill.",
+   "thing": "little-bell",
+   "what": "leave"
+  },
+  {
+   "n": 71,
+   "at": 387.47,
+   "until": 389.69,
+   "words": "But that's for another night."
+  },
+  {
+   "n": 72,
+   "at": 394.69,
+   "until": 396.72,
+   "words": "You don't have to count them."
+  },
+  {
+   "n": 73,
+   "at": 398.72,
+   "until": 400.15,
+   "words": "He's doing it."
+  },
+  {
+   "n": 74,
+   "at": 406.15,
+   "until": 407.17,
+   "words": "One."
+  },
+  {
+   "n": 75,
+   "at": 412.67,
+   "until": 413.74,
+   "words": "Two."
+  },
+  {
+   "n": 76,
+   "at": 420.74,
+   "until": 421.76,
+   "words": "One."
+  },
+  {
+   "n": 77,
+   "at": 429.26,
+   "until": 430.33,
+   "words": "Two."
+  }
+ ]
+}

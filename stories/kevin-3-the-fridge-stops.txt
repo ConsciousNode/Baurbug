@@ -1,0 +1,61 @@
+title: The night the fridge stopped
+road: kevin 3
+voice: george
+finds: bit-of-wool
+leaves: fridge-magnet | a magnet off the fridge | a round fridge magnet, the shape of a small moon
+---
+house | It was very quiet. | 2.2
+. | That was what woke him up. | 2.6
+kevin | Kevin lay there and listened to it. | 1.6
+. | There was a lot of it. | 2.8
+clock | The clock was still going. It had got to two. Kevin liked that about it. | 2.6
+tap | The tap was still dripping, but only when it remembered. | 2.6
+fridge | It was the fridge. | 1.6
+. | The fridge had stopped humming. | 3.2
+hat | He put his hat on, and went to see. | 2.6
+floor | The kitchen floor was cold. | 1.2
+. | It was so cold it felt like it was wet, but it wasn't. He checked with both feet. | 2.8
+fridge+ | He stood in front of the fridge. | 1.6
+. | The fridge stood in front of him. | 3
+. | He put his head on the door. That's where you listen to a fridge. | 2.2
+. | It wasn't broken. | 1.6
+. | It was only having a think. | 3.2
+light | He opened it, and the light came on. | 1.4
+shelves | It was all still in there. | 1.2
+butter | There was the butter. | 1.4
+beans | There was a bowl of beans, with a plate on top, so they wouldn't worry. | 2.2
+onion | There was half an onion. | 1.6
+. | Somebody else has got the other half. That's how you know you've got a friend. | 3.2
+light- | He shut the door again, and the light went off. | 1.8
+. | At least, he thinks it did. Nobody's ever been able to find out. | 3.4
+kevin+ | So Kevin sat down on the floor, with his back against the fridge. | 2
+. | And he thought about how it goes. | 2.4
+kevin>hum | And he hummed. | 2.6
+. | He hasn't got any lungs, so nobody knows how he does it. | 2
+. | It wasn't very loud. It was only one note. It wasn't even all of the note. | 3
+clock+ | The clock listened. | 1.6
+tap+ | The tap forgot to drip. | 2.8
+. | And after a bit, the fridge thought, I know this one. | 3
+fridge>hum | And it joined in. | 4.4
+. | They did that for a while. | 2.4
+. | They weren't in tune. It didn't matter. It was the middle of the night, and there was nobody to mind. | 3.6
+window | Outside the window, there was the hill. It's always there, now he's noticed it. | 2.8
+wool | He'd still got a bit of wool on his hat. | 1.8
+. | It was very warm, for something so small. | 3.4
+kevin>stop-humming | Kevin stopped humming, to see. | 3.4
+. | And the fridge carried on. | 4
+. | It didn't need him to do it. It had only needed somebody to start. | 4
+kevin>lean | A fridge is warm at the back. People don't know that. | 2.2
+. | All the cold's on the inside, so the warm has got to go somewhere. | 2.4
+. | It goes to whoever's sitting there. | 4
+clock- | It was still two o'clock. It might've been a different one. | 3.6
+kevin>shut-one-eye | He shut the one eye. | 4
+kevin>shut-other-eye | And he shut the other. | 5
+window- | The hill went to sleep. | 3.4
+floor- | The floor wasn't cold any more. Or he'd stopped asking it. | 4.6
+fridge-magnet* | In the morning, there'll be a little round moon in his hand. | 2
+. | It's off the fridge. It wanted him to have it. | 5
+. | You can stop listening, now. | 2.6
+. | It's got it. | 6
+. | It's humming. | 7
+. | It's humming. | 12

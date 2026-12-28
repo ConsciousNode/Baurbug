@@ -1,0 +1,61 @@
+title: The only star
+road: stars 1
+voice: nicole
+finds: -
+leaves: speck-of-light | a speck of light | one very small warm light, that will sit in your hand
+tune: no
+---
+dark | Once, there was a star. | 2.4
+star | And as far as she knew, she was the only one. | 3.2
+. | She looked one way, and it was dark. | 2.2
+. | And she looked the other way, and it was dark there too. | 3.2
+. | So that was that. | 2.6
+. | There was her, and there was a great deal of nothing. | 3.8
+star+ | She shone, anyway. | 2.2
+. | She didn't know who it was for. | 2
+. | It was just what she did, when she wasn't doing anything else. | 3.6
+light | And her light went off, in every direction, and it didn't come back. | 3
+. | She used to watch it go. | 3.4
+. | And she thought, I wonder what I am. | 2.6
+. | And there wasn't any way to tell. | 2.4
+. | You can't say if you're big, if there's nothing that's small. | 2.6
+. | You can't even say you're here, if there isn't any there. | 4
+star+ | That went on for a long time. | 2.4
+. | I can't tell you how long. There was nothing to count it with. | 4
+second | And then one night, right over on the edge, there was a dot. | 3
+. | It was so small, she thought she'd made it up. | 3
+. | She looked away. | 2
+. | And she looked back. | 2.6
+second+ | And it was still there. | 3.8
+. | It was another star. | 2.4
+. | It was a very long way off. And it was shining away, all by itself, with nobody to see. | 3.6
+star+ | And she said, hello? | 3.6
+. | But hello takes a long time, over that sort of distance. | 3
+. | So while she was waiting, she had a think. | 3
+. | And she thought, that light's only just got here. | 2.4
+. | So it must have set off ages ago. | 2.8
+. | It must have set off when I was sitting here, thinking I was the only one. | 4
+. | So I never was. | 3.4
+. | It was already on its way. | 4.6
+third | And then there was another. | 3
+fourth | And there, down there, there was another. | 3
+. | They weren't new. They'd always been there. | 2.4
+. | They were just arriving. | 4
+many | And one by one by one, the dark filled up. | 3.6
+. | And every one of them had thought it was the only one. | 3
+. | And every one of them was wrong. | 4
+star+ | And now she knew what she was. | 2.4
+. | She was the small gold one, on the left of the blue one, just above the two that are close together. | 3.4
+. | That's what she was. It had taken all of them to say it. | 4.4
+second+ | And then, ever so faint, from right over on the edge, it came. | 3
+. | Hello. | 5
+earth | And there's a little round world, a long way underneath. | 2.6
+. | And there's somebody down there, lying in the dark. | 3
+. | And they might think they're the only one that's up. | 4
+. | They're not. | 3.4
+. | It's just that it takes a while to get there. | 5
+many- | It's all still shining. It'll do that by itself. | 4.6
+speck-of-light* | There's one small light, that's come all this way. And now it's stopped. You can keep it. | 5
+. | Hello. | 6
+. | It was already on its way. | 7
+. | Hello. | 12

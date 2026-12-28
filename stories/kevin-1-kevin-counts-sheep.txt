@@ -1,0 +1,107 @@
+title: Kevin counts sheep
+road: kevin 1
+voice: george
+finds: -
+leaves: little-bell | a little bell | a very small brass bell on a scrap of string
+id: kevin-counts-sheep
+music seed: 7
+thing: house | the house | a small house on its own, night, seen as if one wall were lifted off so the bedroom shows
+thing: fridge | the fridge | an old round-shouldered fridge in the room next door, door shut, one small light
+thing: bed | the bed | a low bed with a rumpled blanket and one pillow
+thing: kevin | Kevin | see kevin-ref-1.jpg: a round, pale pink plucked chicken with a green fish's head, one big eye on each side
+thing: hat | his paper hat | a bright pink folded paper crown
+thing: window | the window | one window with a deep sill, looking out at the hill
+thing: hill | the hill | one long, low, round hill outside the window
+thing: sheep-one | the first sheep | a small woolly sheep, a dark face
+thing: sheep-two | the second sheep | the same sort of sheep, but not the same sheep
+thing: bell | the bell | a tiny bell at the first sheep's neck
+thing: moon | the moon | a large, dim, warm moon, low down
+thing: wall | the wall | a dry stone wall, wandering along the hill
+thing: gate | the gate | a five-bar wooden gate, left open
+thing: pond | the pond | a small still pond behind the gate, holding the moon
+thing: frogs | two frogs | two small round frogs, sitting close
+thing: lily-pad | the lily pad | one lily pad
+thing: tree | the only tree | one very old, wide tree
+thing: hat-one | a paper hat | the same hat, for the first sheep
+thing: hat-two | another one | the same hat, for the second sheep
+thing: flock | all of them | hundreds of sheep, all the way down the hill and up the next one
+thing: flock-hats | their hats | a paper hat on every one
+---
+house | It was late. | 1.2
+fridge | Everybody in the house had gone to bed, except the fridge, who was humming. | 2.4
+bed | Kevin couldn't sleep. | 1.6
+kevin>roll-one-side | He'd tried the one side. | 1.2
+kevin>roll-other-side | He'd tried the other side. | 1.2
+kevin+ | That's all the sides he's got. | 3
+hat | So he got up, and put his hat straight, | 0.7
+window | and went and looked out of the window. | 3
+hill | There was a hill out there. | 1.4
+hill+ | He hadn't noticed it before. | 1.4
+. | It was just sitting in the dark, being a hill. | 3
+sheep-one | And along the top of it, very slowly, came a sheep. | 2.4
+sheep-one+ | One. | 3
+sheep-two | And after a bit, there was another sheep. | 2.4
+sheep-two+ | Two. | 3.4
+. | That was all of them. | 1.6
+. | So he started again. | 3
+sheep-one+ | One. | 3
+sheep-two+ | Two. | 4
+bell | The first one had a bell on. | 1.2 | ring
+. | It's only a small bell. It doesn't ring, so much as mention something. | 3
+moon | The second one had stopped, to look at the moon. | 1.6
+. | That's all right. There isn't any hurry. | 1.6
+. | The moon's not going anywhere. It's only going round. | 3.4
+sheep-one+ | One. | 3
+sheep-two+ | Two. | 4
+wall | There's a wall on the hill. | 1.2
+gate | And there's a gate in the wall, and somebody's left it open. | 2
+gate+ | It's nice, when somebody leaves a gate open. | 1.2
+. | It means they thought you might be along. | 3.4
+sheep-one>through-gate | A sheep went through it. | 1.6
+sheep-one+ | One. | 3
+sheep-two>through-gate | And another sheep went through it. | 1.6
+sheep-two+ | Two. | 4
+pond | Behind the gate, there's a pond. | 1.6
+frogs | There are two frogs in it, and they're busy. | 5
+frogs>stop-being-busy | They've stopped being busy now. | 1.8
+lily-pad | One's put his chin on a lily pad. | 1.6
+frogs>chin-on-chin | And the other one's put his chin on the first one. | 4
+tree | There's only one tree. | 1.4
+. | It's been there a very long time, and nobody's ever asked it to do anything else. | 3
+sheep-one>sit-under-tree | A sheep sat down underneath it. | 1.8
+sheep-one+ | One. | 3.4
+sheep-two>sit-beside | And a sheep sat down next to that one. | 1.8
+sheep-two+ | Two. | 4.4
+hat-one | It was getting a bit cold. So Kevin gave the first sheep a hat. | 2
+. | It was only a paper one. But it's nice to be given something. | 2.2
+hat-two | And then he gave the other sheep one as well. | 1.6
+. | So they'd stay. | 4
+sheep-one+ | One. | 3.6
+sheep-two+ | Two. | 5
+flock | If you'd been up on the moon, you'd have seen all of them. | 2
+. | You'd have seen the whole hill, white with sheep, all the way down to the bottom, and up the other side. | 2.4
+flock-hats | Hundreds and hundreds. And every one of them had a hat on. | 3.4
+kevin+ | But Kevin only saw two. | 1.8
+. | He saw two, all night long. | 5
+sheep-one>lie-down | They were lying down, now. | 1.8 | ring
+bell>lie-down | The one with the bell lay down, and the bell lay down as well. | 3
+sheep-two>lie-down | And the one who liked the moon had shut her eyes. | 1.6
+. | She can still tell it's there. | 4.6
+sheep-one+ | One. | 4
+sheep-two+ | Two. | 5
+kevin>chin-on-sill | Kevin's chin was on the window sill. | 2
+. | He wasn't asleep. He was only resting his eyes. | 2.2
+. | He's got one on each side, so it takes him two goes. | 3
+kevin>shut-one-eye | He rested the one. | 4.4
+kevin>shut-other-eye | And he rested the other. | 6
+hill- | The hill went quiet. | 3
+house- | The house went quiet. | 3
+fridge- | Even the fridge stopped, and thought about it, and didn't start again. | 6
+little-bell* | In the morning, there'll be a little bell on the window sill. | 2 | ring
+. | But that's for another night. | 5
+. | You don't have to count them. | 2
+. | He's doing it. | 6
+. | One. | 5.5
+. | Two. | 7
+. | One. | 7.5
+. | Two. | 12
