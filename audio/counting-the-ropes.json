@@ -1,0 +1,501 @@
+{
+ "format": "bedtime-story/1",
+ "id": "counting-the-ropes",
+ "title": "Counting the ropes",
+ "road": "coast",
+ "place": 1,
+ "length": 347.9,
+ "voice": "counting-the-ropes-voice.mp3",
+ "bed": "counting-the-ropes-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "small-knot",
+  "name": "a small knot",
+  "look": "a knot in a short end of rope, worn very smooth"
+ },
+ "things": [
+  {
+   "id": "sea",
+   "name": "sea",
+   "look": "sea"
+  },
+  {
+   "id": "houses",
+   "name": "houses",
+   "look": "houses"
+  },
+  {
+   "id": "ropes",
+   "name": "ropes",
+   "look": "ropes"
+  },
+  {
+   "id": "lamp",
+   "name": "lamp",
+   "look": "lamp"
+  },
+  {
+   "id": "woman",
+   "name": "woman",
+   "look": "woman"
+  },
+  {
+   "id": "rope-one",
+   "name": "rope one",
+   "look": "rope one"
+  },
+  {
+   "id": "house-one",
+   "name": "house one",
+   "look": "house one"
+  },
+  {
+   "id": "rope-two",
+   "name": "rope two",
+   "look": "rope two"
+  },
+  {
+   "id": "house-two",
+   "name": "house two",
+   "look": "house two"
+  },
+  {
+   "id": "rope-three",
+   "name": "rope three",
+   "look": "rope three"
+  },
+  {
+   "id": "house-three",
+   "name": "house three",
+   "look": "house three"
+  },
+  {
+   "id": "frogs",
+   "name": "frogs",
+   "look": "frogs"
+  },
+  {
+   "id": "rope-four",
+   "name": "rope four",
+   "look": "rope four"
+  },
+  {
+   "id": "house-four",
+   "name": "house four",
+   "look": "house four"
+  },
+  {
+   "id": "rope-five",
+   "name": "rope five",
+   "look": "rope five"
+  },
+  {
+   "id": "stars",
+   "name": "stars",
+   "look": "stars"
+  },
+  {
+   "id": "house-five",
+   "name": "house five",
+   "look": "house five"
+  },
+  {
+   "id": "bell-rope",
+   "name": "bell rope",
+   "look": "bell rope"
+  },
+  {
+   "id": "small-knot",
+   "name": "a small knot",
+   "look": "a knot in a short end of rope, worn very smooth"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 8.03,
+   "words": "The sea had gone out for the night.",
+   "thing": "sea",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 10.03,
+   "until": 13.76,
+   "words": "It hadn't gone far. It was only just down there, turning over."
+  },
+  {
+   "n": 2,
+   "at": 16.76,
+   "until": 18.87,
+   "words": "On this shore, the houses float.",
+   "thing": "houses",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 20.47,
+   "until": 24.18,
+   "words": "Not all the time. Only when the water comes up to fetch them."
+  },
+  {
+   "n": 4,
+   "at": 26.58,
+   "until": 30.23,
+   "words": "So every house has got a rope, and every rope's got a post.",
+   "thing": "ropes",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 32.03,
+   "until": 36.34,
+   "words": "And every night, before the lamps go out, somebody walks along and makes sure."
+  },
+  {
+   "n": 6,
+   "at": 39.34,
+   "until": 41.65,
+   "words": "Tonight it's an old woman, with a lamp.",
+   "thing": "lamp",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 43.25,
+   "until": 46.42,
+   "words": "She's done it a great many times. She doesn't hurry it.",
+   "thing": "woman",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 49.22,
+   "until": 51.49,
+   "words": "She puts her hand on the first rope.",
+   "thing": "rope-one",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 53.09,
+   "until": 55.3,
+   "words": "Her grandmother made the middle of this one."
+  },
+  {
+   "n": 10,
+   "at": 57.1,
+   "until": 59.66,
+   "words": "Somebody else's grandmother made the end."
+  },
+  {
+   "n": 11,
+   "at": 62.26,
+   "until": 64.14,
+   "words": "It's a good rope. That's one."
+  },
+  {
+   "n": 12,
+   "at": 67.14,
+   "until": 72.11,
+   "words": "In the first house, they've already gone to sleep. You can tell, because it's stopped creaking.",
+   "thing": "house-one",
+   "what": "colour"
+  },
+  {
+   "n": 13,
+   "at": 75.11,
+   "until": 77.39,
+   "words": "She puts her hand on the second rope.",
+   "thing": "rope-two",
+   "what": "colour"
+  },
+  {
+   "n": 14,
+   "at": 79.19,
+   "until": 81.8,
+   "words": "It's a bit damp. It's been thinking about the sea."
+  },
+  {
+   "n": 15,
+   "at": 84.4,
+   "until": 87.68,
+   "words": "In the second house, somebody's still up, washing a bowl.",
+   "thing": "house-two",
+   "what": "colour"
+  },
+  {
+   "n": 16,
+   "at": 89.28,
+   "until": 92.14,
+   "words": "They wave through the window. She waves the lamp."
+  },
+  {
+   "n": 17,
+   "at": 95.34,
+   "until": 97.01,
+   "words": "The third rope's new.",
+   "thing": "rope-three",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 98.41,
+   "until": 102.35,
+   "words": "It was finished this spring, and everybody on the shore put a bit in."
+  },
+  {
+   "n": 19,
+   "at": 104.15,
+   "until": 106.54,
+   "words": "Even the baby. You can see which bit."
+  },
+  {
+   "n": 20,
+   "at": 109.54,
+   "until": 112.83,
+   "words": "There's a small light in the third house, down near the floor.",
+   "thing": "house-three",
+   "what": "colour"
+  },
+  {
+   "n": 21,
+   "at": 114.43,
+   "until": 116.73,
+   "words": "Somebody little doesn't like the dark."
+  },
+  {
+   "n": 22,
+   "at": 118.33,
+   "until": 121.87,
+   "words": "So the dark's agreed to stay outside, and wait for them there."
+  },
+  {
+   "n": 23,
+   "at": 125.27,
+   "until": 129.07,
+   "words": "Behind the houses, in the wet ground, the frogs have started.",
+   "thing": "frogs",
+   "what": "colour"
+  },
+  {
+   "n": 24,
+   "at": 130.87,
+   "until": 134.26,
+   "words": "One goes first. There's always one that goes first."
+  },
+  {
+   "n": 25,
+   "at": 136.46,
+   "until": 137.93,
+   "words": "And then all of them."
+  },
+  {
+   "n": 26,
+   "at": 141.33,
+   "until": 144.64,
+   "words": "It sounds like laughing. It's where the word comes from."
+  },
+  {
+   "n": 27,
+   "at": 147.64,
+   "until": 151.03,
+   "words": "The fourth rope's got a knot in it, that nobody can undo.",
+   "thing": "rope-four",
+   "what": "colour"
+  },
+  {
+   "n": 28,
+   "at": 152.83,
+   "until": 156.31,
+   "words": "Nobody's tried very hard. It isn't doing any harm."
+  },
+  {
+   "n": 29,
+   "at": 159.11,
+   "until": 162.74,
+   "words": "It's a big house, the fourth one. There's nine of them in it.",
+   "thing": "house-four",
+   "what": "colour"
+  },
+  {
+   "n": 30,
+   "at": 164.34,
+   "until": 168.62,
+   "words": "And there's a pair of shoes outside for every one. She counts the shoes."
+  },
+  {
+   "n": 31,
+   "at": 171.42,
+   "until": 172.85,
+   "words": "That's everybody."
+  },
+  {
+   "n": 32,
+   "at": 176.25,
+   "until": 178.13,
+   "words": "The last rope is hers.",
+   "thing": "rope-five",
+   "what": "colour"
+  },
+  {
+   "n": 33,
+   "at": 179.93,
+   "until": 184.62,
+   "words": "She made this end of it herself. She was very small, and it's a bit lumpy."
+  },
+  {
+   "n": 34,
+   "at": 187.02,
+   "until": 189.58,
+   "words": "It's held through every flood there's been."
+  },
+  {
+   "n": 35,
+   "at": 192.98,
+   "until": 195.74,
+   "words": "She puts the lamp down, and looks up for a minute.",
+   "thing": "stars",
+   "what": "colour"
+  },
+  {
+   "n": 36,
+   "at": 197.54,
+   "until": 199.41,
+   "words": "There's a lot of them out."
+  },
+  {
+   "n": 37,
+   "at": 202.01,
+   "until": 205.02,
+   "words": "She doesn't count those. They're not hers to tie up."
+  },
+  {
+   "n": 38,
+   "at": 208.62,
+   "until": 210.22,
+   "words": "The sea breathes in.",
+   "thing": "sea",
+   "what": "again"
+  },
+  {
+   "n": 39,
+   "at": 213.62,
+   "until": 214.84,
+   "words": "And out."
+  },
+  {
+   "n": 40,
+   "at": 218.84,
+   "until": 224.04,
+   "words": "She goes up her own ladder. There's nine rungs. She knows them all by their voices.",
+   "thing": "house-five",
+   "what": "colour"
+  },
+  {
+   "n": 41,
+   "at": 227.04,
+   "until": 229.09,
+   "words": "And then she does the last thing."
+  },
+  {
+   "n": 42,
+   "at": 231.09,
+   "until": 236.87,
+   "words": "She takes hold of the long line, that runs along the whole shore, from house to house to house.",
+   "thing": "bell-rope",
+   "what": "colour"
+  },
+  {
+   "n": 43,
+   "at": 238.87,
+   "until": 241.84,
+   "words": "And she gives it one pull. Only a little one.",
+   "thing": "bell-rope",
+   "what": "again"
+  },
+  {
+   "n": 44,
+   "at": 244.84,
+   "until": 248.59,
+   "words": "And a long way down the dark, somebody gives it one pull back."
+  },
+  {
+   "n": 45,
+   "at": 252.99,
+   "until": 254.83,
+   "words": "So that's all right, then."
+  },
+  {
+   "n": 46,
+   "at": 258.83,
+   "until": 260.6,
+   "words": "The lamp goes down.",
+   "thing": "lamp",
+   "what": "dim"
+  },
+  {
+   "n": 47,
+   "at": 264.0,
+   "until": 265.96,
+   "words": "The bowl's been put away.",
+   "thing": "house-two",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 269.36,
+   "until": 274.22,
+   "words": "The frogs have run out of things to laugh about. They'll think of some more tomorrow.",
+   "thing": "frogs",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 278.62,
+   "until": 281.97,
+   "words": "She's left a little knot on the step, for whoever's next.",
+   "thing": "small-knot",
+   "what": "leave"
+  },
+  {
+   "n": 50,
+   "at": 286.37,
+   "until": 287.14,
+   "words": "In.",
+   "thing": "sea",
+   "what": "again"
+  },
+  {
+   "n": 51,
+   "at": 291.54,
+   "until": 292.8,
+   "words": "And out."
+  },
+  {
+   "n": 52,
+   "at": 298.2,
+   "until": 299.63,
+   "words": "You're tied on."
+  },
+  {
+   "n": 53,
+   "at": 302.63,
+   "until": 304.85,
+   "words": "You can float, if you want to."
+  },
+  {
+   "n": 54,
+   "at": 311.85,
+   "until": 312.62,
+   "words": "In."
+  },
+  {
+   "n": 55,
+   "at": 318.62,
+   "until": 319.87,
+   "words": "And out."
+  }
+ ]
+}

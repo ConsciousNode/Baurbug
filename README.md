@@ -10,20 +10,20 @@ Bedtime stories you colour in, in one HTML file, with no account, no adverts, no
 
 | | road | read by |
 |---|---|---|
-| Kevin counts sheep | kevin 1 | George |
-| Taking the bell back | kevin 2 | George |
+| [Kevin counts sheep](audio/kevin-counts-sheep-listen.mp3) | kevin 1 | George |
+| [Taking the bell back](audio/taking-the-bell-back-listen.mp3) | kevin 2 | George |
 | The night the fridge stopped | kevin 3 | George |
-| Counting the ropes | coast 1 | Emma |
+| [Counting the ropes](audio/counting-the-ropes-listen.mp3) | coast 1 | Emma |
 | The bath that went to sea | coast 2 | Emma |
-| A plate left out | snow 1 | George |
+| [A plate left out](audio/a-plate-left-out-listen.mp3) | snow 1 | George |
 | The bear looks out | snow 2 | George |
 | The stone in the wood | woods 1 | George |
 | The fox who carried the dark | woods 2 | George |
 | One window on | woods 3 | Emma |
-| The only star | stars 1 | Nicole |
+| [The only star](audio/the-only-star-listen.mp3) | stars 1 | Nicole |
 | The light who looked for the edge | stars 2 | Nicole |
 
-They're in [`stories/`](stories), as plain text you can just read. Some have been read out loud, in [`audio/`](audio). Each one leaves something small behind, and the next one on its road finds it.
+They're in [`stories/`](stories), as plain text you can just read. The ones with a link have been read out loud already. Each one leaves something small behind, and the next one on its road finds it.
 
 ## Make your own
 

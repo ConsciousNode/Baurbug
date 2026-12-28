@@ -1,0 +1,512 @@
+{
+ "format": "bedtime-story/1",
+ "id": "a-plate-left-out",
+ "title": "A plate left out",
+ "road": "snow",
+ "place": 1,
+ "length": 383.6,
+ "voice": "a-plate-left-out-voice.mp3",
+ "bed": "a-plate-left-out-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "wooden-spoon",
+  "name": "a wooden spoon",
+  "look": "an old wooden spoon, licked very clean"
+ },
+ "things": [
+  {
+   "id": "snow",
+   "name": "snow",
+   "look": "snow"
+  },
+  {
+   "id": "road",
+   "name": "road",
+   "look": "road"
+  },
+  {
+   "id": "house",
+   "name": "house",
+   "look": "house"
+  },
+  {
+   "id": "porch-light",
+   "name": "porch light",
+   "look": "porch light"
+  },
+  {
+   "id": "kitchen",
+   "name": "kitchen",
+   "look": "kitchen"
+  },
+  {
+   "id": "pot",
+   "name": "pot",
+   "look": "pot"
+  },
+  {
+   "id": "stairs",
+   "name": "stairs",
+   "look": "stairs"
+  },
+  {
+   "id": "plate",
+   "name": "plate",
+   "look": "plate"
+  },
+  {
+   "id": "candle",
+   "name": "candle",
+   "look": "candle"
+  },
+  {
+   "id": "clock",
+   "name": "clock",
+   "look": "clock"
+  },
+  {
+   "id": "coat",
+   "name": "coat",
+   "look": "coat"
+  },
+  {
+   "id": "gate",
+   "name": "gate",
+   "look": "gate"
+  },
+  {
+   "id": "steps",
+   "name": "steps",
+   "look": "steps"
+  },
+  {
+   "id": "door",
+   "name": "door",
+   "look": "door"
+  },
+  {
+   "id": "cat",
+   "name": "cat",
+   "look": "cat"
+  },
+  {
+   "id": "wooden-spoon",
+   "name": "a wooden spoon",
+   "look": "an old wooden spoon, licked very clean"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 8.99,
+   "words": "It had been snowing since the afternoon.",
+   "thing": "snow",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 10.79,
+   "until": 14.07,
+   "words": "It wasn't in a rush. It had got all night."
+  },
+  {
+   "n": 2,
+   "at": 16.87,
+   "until": 19.6,
+   "words": "There was a road under there somewhere.",
+   "thing": "road",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 21.2,
+   "until": 24.85,
+   "words": "You could tell by the gap where there weren't any trees."
+  },
+  {
+   "n": 4,
+   "at": 27.45,
+   "until": 30.37,
+   "words": "And at the end of the road, there was a house.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 31.97,
+   "until": 34.41,
+   "words": "And it had its porch light on.",
+   "thing": "porch-light",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 37.41,
+   "until": 41.37,
+   "words": "It was warm in the kitchen. They'd been cooking all day.",
+   "thing": "kitchen",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 43.17,
+   "until": 46.59,
+   "words": "There'd been a pot of beans, as big as a drum.",
+   "thing": "pot",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 48.19,
+   "until": 52.62,
+   "words": "And they'd eaten, and they'd danced a bit, and they'd eaten again."
+  },
+  {
+   "n": 9,
+   "at": 55.22,
+   "until": 57.55,
+   "words": "And now they'd all gone up.",
+   "thing": "stairs",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 60.55,
+   "until": 63.69,
+   "words": "But there was one plate, still on the table.",
+   "thing": "plate",
+   "what": "colour"
+  },
+  {
+   "n": 11,
+   "at": 65.49,
+   "until": 68.02,
+   "words": "It had a bit of everything on it."
+  },
+  {
+   "n": 12,
+   "at": 69.62,
+   "until": 74.53,
+   "words": "And a candle next to it, in a jar, so it couldn't get into any trouble.",
+   "thing": "candle",
+   "what": "colour"
+  },
+  {
+   "n": 13,
+   "at": 77.33,
+   "until": 80.66,
+   "words": "Nobody in the house was going to eat it."
+  },
+  {
+   "n": 14,
+   "at": 82.26,
+   "until": 85.16,
+   "words": "It was for whoever was hungry."
+  },
+  {
+   "n": 15,
+   "at": 88.56,
+   "until": 90.65,
+   "words": "They do it every year."
+  },
+  {
+   "n": 16,
+   "at": 92.05,
+   "until": 96.0,
+   "words": "Nobody ever says who it's for. You just put it out."
+  },
+  {
+   "n": 17,
+   "at": 99.0,
+   "until": 100.19,
+   "words": "It snowed.",
+   "thing": "snow",
+   "what": "again"
+  },
+  {
+   "n": 18,
+   "at": 103.59,
+   "until": 108.37,
+   "words": "The clock did eleven. It did it quietly, because of the stairs.",
+   "thing": "clock",
+   "what": "colour"
+  },
+  {
+   "n": 19,
+   "at": 111.77,
+   "until": 116.63,
+   "words": "A long way up the road, there was somebody in a very big coat.",
+   "thing": "coat",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 118.83,
+   "until": 121.18,
+   "words": "He'd walked a long way in it."
+  },
+  {
+   "n": 21,
+   "at": 122.98,
+   "until": 129.42,
+   "words": "He'd got snow on his hat, and snow in his beard. And his boots were full of the other sort."
+  },
+  {
+   "n": 22,
+   "at": 132.42,
+   "until": 133.92,
+   "words": "He saw the light.",
+   "thing": "porch-light",
+   "what": "again"
+  },
+  {
+   "n": 23,
+   "at": 136.32,
+   "until": 141.01,
+   "words": "It was only a small one. But it's surprising how far they go."
+  },
+  {
+   "n": 24,
+   "at": 144.41,
+   "until": 146.2,
+   "words": "The gate was open.",
+   "thing": "gate",
+   "what": "colour"
+  },
+  {
+   "n": 25,
+   "at": 147.6,
+   "until": 150.31,
+   "words": "And somebody had swept the steps.",
+   "thing": "steps",
+   "what": "colour"
+  },
+  {
+   "n": 26,
+   "at": 152.71,
+   "until": 157.77,
+   "words": "They'd got snow on them again, now. But you could see that they'd been swept."
+  },
+  {
+   "n": 27,
+   "at": 160.77,
+   "until": 161.86,
+   "words": "He knocked.",
+   "thing": "coat",
+   "what": "do",
+   "do": "knock"
+  },
+  {
+   "n": 28,
+   "at": 163.66,
+   "until": 167.54,
+   "words": "He only did it once, and he did it with his glove on."
+  },
+  {
+   "n": 29,
+   "at": 170.54,
+   "until": 172.44,
+   "words": "The door wasn't locked.",
+   "thing": "door",
+   "what": "colour"
+  },
+  {
+   "n": 30,
+   "at": 175.44,
+   "until": 180.34,
+   "words": "He sat down. The chair said something, and then it got used to him.",
+   "thing": "coat",
+   "what": "do",
+   "do": "sit"
+  },
+  {
+   "n": 31,
+   "at": 183.14,
+   "until": 185.09,
+   "words": "And he ate all of it.",
+   "thing": "plate",
+   "what": "do",
+   "do": "eat"
+  },
+  {
+   "n": 32,
+   "at": 187.49,
+   "until": 191.86,
+   "words": "He didn't hurry. He had the potatoes, and he had the beans."
+  },
+  {
+   "n": 33,
+   "at": 193.66,
+   "until": 199.61,
+   "words": "He had the little cake, that was shaped like a fish. He looked at it for a while, first."
+  },
+  {
+   "n": 34,
+   "at": 202.61,
+   "until": 205.7,
+   "words": "The cat came down to see who it was.",
+   "thing": "cat",
+   "what": "colour"
+  },
+  {
+   "n": 35,
+   "at": 207.5,
+   "until": 209.19,
+   "words": "She looked at his feet."
+  },
+  {
+   "n": 36,
+   "at": 210.79,
+   "until": 213.69,
+   "words": "She counted. It was the right number."
+  },
+  {
+   "n": 37,
+   "at": 215.49,
+   "until": 219.14,
+   "words": "So she got on his knee, and that was that settled.",
+   "thing": "cat",
+   "what": "do",
+   "do": "settle"
+  },
+  {
+   "n": 38,
+   "at": 222.74,
+   "until": 225.26,
+   "words": "Nobody asked him anything.",
+   "thing": "candle",
+   "what": "again"
+  },
+  {
+   "n": 39,
+   "at": 227.26,
+   "until": 231.33,
+   "words": "That's the best bit about a plate. It doesn't want to know."
+  },
+  {
+   "n": 40,
+   "at": 235.33,
+   "until": 236.59,
+   "words": "It snowed.",
+   "thing": "snow",
+   "what": "again"
+  },
+  {
+   "n": 41,
+   "at": 240.59,
+   "until": 242.87,
+   "words": "After a bit, he washed up.",
+   "thing": "coat",
+   "what": "do",
+   "do": "wash-up"
+  },
+  {
+   "n": 42,
+   "at": 244.47,
+   "until": 250.02,
+   "words": "He did the fork. He did the plate. He put it back exactly where it had been."
+  },
+  {
+   "n": 43,
+   "at": 253.02,
+   "until": 263.02,
+   "words": "And he put the cat on the warm chair, and he put his hat on, and he went out, and he shut the door so gently that it didn't know it was shut.",
+   "thing": "coat",
+   "what": "do",
+   "do": "go"
+  },
+  {
+   "n": 44,
+   "at": 267.02,
+   "until": 269.56,
+   "words": "In the morning, they'll come down."
+  },
+  {
+   "n": 45,
+   "at": 271.16,
+   "until": 273.4,
+   "words": "And there'll be a clean plate."
+  },
+  {
+   "n": 46,
+   "at": 275.4,
+   "until": 279.07,
+   "words": "And somebody'll say, well, was there anybody?"
+  },
+  {
+   "n": 47,
+   "at": 280.87,
+   "until": 283.71,
+   "words": "And nobody'll be able to tell."
+  },
+  {
+   "n": 48,
+   "at": 287.71,
+   "until": 290.78,
+   "words": "Except the cat. And she's not saying."
+  },
+  {
+   "n": 49,
+   "at": 295.38,
+   "until": 298.39,
+   "words": "The candle's gone out by itself.",
+   "thing": "candle",
+   "what": "dim"
+  },
+  {
+   "n": 50,
+   "at": 301.99,
+   "until": 305.51,
+   "words": "The kitchen's gone the colour of the snow.",
+   "thing": "kitchen",
+   "what": "dim"
+  },
+  {
+   "n": 51,
+   "at": 309.91,
+   "until": 314.69,
+   "words": "He's left the spoon by the door. It's been licked very clean.",
+   "thing": "wooden-spoon",
+   "what": "leave"
+  },
+  {
+   "n": 52,
+   "at": 319.69,
+   "until": 322.25,
+   "words": "They've left the porch light on.",
+   "thing": "porch-light",
+   "what": "again"
+  },
+  {
+   "n": 53,
+   "at": 325.65,
+   "until": 327.65,
+   "words": "They always leave it on."
+  },
+  {
+   "n": 54,
+   "at": 332.65,
+   "until": 335.45,
+   "words": "You don't have to do anything about it."
+  },
+  {
+   "n": 55,
+   "at": 338.85,
+   "until": 340.02,
+   "words": "It's on."
+  },
+  {
+   "n": 56,
+   "at": 346.02,
+   "until": 347.43,
+   "words": "It's snowing."
+  },
+  {
+   "n": 57,
+   "at": 354.43,
+   "until": 355.62,
+   "words": "It's on."
+  }
+ ]
+}

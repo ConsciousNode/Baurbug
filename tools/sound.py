@@ -40,7 +40,8 @@ def tune(x,end,wide):
     for a,b in zip(t,md*2**(r/12)):call(T,'Add point',float(a),float(b))
     call([m,T],'Replace pitch tier');y=call(m,'Get resynthesis (overlap-add)').values[0];return np.pad(y,(0,max(0,len(x)-len(y))))[:len(x)]
 def settle(x,g):
-    f=int(FS*.02);h=int(FS*.06);x=x.copy();x[:f]*=np.linspace(0,1,f);x[-h:]*=np.linspace(1,0,h);return x*(.085/np.sqrt((x[np.abs(x)>.01]**2).mean())*g)
+    f=int(FS*.02);h=int(FS*.06);x=x.copy();x[:f]*=np.linspace(0,1,f);x[-h:]*=np.linspace(1,0,h);x=x*(.085/np.sqrt((x[np.abs(x)>.01]**2).mean())*g)
+    a=np.abs(x);return np.where(a>.32,np.sign(x)*(.32+.12*np.tanh((a-.32)/.12)),x)      # whispers have spikes in. Nobody wants a spike in the dark
 hz=lambda m:440*2**((m-69)/12)
 CH=[[53,57,60,64,67,72],[52,55,59,62,67,71],[48,55,59,62,64,74],[45,55,59,60,64,72],[53,60,64,67,69,76],[50,53,57,60,64,69]]
 # each road's own air: how high the wind is, how wide, how fast it breathes, how loud, how high the notes sit, how often something small gets touched

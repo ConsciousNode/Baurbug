@@ -1,0 +1,421 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-only-star",
+ "title": "The only star",
+ "road": "stars",
+ "place": 1,
+ "length": 412.6,
+ "voice": "the-only-star-voice.mp3",
+ "bed": "the-only-star-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "speck-of-light",
+  "name": "a speck of light",
+  "look": "one very small warm light, that will sit in your hand"
+ },
+ "things": [
+  {
+   "id": "dark",
+   "name": "dark",
+   "look": "dark"
+  },
+  {
+   "id": "star",
+   "name": "star",
+   "look": "star"
+  },
+  {
+   "id": "light",
+   "name": "light",
+   "look": "light"
+  },
+  {
+   "id": "second",
+   "name": "second",
+   "look": "second"
+  },
+  {
+   "id": "third",
+   "name": "third",
+   "look": "third"
+  },
+  {
+   "id": "fourth",
+   "name": "fourth",
+   "look": "fourth"
+  },
+  {
+   "id": "many",
+   "name": "many",
+   "look": "many"
+  },
+  {
+   "id": "earth",
+   "name": "earth",
+   "look": "earth"
+  },
+  {
+   "id": "speck-of-light",
+   "name": "a speck of light",
+   "look": "one very small warm light, that will sit in your hand"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 7.81,
+   "words": "Once, there was a star.",
+   "thing": "dark",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 10.21,
+   "until": 14.01,
+   "words": "And as far as she knew, she was the only one.",
+   "thing": "star",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 17.21,
+   "until": 20.52,
+   "words": "She looked one way, and it was dark."
+  },
+  {
+   "n": 3,
+   "at": 22.72,
+   "until": 27.22,
+   "words": "And she looked the other way, and it was dark there too."
+  },
+  {
+   "n": 4,
+   "at": 30.42,
+   "until": 32.1,
+   "words": "So that was that."
+  },
+  {
+   "n": 5,
+   "at": 34.7,
+   "until": 38.86,
+   "words": "There was her, and there was a great deal of nothing."
+  },
+  {
+   "n": 6,
+   "at": 42.66,
+   "until": 44.37,
+   "words": "She shone, anyway.",
+   "thing": "star",
+   "what": "again"
+  },
+  {
+   "n": 7,
+   "at": 46.57,
+   "until": 48.87,
+   "words": "She didn't know who it was for."
+  },
+  {
+   "n": 8,
+   "at": 50.87,
+   "until": 56.29,
+   "words": "It was just what she did, when she wasn't doing anything else."
+  },
+  {
+   "n": 9,
+   "at": 59.89,
+   "until": 65.89,
+   "words": "And her light went off, in every direction, and it didn't come back.",
+   "thing": "light",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 68.89,
+   "until": 70.74,
+   "words": "She used to watch it go."
+  },
+  {
+   "n": 11,
+   "at": 74.14,
+   "until": 77.47,
+   "words": "And she thought, I wonder what I am."
+  },
+  {
+   "n": 12,
+   "at": 80.07,
+   "until": 82.7,
+   "words": "And there wasn't any way to tell."
+  },
+  {
+   "n": 13,
+   "at": 85.1,
+   "until": 89.96,
+   "words": "You can't say if you're big, if there's nothing that's small."
+  },
+  {
+   "n": 14,
+   "at": 92.56,
+   "until": 97.02,
+   "words": "You can't even say you're here, if there isn't any there."
+  },
+  {
+   "n": 15,
+   "at": 101.02,
+   "until": 103.3,
+   "words": "That went on for a long time.",
+   "thing": "star",
+   "what": "again"
+  },
+  {
+   "n": 16,
+   "at": 105.7,
+   "until": 110.93,
+   "words": "I can't tell you how long. There was nothing to count it with."
+  },
+  {
+   "n": 17,
+   "at": 114.93,
+   "until": 120.3,
+   "words": "And then one night, right over on the edge, there was a dot.",
+   "thing": "second",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 123.3,
+   "until": 127.34,
+   "words": "It was so small, she thought she'd made it up."
+  },
+  {
+   "n": 19,
+   "at": 130.34,
+   "until": 131.91,
+   "words": "She looked away."
+  },
+  {
+   "n": 20,
+   "at": 133.91,
+   "until": 135.47,
+   "words": "And she looked back."
+  },
+  {
+   "n": 21,
+   "at": 138.07,
+   "until": 139.65,
+   "words": "And it was still there.",
+   "thing": "second",
+   "what": "again"
+  },
+  {
+   "n": 22,
+   "at": 143.45,
+   "until": 145.09,
+   "words": "It was another star."
+  },
+  {
+   "n": 23,
+   "at": 147.49,
+   "until": 157.16,
+   "words": "It was a very long way off. And it was shining away, all by itself, with nobody to see."
+  },
+  {
+   "n": 24,
+   "at": 160.76,
+   "until": 162.34,
+   "words": "And she said, hello?",
+   "thing": "star",
+   "what": "again"
+  },
+  {
+   "n": 25,
+   "at": 165.94,
+   "until": 171.12,
+   "words": "But hello takes a long time, over that sort of distance."
+  },
+  {
+   "n": 26,
+   "at": 174.12,
+   "until": 177.51,
+   "words": "So while she was waiting, she had a think."
+  },
+  {
+   "n": 27,
+   "at": 180.51,
+   "until": 184.82,
+   "words": "And she thought, that light's only just got here."
+  },
+  {
+   "n": 28,
+   "at": 187.22,
+   "until": 189.74,
+   "words": "So it must have set off ages ago."
+  },
+  {
+   "n": 29,
+   "at": 192.54,
+   "until": 199.24,
+   "words": "It must have set off when I was sitting here, thinking I was the only one."
+  },
+  {
+   "n": 30,
+   "at": 203.24,
+   "until": 204.79,
+   "words": "So I never was."
+  },
+  {
+   "n": 31,
+   "at": 208.19,
+   "until": 210.56,
+   "words": "It was already on its way."
+  },
+  {
+   "n": 32,
+   "at": 215.16,
+   "until": 216.93,
+   "words": "And then there was another.",
+   "thing": "third",
+   "what": "colour"
+  },
+  {
+   "n": 33,
+   "at": 219.93,
+   "until": 223.22,
+   "words": "And there, down there, there was another.",
+   "thing": "fourth",
+   "what": "colour"
+  },
+  {
+   "n": 34,
+   "at": 226.22,
+   "until": 229.8,
+   "words": "They weren't new. They'd always been there."
+  },
+  {
+   "n": 35,
+   "at": 232.2,
+   "until": 233.93,
+   "words": "They were just arriving."
+  },
+  {
+   "n": 36,
+   "at": 237.93,
+   "until": 242.43,
+   "words": "And one by one by one, the dark filled up.",
+   "thing": "many",
+   "what": "colour"
+  },
+  {
+   "n": 37,
+   "at": 246.03,
+   "until": 250.55,
+   "words": "And every one of them had thought it was the only one."
+  },
+  {
+   "n": 38,
+   "at": 253.55,
+   "until": 256.56,
+   "words": "And every one of them was wrong."
+  },
+  {
+   "n": 39,
+   "at": 260.56,
+   "until": 262.95,
+   "words": "And now she knew what she was.",
+   "thing": "star",
+   "what": "again"
+  },
+  {
+   "n": 40,
+   "at": 265.35,
+   "until": 275.31,
+   "words": "She was the small gold one, on the left of the blue one, just above the two that are close together."
+  },
+  {
+   "n": 41,
+   "at": 278.71,
+   "until": 284.11,
+   "words": "That's what she was. It had taken all of them to say it."
+  },
+  {
+   "n": 42,
+   "at": 288.51,
+   "until": 295.02,
+   "words": "And then, ever so faint, from right over on the edge, it came.",
+   "thing": "second",
+   "what": "again"
+  },
+  {
+   "n": 43,
+   "at": 298.02,
+   "until": 299.26,
+   "words": "Hello."
+  },
+  {
+   "n": 44,
+   "at": 304.26,
+   "until": 309.78,
+   "words": "And there's a little round world, a long way underneath.",
+   "thing": "earth",
+   "what": "colour"
+  },
+  {
+   "n": 45,
+   "at": 312.38,
+   "until": 316.95,
+   "words": "And there's somebody down there, lying in the dark."
+  },
+  {
+   "n": 46,
+   "at": 319.95,
+   "until": 324.3,
+   "words": "And they might think they're the only one that's up."
+  },
+  {
+   "n": 47,
+   "at": 328.3,
+   "until": 329.73,
+   "words": "They're not."
+  },
+  {
+   "n": 48,
+   "at": 333.13,
+   "until": 336.5,
+   "words": "It's just that it takes a while to get there."
+  },
+  {
+   "n": 49,
+   "at": 341.5,
+   "until": 346.68,
+   "words": "It's all still shining. It'll do that by itself.",
+   "thing": "many",
+   "what": "dim"
+  },
+  {
+   "n": 50,
+   "at": 351.28,
+   "until": 361.25,
+   "words": "There's one small light, that's come all this way. And now it's stopped. You can keep it.",
+   "thing": "speck-of-light",
+   "what": "leave"
+  },
+  {
+   "n": 51,
+   "at": 366.25,
+   "until": 367.53,
+   "words": "Hello."
+  },
+  {
+   "n": 52,
+   "at": 373.53,
+   "until": 376.3,
+   "words": "It was already on its way."
+  },
+  {
+   "n": 53,
+   "at": 383.3,
+   "until": 384.6,
+   "words": "Hello."
+  }
+ ]
+}

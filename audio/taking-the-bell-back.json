@@ -1,0 +1,525 @@
+{
+ "format": "bedtime-story/1",
+ "id": "taking-the-bell-back",
+ "title": "Taking the bell back",
+ "road": "kevin",
+ "place": 2,
+ "length": 365.0,
+ "voice": "taking-the-bell-back-voice.mp3",
+ "bed": "taking-the-bell-back-bed.mp3",
+ "finds": "little-bell",
+ "leaves": {
+  "id": "bit-of-wool",
+  "name": "a bit of wool",
+  "look": "a small soft tuft of white wool, off a wall"
+ },
+ "things": [
+  {
+   "id": "bell",
+   "name": "bell",
+   "look": "bell"
+  },
+  {
+   "id": "kevin",
+   "name": "kevin",
+   "look": "kevin"
+  },
+  {
+   "id": "hat",
+   "name": "hat",
+   "look": "hat"
+  },
+  {
+   "id": "door",
+   "name": "door",
+   "look": "door"
+  },
+  {
+   "id": "path",
+   "name": "path",
+   "look": "path"
+  },
+  {
+   "id": "puddle",
+   "name": "puddle",
+   "look": "puddle"
+  },
+  {
+   "id": "wall",
+   "name": "wall",
+   "look": "wall"
+  },
+  {
+   "id": "snail",
+   "name": "snail",
+   "look": "snail"
+  },
+  {
+   "id": "gate",
+   "name": "gate",
+   "look": "gate"
+  },
+  {
+   "id": "pond",
+   "name": "pond",
+   "look": "pond"
+  },
+  {
+   "id": "frogs",
+   "name": "frogs",
+   "look": "frogs"
+  },
+  {
+   "id": "tree",
+   "name": "tree",
+   "look": "tree"
+  },
+  {
+   "id": "flock",
+   "name": "flock",
+   "look": "flock"
+  },
+  {
+   "id": "sheep-one",
+   "name": "sheep one",
+   "look": "sheep one"
+  },
+  {
+   "id": "sheep-two",
+   "name": "sheep two",
+   "look": "sheep two"
+  },
+  {
+   "id": "moon",
+   "name": "moon",
+   "look": "moon"
+  },
+  {
+   "id": "bit-of-wool",
+   "name": "a bit of wool",
+   "look": "a small soft tuft of white wool, off a wall"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 8.71,
+   "words": "There was a bell on the window sill.",
+   "thing": "bell",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 10.31,
+   "until": 12.02,
+   "words": "It wasn't Kevin's.",
+   "thing": "kevin",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 13.42,
+   "until": 16.32,
+   "words": "He'd looked, in case it had his name on."
+  },
+  {
+   "n": 3,
+   "at": 17.92,
+   "until": 22.31,
+   "words": "It hadn't got anybody's name on. It was only a small bell."
+  },
+  {
+   "n": 4,
+   "at": 25.11,
+   "until": 27.35,
+   "words": "But he knew whose it was."
+  },
+  {
+   "n": 5,
+   "at": 29.15,
+   "until": 32.1,
+   "words": "So he put his hat straight, and went out.",
+   "thing": "hat",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 35.1,
+   "until": 39.55,
+   "words": "He left the door open behind him. He wasn't going to be long.",
+   "thing": "door",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 42.35,
+   "until": 44.62,
+   "words": "There's a path up the hill.",
+   "thing": "path",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 45.82,
+   "until": 50.34,
+   "words": "It doesn't go straight up. It goes round, and has a look at things."
+  },
+  {
+   "n": 9,
+   "at": 52.94,
+   "until": 57.65,
+   "words": "The bell went with him. Every time he took a step, it said something.",
+   "thing": "bell",
+   "what": "again"
+  },
+  {
+   "n": 10,
+   "at": 59.45,
+   "until": 60.39,
+   "words": "One."
+  },
+  {
+   "n": 11,
+   "at": 62.99,
+   "until": 63.99,
+   "words": "Two."
+  },
+  {
+   "n": 12,
+   "at": 67.39,
+   "until": 70.62,
+   "words": "There was a puddle in the way, with a star in it.",
+   "thing": "puddle",
+   "what": "colour"
+  },
+  {
+   "n": 13,
+   "at": 72.42,
+   "until": 77.32,
+   "words": "He went round. You can't step on a star. Somebody might be using it.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "go-round"
+  },
+  {
+   "n": 14,
+   "at": 80.32,
+   "until": 82.35,
+   "words": "Then there was the wall.",
+   "thing": "wall",
+   "what": "colour"
+  },
+  {
+   "n": 15,
+   "at": 83.75,
+   "until": 87.31,
+   "words": "There was a snail on the wall, going the other way.",
+   "thing": "snail",
+   "what": "colour"
+  },
+  {
+   "n": 16,
+   "at": 88.91,
+   "until": 91.92,
+   "words": "They both stopped, to let each other past."
+  },
+  {
+   "n": 17,
+   "at": 93.92,
+   "until": 96.57,
+   "words": "They were there for quite a long time."
+  },
+  {
+   "n": 18,
+   "at": 99.97,
+   "until": 102.06,
+   "words": "The gate was still open.",
+   "thing": "gate",
+   "what": "colour"
+  },
+  {
+   "n": 19,
+   "at": 103.46,
+   "until": 105.25,
+   "words": "Nobody had shut it."
+  },
+  {
+   "n": 20,
+   "at": 107.85,
+   "until": 110.05,
+   "words": "The pond was asleep.",
+   "thing": "pond",
+   "what": "colour"
+  },
+  {
+   "n": 21,
+   "at": 111.45,
+   "until": 117.01,
+   "words": "So were the frogs. They'd got one lily pad between them, and it was plenty.",
+   "thing": "frogs",
+   "what": "colour"
+  },
+  {
+   "n": 22,
+   "at": 120.01,
+   "until": 126.54,
+   "words": "Kevin went past on tiptoe. He's only got two toes on each foot, so it doesn't take long.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "tiptoe"
+  },
+  {
+   "n": 23,
+   "at": 129.94,
+   "until": 131.88,
+   "words": "And there was the tree.",
+   "thing": "tree",
+   "what": "colour"
+  },
+  {
+   "n": 24,
+   "at": 133.48,
+   "until": 139.2,
+   "words": "And there, underneath it, and all round it, and all down the other side, were the sheep.",
+   "thing": "flock",
+   "what": "colour"
+  },
+  {
+   "n": 25,
+   "at": 141.8,
+   "until": 145.87,
+   "words": "They were all asleep. And they'd all still got their hats on."
+  },
+  {
+   "n": 26,
+   "at": 148.87,
+   "until": 151.29,
+   "words": "Kevin looked at the first one.",
+   "thing": "kevin",
+   "what": "again"
+  },
+  {
+   "n": 27,
+   "at": 152.69,
+   "until": 154.14,
+   "words": "It wasn't her."
+  },
+  {
+   "n": 28,
+   "at": 156.14,
+   "until": 158.1,
+   "words": "He looked at the second one."
+  },
+  {
+   "n": 29,
+   "at": 159.5,
+   "until": 161.53,
+   "words": "It wasn't her either."
+  },
+  {
+   "n": 30,
+   "at": 163.73,
+   "until": 165.52,
+   "words": "So he started again."
+  },
+  {
+   "n": 31,
+   "at": 168.72,
+   "until": 170.36,
+   "words": "And there she was.",
+   "thing": "sheep-one",
+   "what": "colour"
+  },
+  {
+   "n": 32,
+   "at": 171.96,
+   "until": 177.21,
+   "words": "She'd been the first one all along. He'd only been counting from the wrong side."
+  },
+  {
+   "n": 33,
+   "at": 180.21,
+   "until": 182.06,
+   "words": "She opened one eye.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 34,
+   "at": 184.06,
+   "until": 185.88,
+   "words": "He held out the bell.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "give-bell"
+  },
+  {
+   "n": 35,
+   "at": 188.28,
+   "until": 191.29,
+   "words": "She put her head down, so he could reach.",
+   "thing": "bell",
+   "what": "do",
+   "do": "back-on"
+  },
+  {
+   "n": 36,
+   "at": 194.29,
+   "until": 198.23,
+   "words": "It didn't ring. It just sort of said, oh, there you are.",
+   "thing": "bell",
+   "what": "again"
+  },
+  {
+   "n": 37,
+   "at": 201.83,
+   "until": 204.73,
+   "words": "The second sheep moved over a bit.",
+   "thing": "sheep-two",
+   "what": "colour"
+  },
+  {
+   "n": 38,
+   "at": 206.33,
+   "until": 210.11,
+   "words": "There was a warm place in the grass, where she'd been."
+  },
+  {
+   "n": 39,
+   "at": 212.31,
+   "until": 215.53,
+   "words": "It was just about the size of a Kevin.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "sit-down"
+  },
+  {
+   "n": 40,
+   "at": 218.93,
+   "until": 222.24,
+   "words": "He wasn't stopping. He'd left the door open."
+  },
+  {
+   "n": 41,
+   "at": 224.24,
+   "until": 227.37,
+   "words": "He was only going to see what it was like."
+  },
+  {
+   "n": 42,
+   "at": 230.57,
+   "until": 236.23,
+   "words": "The moon came round the side of the tree, very slowly, and had a look at them all.",
+   "thing": "moon",
+   "what": "colour"
+  },
+  {
+   "n": 43,
+   "at": 238.63,
+   "until": 243.49,
+   "words": "It counted them. It got a different number. It didn't say anything."
+  },
+  {
+   "n": 44,
+   "at": 247.09,
+   "until": 251.61,
+   "words": "When a lot of sheep are asleep, the whole hill goes up and down.",
+   "thing": "flock",
+   "what": "do",
+   "do": "breathe"
+  },
+  {
+   "n": 45,
+   "at": 253.81,
+   "until": 255.24,
+   "words": "Only a bit."
+  },
+  {
+   "n": 46,
+   "at": 257.04,
+   "until": 257.9,
+   "words": "Up."
+  },
+  {
+   "n": 47,
+   "at": 260.9,
+   "until": 262.26,
+   "words": "And down."
+  },
+  {
+   "n": 48,
+   "at": 266.26,
+   "until": 269.65,
+   "words": "You wouldn't notice, unless you were lying on it."
+  },
+  {
+   "n": 49,
+   "at": 273.65,
+   "until": 277.07,
+   "words": "Down at the bottom, the door was still open.",
+   "thing": "door",
+   "what": "dim"
+  },
+  {
+   "n": 50,
+   "at": 279.07,
+   "until": 284.17,
+   "words": "Nothing went in. Nothing came out. It was just open, in case."
+  },
+  {
+   "n": 51,
+   "at": 288.17,
+   "until": 290.36,
+   "words": "The pond went dark.",
+   "thing": "pond",
+   "what": "dim"
+  },
+  {
+   "n": 52,
+   "at": 293.36,
+   "until": 296.9,
+   "words": "The moon went round to do the other side.",
+   "thing": "moon",
+   "what": "dim"
+  },
+  {
+   "n": 53,
+   "at": 300.9,
+   "until": 305.17,
+   "words": "In the morning, there'll be a bit of wool on Kevin's hat.",
+   "thing": "bit-of-wool",
+   "what": "leave"
+  },
+  {
+   "n": 54,
+   "at": 307.17,
+   "until": 309.37,
+   "words": "But he doesn't know that yet."
+  },
+  {
+   "n": 55,
+   "at": 314.37,
+   "until": 315.22,
+   "words": "Up."
+  },
+  {
+   "n": 56,
+   "at": 320.22,
+   "until": 321.67,
+   "words": "And down."
+  },
+  {
+   "n": 57,
+   "at": 327.67,
+   "until": 328.53,
+   "words": "Up."
+  },
+  {
+   "n": 58,
+   "at": 335.53,
+   "until": 336.98,
+   "words": "And down."
+  }
+ ]
+}
