@@ -1,0 +1,245 @@
+{
+ "format": "bedtime-story/1",
+ "id": "woods-lantern-2",
+ "title": "Beyond the brook",
+ "road": "woods",
+ "place": 2,
+ "length": 30.0,
+ "voice": null,
+ "bed": null,
+ "finds": "pine-acorn",
+ "leaves": {
+  "id": "smooth-pebble",
+  "name": "a smooth pebble",
+  "look": "a pale warm pebble beside the brook"
+ },
+ "things": [
+  {
+   "id": "bank",
+   "name": "the bank",
+   "look": "a soft mossy bank"
+  },
+  {
+   "id": "stone",
+   "name": "the stepping stone",
+   "look": "a flat stone in the brook"
+  },
+  {
+   "id": "pebble",
+   "name": "the pebble",
+   "look": "a pale warm pebble"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 2.0,
+   "until": 5.5,
+   "words": "Further along the woods was a quiet mossy bank.",
+   "thing": "bank",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 9.5,
+   "until": 13.5,
+   "words": "A flat stone rested in the water.",
+   "thing": "stone",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 16.0,
+   "until": 19.0,
+   "words": "The stone settled deeper into the stream.",
+   "thing": "stone",
+   "what": "do",
+   "do": "settle"
+  },
+  {
+   "n": 3,
+   "at": 21.0,
+   "until": 24.0,
+   "words": "The bank grew dim.",
+   "thing": "bank",
+   "what": "dim"
+  },
+  {
+   "n": 4,
+   "at": 25.0,
+   "until": 28.5,
+   "words": "Beside the water waited a smooth pebble.",
+   "thing": "pebble",
+   "what": "leave"
+  }
+ ],
+ "scene": {
+  "format": "scene-format/1",
+  "sky": "#15121c",
+  "fog": {
+   "color": "#181520",
+   "near": 12.0,
+   "far": 28.0
+  },
+  "light": {
+   "dir": [
+    0.3,
+    0.85,
+    0.4
+   ],
+   "color": "#e8c46a",
+   "ambient": "#2b2535"
+  },
+  "camera": {
+   "keyframes": [
+    {
+     "at": 0.0,
+     "dur": 0.0,
+     "pos": [
+      0.0,
+      3.0,
+      8.5
+     ],
+     "target": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "fov": 48
+    }
+   ]
+  },
+  "keepsakes": {
+   "pine-acorn": {
+    "center": [
+     -0.9,
+     0.25,
+     0.9
+    ],
+    "parts": [
+     {
+      "type": "ball",
+      "size": [
+       0.16,
+       0.2,
+       0.16
+      ],
+      "seg": 10,
+      "pos": [
+       -0.9,
+       0.25,
+       0.9
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.55
+     }
+    ]
+   }
+  },
+  "things": {
+   "bank": {
+    "center": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "parts": [
+     {
+      "type": "ground",
+      "size": [
+       10.0,
+       10.0
+      ],
+      "segments": [
+       12,
+       12
+      ],
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "hills": [],
+      "color": "#567560"
+     }
+    ]
+   },
+   "stone": {
+    "center": [
+     0.2,
+     0.18,
+     -0.8
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "stone-root",
+      "pos": [
+       0.2,
+       0.18,
+       -0.8
+      ],
+      "children": [
+       {
+        "type": "box",
+        "size": [
+         1.2,
+         0.28,
+         0.9
+        ],
+        "pos": [
+         0,
+         0,
+         0
+        ],
+        "color": "#88838c"
+       }
+      ]
+     }
+    ]
+   },
+   "pebble": {
+    "center": [
+     0.7,
+     0.16,
+     0.8
+    ],
+    "revealOnInvite": true,
+    "keepsake": true,
+    "parts": [
+     {
+      "type": "ball",
+      "size": [
+       0.18,
+       0.1,
+       0.15
+      ],
+      "seg": 10,
+      "pos": [
+       0.7,
+       0.16,
+       0.8
+      ],
+      "color": "#e0d4be",
+      "emissive": 0.55
+     }
+    ]
+   }
+  },
+  "actions": {
+   "settle": {
+    "dur": 2.0,
+    "targets": [
+     {
+      "part": "stone-root",
+      "pos": [
+       0.2,
+       0.08,
+       -0.8
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

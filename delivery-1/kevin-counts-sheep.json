@@ -1,0 +1,3773 @@
+{
+ "format": "bedtime-story/1",
+ "id": "kevin-counts-sheep",
+ "title": "Kevin counts sheep",
+ "road": "kevin",
+ "place": 1,
+ "length": 458.4,
+ "voice": "kevin-counts-sheep-voice.mp3",
+ "bed": "kevin-counts-sheep-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "little-bell",
+  "name": "a little bell",
+  "look": "a very small brass bell on a scrap of string"
+ },
+ "things": [
+  {
+   "id": "house",
+   "name": "the house",
+   "look": "a small house on its own, night, seen as if one wall were lifted off so the bedroom shows"
+  },
+  {
+   "id": "fridge",
+   "name": "the fridge",
+   "look": "an old round-shouldered fridge in the room next door, door shut, one small light"
+  },
+  {
+   "id": "bed",
+   "name": "the bed",
+   "look": "a low bed with a rumpled blanket and one pillow"
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "look": "see kevin-ref-1.jpg: a round, pale pink plucked chicken with a green fish's head, one big eye on each side"
+  },
+  {
+   "id": "hat",
+   "name": "his paper hat",
+   "look": "a bright pink folded paper crown"
+  },
+  {
+   "id": "window",
+   "name": "the window",
+   "look": "one window with a deep sill, looking out at the hill"
+  },
+  {
+   "id": "hill",
+   "name": "the hill",
+   "look": "one long, low, round hill outside the window"
+  },
+  {
+   "id": "sheep-one",
+   "name": "the first sheep",
+   "look": "a small woolly sheep, a dark face"
+  },
+  {
+   "id": "sheep-two",
+   "name": "the second sheep",
+   "look": "the same sort of sheep, but not the same sheep"
+  },
+  {
+   "id": "bell",
+   "name": "the bell",
+   "look": "a tiny bell at the first sheep's neck"
+  },
+  {
+   "id": "moon",
+   "name": "the moon",
+   "look": "a large, dim, warm moon, low down"
+  },
+  {
+   "id": "wall",
+   "name": "the wall",
+   "look": "a dry stone wall, wandering along the hill"
+  },
+  {
+   "id": "gate",
+   "name": "the gate",
+   "look": "a five-bar wooden gate, left open"
+  },
+  {
+   "id": "pond",
+   "name": "the pond",
+   "look": "a small still pond behind the gate, holding the moon"
+  },
+  {
+   "id": "frogs",
+   "name": "two frogs",
+   "look": "two small round frogs, sitting close"
+  },
+  {
+   "id": "lily-pad",
+   "name": "the lily pad",
+   "look": "one lily pad"
+  },
+  {
+   "id": "tree",
+   "name": "the only tree",
+   "look": "one very old, wide tree"
+  },
+  {
+   "id": "hat-one",
+   "name": "a paper hat",
+   "look": "the same hat, for the first sheep"
+  },
+  {
+   "id": "hat-two",
+   "name": "another one",
+   "look": "the same hat, for the second sheep"
+  },
+  {
+   "id": "flock",
+   "name": "all of them",
+   "look": "hundreds of sheep, all the way down the hill and up the next one"
+  },
+  {
+   "id": "flock-hats",
+   "name": "their hats",
+   "look": "a paper hat on every one"
+  },
+  {
+   "id": "sill-bell",
+   "name": "a little bell",
+   "look": "the bell, on the window sill"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 7.3,
+   "words": "It was late.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 8.5,
+   "until": 13.56,
+   "words": "Everybody in the house had gone to bed, except the fridge, who was humming.",
+   "thing": "fridge",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 15.96,
+   "until": 17.66,
+   "words": "Kevin couldn't sleep.",
+   "thing": "bed",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 19.26,
+   "until": 21.29,
+   "words": "He'd tried the one side.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "roll-one-side"
+  },
+  {
+   "n": 4,
+   "at": 22.49,
+   "until": 24.45,
+   "words": "He'd tried the other side.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "roll-other-side"
+  },
+  {
+   "n": 5,
+   "at": 25.65,
+   "until": 27.91,
+   "words": "That's all the sides he's got.",
+   "thing": "kevin",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 30.91,
+   "until": 33.69,
+   "words": "So he got up, and put his hat straight,",
+   "thing": "hat",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 34.39,
+   "until": 37.01,
+   "words": "and went and looked out of the window.",
+   "thing": "window",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 40.01,
+   "until": 41.87,
+   "words": "There was a hill out there.",
+   "thing": "hill",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 43.27,
+   "until": 45.44,
+   "words": "He hadn't noticed it before.",
+   "thing": "hill",
+   "what": "again"
+  },
+  {
+   "n": 10,
+   "at": 46.84,
+   "until": 50.0,
+   "words": "It was just sitting in the dark, being a hill."
+  },
+  {
+   "n": 11,
+   "at": 53.0,
+   "until": 56.82,
+   "words": "And along the top of it, very slowly, came a sheep.",
+   "thing": "sheep-one",
+   "what": "colour"
+  },
+  {
+   "n": 12,
+   "at": 59.22,
+   "until": 60.16,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 13,
+   "at": 63.16,
+   "until": 65.93,
+   "words": "And after a bit, there was another sheep.",
+   "thing": "sheep-two",
+   "what": "colour"
+  },
+  {
+   "n": 14,
+   "at": 68.33,
+   "until": 69.33,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 15,
+   "at": 72.73,
+   "until": 74.38,
+   "words": "That was all of them."
+  },
+  {
+   "n": 16,
+   "at": 75.98,
+   "until": 77.71,
+   "words": "So he started again."
+  },
+  {
+   "n": 17,
+   "at": 80.71,
+   "until": 81.64,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 18,
+   "at": 84.64,
+   "until": 85.65,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 19,
+   "at": 89.65,
+   "until": 92.14,
+   "words": "The first one had a bell on.",
+   "thing": "bell",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 93.34,
+   "until": 98.68,
+   "words": "It's only a small bell. It doesn't ring, so much as mention something."
+  },
+  {
+   "n": 21,
+   "at": 101.68,
+   "until": 104.68,
+   "words": "The second one had stopped, to look at the moon.",
+   "thing": "moon",
+   "what": "colour"
+  },
+  {
+   "n": 22,
+   "at": 106.28,
+   "until": 109.04,
+   "words": "That's all right. There isn't any hurry."
+  },
+  {
+   "n": 23,
+   "at": 110.64,
+   "until": 114.73,
+   "words": "The moon's not going anywhere. It's only going round."
+  },
+  {
+   "n": 24,
+   "at": 118.13,
+   "until": 119.07,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 25,
+   "at": 122.07,
+   "until": 123.07,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 26,
+   "at": 127.07,
+   "until": 129.46,
+   "words": "There's a wall on the hill.",
+   "thing": "wall",
+   "what": "colour"
+  },
+  {
+   "n": 27,
+   "at": 130.66,
+   "until": 134.97,
+   "words": "And there's a gate in the wall, and somebody's left it open.",
+   "thing": "gate",
+   "what": "colour"
+  },
+  {
+   "n": 28,
+   "at": 136.97,
+   "until": 140.26,
+   "words": "It's nice, when somebody leaves a gate open.",
+   "thing": "gate",
+   "what": "again"
+  },
+  {
+   "n": 29,
+   "at": 141.46,
+   "until": 144.32,
+   "words": "It means they thought you might be along."
+  },
+  {
+   "n": 30,
+   "at": 147.72,
+   "until": 149.51,
+   "words": "A sheep went through it.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "through-gate"
+  },
+  {
+   "n": 31,
+   "at": 151.11,
+   "until": 152.05,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 32,
+   "at": 155.05,
+   "until": 157.44,
+   "words": "And another sheep went through it.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "through-gate"
+  },
+  {
+   "n": 33,
+   "at": 159.04,
+   "until": 160.04,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 34,
+   "at": 164.04,
+   "until": 166.64,
+   "words": "Behind the gate, there's a pond.",
+   "thing": "pond",
+   "what": "colour"
+  },
+  {
+   "n": 35,
+   "at": 168.24,
+   "until": 171.29,
+   "words": "There are two frogs in it, and they're busy.",
+   "thing": "frogs",
+   "what": "colour"
+  },
+  {
+   "n": 36,
+   "at": 176.29,
+   "until": 178.57,
+   "words": "They've stopped being busy now.",
+   "thing": "frogs",
+   "what": "do",
+   "do": "stop-being-busy"
+  },
+  {
+   "n": 37,
+   "at": 180.37,
+   "until": 183.45,
+   "words": "One's put his chin on a lily pad.",
+   "thing": "lily-pad",
+   "what": "colour"
+  },
+  {
+   "n": 38,
+   "at": 185.05,
+   "until": 188.65,
+   "words": "And the other one's put his chin on the first one.",
+   "thing": "frogs",
+   "what": "do",
+   "do": "chin-on-chin"
+  },
+  {
+   "n": 39,
+   "at": 192.65,
+   "until": 194.72,
+   "words": "There's only one tree.",
+   "thing": "tree",
+   "what": "colour"
+  },
+  {
+   "n": 40,
+   "at": 196.12,
+   "until": 201.99,
+   "words": "It's been there a very long time, and nobody's ever asked it to do anything else."
+  },
+  {
+   "n": 41,
+   "at": 204.99,
+   "until": 207.68,
+   "words": "A sheep sat down underneath it.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "sit-under-tree"
+  },
+  {
+   "n": 42,
+   "at": 209.48,
+   "until": 210.44,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 43,
+   "at": 213.84,
+   "until": 216.8,
+   "words": "And a sheep sat down next to that one.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "sit-beside"
+  },
+  {
+   "n": 44,
+   "at": 218.6,
+   "until": 219.63,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 45,
+   "at": 224.03,
+   "until": 228.72,
+   "words": "It was getting a bit cold. So Kevin gave the first sheep a hat.",
+   "thing": "hat-one",
+   "what": "colour"
+  },
+  {
+   "n": 46,
+   "at": 230.72,
+   "until": 235.54,
+   "words": "It was only a paper one. But it's nice to be given something."
+  },
+  {
+   "n": 47,
+   "at": 237.74,
+   "until": 240.79,
+   "words": "And then he gave the other sheep one as well.",
+   "thing": "hat-two",
+   "what": "colour"
+  },
+  {
+   "n": 48,
+   "at": 242.39,
+   "until": 243.84,
+   "words": "So they'd stay."
+  },
+  {
+   "n": 49,
+   "at": 247.84,
+   "until": 248.84,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 50,
+   "at": 252.44,
+   "until": 253.49,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 51,
+   "at": 258.49,
+   "until": 262.14,
+   "words": "If you'd been up on the moon, you'd have seen all of them.",
+   "thing": "flock",
+   "what": "colour"
+  },
+  {
+   "n": 52,
+   "at": 264.14,
+   "until": 271.03,
+   "words": "You'd have seen the whole hill, white with sheep, all the way down to the bottom, and up the other side."
+  },
+  {
+   "n": 53,
+   "at": 273.43,
+   "until": 277.99,
+   "words": "Hundreds and hundreds. And every one of them had a hat on.",
+   "thing": "flock-hats",
+   "what": "colour"
+  },
+  {
+   "n": 54,
+   "at": 281.39,
+   "until": 283.83,
+   "words": "But Kevin only saw two.",
+   "thing": "kevin",
+   "what": "again"
+  },
+  {
+   "n": 55,
+   "at": 285.63,
+   "until": 288.08,
+   "words": "He saw two, all night long."
+  },
+  {
+   "n": 56,
+   "at": 293.08,
+   "until": 295.4,
+   "words": "They were lying down, now.",
+   "thing": "sheep-one",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 57,
+   "at": 297.2,
+   "until": 301.92,
+   "words": "The one with the bell lay down, and the bell lay down as well.",
+   "thing": "bell",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 58,
+   "at": 304.92,
+   "until": 308.25,
+   "words": "And the one who liked the moon had shut her eyes.",
+   "thing": "sheep-two",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 59,
+   "at": 309.85,
+   "until": 311.98,
+   "words": "She can still tell it's there."
+  },
+  {
+   "n": 60,
+   "at": 316.58,
+   "until": 317.6,
+   "words": "One.",
+   "thing": "sheep-one",
+   "what": "again"
+  },
+  {
+   "n": 61,
+   "at": 321.6,
+   "until": 322.67,
+   "words": "Two.",
+   "thing": "sheep-two",
+   "what": "again"
+  },
+  {
+   "n": 62,
+   "at": 327.67,
+   "until": 330.98,
+   "words": "Kevin's chin was on the window sill.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "chin-on-sill"
+  },
+  {
+   "n": 63,
+   "at": 332.98,
+   "until": 336.75,
+   "words": "He wasn't asleep. He was only resting his eyes."
+  },
+  {
+   "n": 64,
+   "at": 338.95,
+   "until": 342.92,
+   "words": "He's got one on each side, so it takes him two goes."
+  },
+  {
+   "n": 65,
+   "at": 345.92,
+   "until": 347.65,
+   "words": "He rested the one.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-one-eye"
+  },
+  {
+   "n": 66,
+   "at": 352.05,
+   "until": 354.18,
+   "words": "And he rested the other.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-other-eye"
+  },
+  {
+   "n": 67,
+   "at": 360.18,
+   "until": 362.12,
+   "words": "The hill went quiet.",
+   "thing": "hill",
+   "what": "dim"
+  },
+  {
+   "n": 68,
+   "at": 365.12,
+   "until": 367.11,
+   "words": "The house went quiet.",
+   "thing": "house",
+   "what": "dim"
+  },
+  {
+   "n": 69,
+   "at": 370.11,
+   "until": 375.21,
+   "words": "Even the fridge stopped, and thought about it, and didn't start again.",
+   "thing": "fridge",
+   "what": "dim"
+  },
+  {
+   "n": 70,
+   "at": 381.21,
+   "until": 385.47,
+   "words": "In the morning, there'll be a little bell on the window sill.",
+   "thing": "sill-bell",
+   "what": "leave"
+  },
+  {
+   "n": 71,
+   "at": 387.47,
+   "until": 389.69,
+   "words": "But that's for another night."
+  },
+  {
+   "n": 72,
+   "at": 394.69,
+   "until": 396.72,
+   "words": "You don't have to count them."
+  },
+  {
+   "n": 73,
+   "at": 398.72,
+   "until": 400.15,
+   "words": "He's doing it."
+  },
+  {
+   "n": 74,
+   "at": 406.15,
+   "until": 407.17,
+   "words": "One."
+  },
+  {
+   "n": 75,
+   "at": 412.67,
+   "until": 413.74,
+   "words": "Two."
+  },
+  {
+   "n": 76,
+   "at": 420.74,
+   "until": 421.76,
+   "words": "One."
+  },
+  {
+   "n": 77,
+   "at": 429.26,
+   "until": 430.33,
+   "words": "Two."
+  }
+ ],
+ "scene": {
+  "format": "scene-format/1",
+  "sky": "#15121c",
+  "fog": {
+   "color": "#191522",
+   "near": 16.0,
+   "far": 42.0
+  },
+  "light": {
+   "dir": [
+    0.35,
+    0.85,
+    0.42
+   ],
+   "color": "#e8c46a",
+   "ambient": "#30283a"
+  },
+  "camera": {
+   "keyframes": [
+    {
+     "at": 0.0,
+     "dur": 0.0,
+     "pos": [
+      0.0,
+      2.35,
+      9.2
+     ],
+     "target": [
+      0.0,
+      1.35,
+      0.0
+     ],
+     "fov": 48
+    },
+    {
+     "at": 40.0,
+     "dur": 8.0,
+     "pos": [
+      0.0,
+      4.9,
+      10.6
+     ],
+     "target": [
+      0.0,
+      1.85,
+      -10.5
+     ],
+     "fov": 52
+    },
+    {
+     "at": 258.0,
+     "dur": 7.0,
+     "pos": [
+      0.0,
+      9.6,
+      11.8
+     ],
+     "target": [
+      0.0,
+      1.9,
+      -15.5
+     ],
+     "fov": 54
+    },
+    {
+     "at": 281.0,
+     "dur": 6.5,
+     "pos": [
+      0.0,
+      4.8,
+      10.4
+     ],
+     "target": [
+      0.0,
+      1.85,
+      -10.8
+     ],
+     "fov": 52
+    },
+    {
+     "at": 324.0,
+     "dur": 7.0,
+     "pos": [
+      0.0,
+      2.25,
+      8.9
+     ],
+     "target": [
+      0.0,
+      1.35,
+      -0.1
+     ],
+     "fov": 48
+    }
+   ]
+  },
+  "things": {
+   "house": {
+    "center": [
+     0.0,
+     1.4,
+     -0.1
+    ],
+    "parts": [
+     {
+      "type": "box",
+      "size": [
+       3.5,
+       0.18,
+       2.4
+      ],
+      "pos": [
+       0.0,
+       0.09,
+       0.0
+      ],
+      "color": "#5d4b47"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.8,
+       0.04,
+       1.5
+      ],
+      "pos": [
+       -0.6,
+       0.2,
+       0.0
+      ],
+      "color": "#8c616e"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.16,
+       2.45,
+       2.3
+      ],
+      "pos": [
+       -1.67,
+       1.35,
+       0.0
+      ],
+      "color": "#7b655c"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.16,
+       2.45,
+       2.3
+      ],
+      "pos": [
+       1.67,
+       1.35,
+       0.0
+      ],
+      "color": "#7b655c"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.18,
+       2.45,
+       0.16
+      ],
+      "pos": [
+       -1.12,
+       1.35,
+       -1.07
+      ],
+      "color": "#8a7165"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.26,
+       2.45,
+       0.16
+      ],
+      "pos": [
+       1.08,
+       1.35,
+       -1.07
+      ],
+      "color": "#8a7165"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.02,
+       1.02,
+       0.16
+      ],
+      "pos": [
+       -0.04,
+       0.63,
+       -1.07
+      ],
+      "color": "#8a7165"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.02,
+       0.56,
+       0.16
+      ],
+      "pos": [
+       -0.04,
+       2.3,
+       -1.07
+      ],
+      "color": "#8a7165"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.12,
+       2.42,
+       1.35
+      ],
+      "pos": [
+       0.54,
+       1.35,
+       -0.42
+      ],
+      "color": "#7d675f"
+     },
+     {
+      "type": "box",
+      "size": [
+       2.25,
+       0.16,
+       2.75
+      ],
+      "pos": [
+       -0.95,
+       3.05,
+       0.0
+      ],
+      "rot": [
+       0,
+       0,
+       0.48
+      ],
+      "color": "#58444e"
+     },
+     {
+      "type": "box",
+      "size": [
+       2.25,
+       0.16,
+       2.75
+      ],
+      "pos": [
+       0.95,
+       3.05,
+       0.0
+      ],
+      "rot": [
+       0,
+       0,
+       -0.48
+      ],
+      "color": "#58444e"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.36,
+       0.85,
+       0.36
+      ],
+      "pos": [
+       1.15,
+       3.45,
+       -0.45
+      ],
+      "color": "#6b5452"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.08,
+      "rBot": 0.16,
+      "h": 0.22,
+      "seg": 10,
+      "pos": [
+       -1.38,
+       0.82,
+       -0.76
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.72
+     },
+     {
+      "type": "box",
+      "size": [
+       0.32,
+       0.52,
+       0.32
+      ],
+      "pos": [
+       -1.38,
+       0.44,
+       -0.76
+      ],
+      "color": "#6c5248"
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.06,
+     "dur": 1.2
+    }
+   },
+   "fridge": {
+    "center": [
+     1.12,
+     0.95,
+     -0.42
+    ],
+    "parts": [
+     {
+      "type": "box",
+      "size": [
+       0.68,
+       1.32,
+       0.62
+      ],
+      "pos": [
+       1.12,
+       0.84,
+       -0.42
+      ],
+      "color": "#9fb1a6"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.34,
+       0.16,
+       0.31
+      ],
+      "seg": 10,
+      "pos": [
+       1.12,
+       1.5,
+       -0.42
+      ],
+      "color": "#9fb1a6"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.06,
+       0.34,
+       0.07
+      ],
+      "pos": [
+       0.85,
+       1.15,
+       -0.09
+      ],
+      "color": "#c9c0ae"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.055,
+       0.055,
+       0.04
+      ],
+      "seg": 8,
+      "pos": [
+       1.12,
+       1.34,
+       -0.1
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.55
+     }
+    ],
+    "idle": {
+     "type": "hum",
+     "amp": 0.012,
+     "speed": 2.2
+    },
+    "touch": {
+     "type": "pulse",
+     "amp": 0.08,
+     "dur": 1.0
+    }
+   },
+   "bed": {
+    "center": [
+     -0.88,
+     0.52,
+     -0.15
+    ],
+    "parts": [
+     {
+      "type": "box",
+      "size": [
+       1.16,
+       0.26,
+       1.48
+      ],
+      "pos": [
+       -0.88,
+       0.31,
+       -0.15
+      ],
+      "color": "#705344"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.18,
+       0.68,
+       0.1
+      ],
+      "pos": [
+       -0.88,
+       0.62,
+       -0.86
+      ],
+      "color": "#64483a"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.06,
+       0.16,
+       1.38
+      ],
+      "pos": [
+       -0.88,
+       0.5,
+       -0.15
+      ],
+      "color": "#cfc5b4"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.1,
+       0.18,
+       1.02
+      ],
+      "pos": [
+       -0.88,
+       0.58,
+       0.04
+      ],
+      "rot": [
+       0.02,
+       0.03,
+       0.02
+      ],
+      "color": "#c27d96"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.54,
+       0.12,
+       0.34
+      ],
+      "seg": 8,
+      "pos": [
+       -0.88,
+       0.66,
+       0.18
+      ],
+      "color": "#c8859e"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.4,
+       0.13,
+       0.22
+      ],
+      "seg": 8,
+      "pos": [
+       -0.88,
+       0.64,
+       -0.6
+      ],
+      "color": "#ded5c5"
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.05,
+     "dur": 1.0
+    }
+   },
+   "kevin": {
+    "center": [
+     -0.85,
+     1.05,
+     -0.15
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "kevin-root",
+      "pos": [
+       -0.85,
+       0.72,
+       -0.15
+      ],
+      "children": [
+       {
+        "type": "lathe",
+        "seg": 14,
+        "pos": [
+         0,
+         0.18,
+         0
+        ],
+        "color": "#e2aebc",
+        "points": [
+         [
+          0.01,
+          0.0
+         ],
+         [
+          0.16,
+          0.05
+         ],
+         [
+          0.24,
+          0.18
+         ],
+         [
+          0.25,
+          0.34
+         ],
+         [
+          0.2,
+          0.48
+         ],
+         [
+          0.14,
+          0.56
+         ],
+         [
+          0.01,
+          0.58
+         ]
+        ]
+       },
+       {
+        "type": "box",
+        "size": [
+         0.022,
+         0.24,
+         0.04
+        ],
+        "pos": [
+         0,
+         0.4,
+         0.23
+        ],
+        "color": "#c98b9e"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.065,
+        "rBot": 0.04,
+        "h": 0.2,
+        "seg": 8,
+        "pos": [
+         -0.1,
+         0.11,
+         0
+        ],
+        "color": "#dfa6b5"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.065,
+        "rBot": 0.04,
+        "h": 0.2,
+        "seg": 8,
+        "pos": [
+         0.1,
+         0.11,
+         0
+        ],
+        "color": "#dfa6b5"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.065,
+         0.04,
+         0.065
+        ],
+        "seg": 7,
+        "pos": [
+         -0.11,
+         0.03,
+         0.02
+        ],
+        "color": "#dcd6c4"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.065,
+         0.04,
+         0.065
+        ],
+        "seg": 7,
+        "pos": [
+         0.11,
+         0.03,
+         0.02
+        ],
+        "color": "#dcd6c4"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.075,
+        "h": 0.3,
+        "seg": 8,
+        "pos": [
+         -0.28,
+         0.54,
+         0.02
+        ],
+        "rot": [
+         0,
+         0,
+         0.92
+        ],
+        "color": "#e2aebc"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.075,
+        "h": 0.3,
+        "seg": 8,
+        "pos": [
+         0.28,
+         0.54,
+         0.02
+        ],
+        "rot": [
+         0,
+         0,
+         -0.92
+        ],
+        "color": "#e2aebc"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.2,
+         0.21,
+         0.24
+        ],
+        "seg": 12,
+        "pos": [
+         0,
+         0.85,
+         0.02
+        ],
+        "color": "#459969"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.19,
+         0.2,
+         0.15
+        ],
+        "seg": 10,
+        "pos": [
+         0,
+         0.85,
+         -0.09
+        ],
+        "color": "#377f56"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.01,
+        "rBot": 0.1,
+        "h": 0.22,
+        "seg": 4,
+        "pos": [
+         0,
+         0.96,
+         -0.22
+        ],
+        "rot": [
+         -0.55,
+         0,
+         0
+        ],
+        "color": "#3c8c5e"
+       },
+       {
+        "type": "box",
+        "size": [
+         0.16,
+         0.055,
+         0.12
+        ],
+        "pos": [
+         0,
+         0.8,
+         0.21
+        ],
+        "color": "#693545"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.075,
+         0.085,
+         0.085
+        ],
+        "seg": 10,
+        "pos": [
+         -0.16,
+         0.9,
+         0.1
+        ],
+        "color": "#e3dfc8"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.042,
+         0.048,
+         0.048
+        ],
+        "seg": 8,
+        "pos": [
+         -0.19,
+         0.9,
+         0.13
+        ],
+        "color": "#1c1a24"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.075,
+         0.085,
+         0.085
+        ],
+        "seg": 10,
+        "pos": [
+         0.16,
+         0.9,
+         0.1
+        ],
+        "color": "#e3dfc8"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.042,
+         0.048,
+         0.048
+        ],
+        "seg": 8,
+        "pos": [
+         0.19,
+         0.9,
+         0.13
+        ],
+        "color": "#1c1a24"
+       },
+       {
+        "type": "group",
+        "name": "lid-left",
+        "pos": [
+         -0.165,
+         0.96,
+         0.105
+        ],
+        "scale": [
+         1.0,
+         0.05,
+         1.0
+        ],
+        "children": [
+         {
+          "type": "ball",
+          "size": [
+           0.085,
+           0.09,
+           0.092
+          ],
+          "seg": 8,
+          "pos": [
+           0,
+           -0.055,
+           0
+          ],
+          "color": "#3c8b5e"
+         }
+        ]
+       },
+       {
+        "type": "group",
+        "name": "lid-right",
+        "pos": [
+         0.165,
+         0.96,
+         0.105
+        ],
+        "scale": [
+         1.0,
+         0.05,
+         1.0
+        ],
+        "children": [
+         {
+          "type": "ball",
+          "size": [
+           0.085,
+           0.09,
+           0.092
+          ],
+          "seg": 8,
+          "pos": [
+           0,
+           -0.055,
+           0
+          ],
+          "color": "#3c8b5e"
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "idle": {
+     "type": "breathe",
+     "amp": 0.025,
+     "speed": 1.1
+    },
+    "touch": {
+     "type": "hop",
+     "amp": 0.1,
+     "dur": 1.1
+    }
+   },
+   "hat": {
+    "center": [
+     -0.85,
+     1.8,
+     -0.15
+    ],
+    "attachTo": "kevin",
+    "attachOffset": [
+     0.0,
+     1.0,
+     0.02
+    ],
+    "parts": [
+     {
+      "type": "cone",
+      "rTop": 0.1936,
+      "rBot": 0.16720000000000002,
+      "h": 0.12320000000000002,
+      "seg": 10,
+      "pos": [
+       0,
+       0.06160000000000001,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0044,
+      "rBot": 0.066,
+      "h": 0.16720000000000002,
+      "seg": 4,
+      "pos": [
+       0.1496,
+       0.1848,
+       0.0
+      ],
+      "rot": [
+       0,
+       -0.0,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0044,
+      "rBot": 0.066,
+      "h": 0.16720000000000002,
+      "seg": 4,
+      "pos": [
+       0.04622894235849214,
+       0.1848,
+       0.142278054837755
+      ],
+      "rot": [
+       0,
+       -1.2566370614359172,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0044,
+      "rBot": 0.066,
+      "h": 0.16720000000000002,
+      "seg": 4,
+      "pos": [
+       -0.12102894235849213,
+       0.1848,
+       0.087932673742954
+      ],
+      "rot": [
+       0,
+       -2.5132741228718345,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0044,
+      "rBot": 0.066,
+      "h": 0.16720000000000002,
+      "seg": 4,
+      "pos": [
+       -0.12102894235849217,
+       0.1848,
+       -0.08793267374295397
+      ],
+      "rot": [
+       0,
+       -3.7699111843077517,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0044,
+      "rBot": 0.066,
+      "h": 0.16720000000000002,
+      "seg": 4,
+      "pos": [
+       0.046228942358492106,
+       0.1848,
+       -0.142278054837755
+      ],
+      "rot": [
+       0,
+       -5.026548245743669,
+       0
+      ],
+      "color": "#d96b96"
+     }
+    ],
+    "touch": {
+     "type": "nod",
+     "amp": 0.18,
+     "dur": 1.0
+    }
+   },
+   "window": {
+    "center": [
+     -0.04,
+     1.56,
+     -1.04
+    ],
+    "parts": [
+     {
+      "type": "box",
+      "size": [
+       1.06,
+       0.1,
+       0.22
+      ],
+      "pos": [
+       -0.04,
+       2.02,
+       -1.04
+      ],
+      "color": "#9b8168"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.1,
+       0.96,
+       0.22
+      ],
+      "pos": [
+       -0.52,
+       1.56,
+       -1.04
+      ],
+      "color": "#9b8168"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.1,
+       0.96,
+       0.22
+      ],
+      "pos": [
+       0.44,
+       1.56,
+       -1.04
+      ],
+      "color": "#9b8168"
+     },
+     {
+      "type": "box",
+      "size": [
+       1.18,
+       0.11,
+       0.42
+      ],
+      "pos": [
+       -0.04,
+       1.09,
+       -0.94
+      ],
+      "color": "#a88d72"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.04,
+       0.88,
+       0.05
+      ],
+      "pos": [
+       -0.04,
+       1.56,
+       -1.06
+      ],
+      "color": "#8e755e"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.92,
+       0.04,
+       0.05
+      ],
+      "pos": [
+       -0.04,
+       1.56,
+       -1.06
+      ],
+      "color": "#8e755e"
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.06,
+     "dur": 1.0
+    }
+   },
+   "hill": {
+    "center": [
+     0.0,
+     1.2,
+     -11.5
+    ],
+    "parts": [
+     {
+      "type": "ground",
+      "size": [
+       28.0,
+       34.0
+      ],
+      "segments": [
+       34,
+       34
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       -14.0
+      ],
+      "hills": [
+       {
+        "x": 0.0,
+        "z": -11.5,
+        "r": 10.5,
+        "h": 1.65
+       },
+       {
+        "x": -5.5,
+        "z": -14.0,
+        "r": 7.5,
+        "h": 1.15
+       },
+       {
+        "x": 5.5,
+        "z": -13.5,
+        "r": 7.5,
+        "h": 1.1
+       },
+       {
+        "x": 0.0,
+        "z": -22.5,
+        "r": 12.0,
+        "h": 2.45
+       },
+       {
+        "x": -6.5,
+        "z": -21.0,
+        "r": 8.0,
+        "h": 1.75
+       },
+       {
+        "x": 6.5,
+        "z": -21.0,
+        "r": 8.0,
+        "h": 1.8
+       }
+      ],
+      "color": "#58785e",
+      "unlitColor": "#1d202c"
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.04,
+     "dur": 1.2
+    }
+   },
+   "sheep-one": {
+    "center": [
+     -1.8,
+     1.45,
+     -8.5
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "sheep-one-root",
+      "pos": [
+       -1.8,
+       1.15,
+       -8.5
+      ],
+      "children": [
+       {
+        "type": "ball",
+        "size": [
+         0.34,
+         0.26,
+         0.24
+        ],
+        "seg": 10,
+        "pos": [
+         0,
+         0.34,
+         0
+        ],
+        "color": "#dfd6c3"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.22,
+         0.2,
+         0.2
+        ],
+        "seg": 8,
+        "pos": [
+         -0.16,
+         0.36,
+         0.05
+        ],
+        "color": "#dfd6c3"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.22,
+         0.2,
+         0.2
+        ],
+        "seg": 8,
+        "pos": [
+         0.12,
+         0.38,
+         -0.04
+        ],
+        "color": "#dfd6c3"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.18,
+         0.17,
+         0.18
+        ],
+        "seg": 8,
+        "pos": [
+         -0.24,
+         0.33,
+         -0.02
+        ],
+        "color": "#dfd6c3"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.15,
+         0.13,
+         0.12
+        ],
+        "seg": 9,
+        "pos": [
+         0.3,
+         0.42,
+         0
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.1,
+         0.07,
+         0.09
+        ],
+        "seg": 7,
+        "pos": [
+         0.24,
+         0.51,
+         0
+        ],
+        "color": "#dfd6c3"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.04,
+         0.03,
+         0.09
+        ],
+        "seg": 6,
+        "pos": [
+         0.26,
+         0.44,
+         0.13
+        ],
+        "rot": [
+         0.3,
+         0,
+         0
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.04,
+         0.03,
+         0.09
+        ],
+        "seg": 6,
+        "pos": [
+         0.26,
+         0.44,
+         -0.13
+        ],
+        "rot": [
+         -0.3,
+         0,
+         0
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         -0.16,
+         0.12,
+         0.1
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         -0.16,
+         0.12,
+         -0.1
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         0.16,
+         0.12,
+         0.1
+        ],
+        "color": "#3b3538"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         0.16,
+         0.12,
+         -0.1
+        ],
+        "color": "#3b3538"
+       }
+      ]
+     }
+    ],
+    "idle": {
+     "type": "breathe",
+     "amp": 0.025,
+     "speed": 1.2
+    },
+    "touch": {
+     "type": "nod",
+     "amp": 0.15,
+     "dur": 1.0
+    }
+   },
+   "sheep-two": {
+    "center": [
+     1.75,
+     1.45,
+     -8.6
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "sheep-two-root",
+      "pos": [
+       1.75,
+       1.15,
+       -8.6
+      ],
+      "children": [
+       {
+        "type": "ball",
+        "size": [
+         0.34,
+         0.26,
+         0.24
+        ],
+        "seg": 10,
+        "pos": [
+         0,
+         0.34,
+         0
+        ],
+        "color": "#d7ceba"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.22,
+         0.2,
+         0.2
+        ],
+        "seg": 8,
+        "pos": [
+         0.16,
+         0.36,
+         0.05
+        ],
+        "color": "#d7ceba"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.22,
+         0.2,
+         0.2
+        ],
+        "seg": 8,
+        "pos": [
+         -0.12,
+         0.38,
+         -0.04
+        ],
+        "color": "#d7ceba"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.18,
+         0.17,
+         0.18
+        ],
+        "seg": 8,
+        "pos": [
+         0.24,
+         0.33,
+         -0.02
+        ],
+        "color": "#d7ceba"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.15,
+         0.13,
+         0.12
+        ],
+        "seg": 9,
+        "pos": [
+         -0.3,
+         0.42,
+         0
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.1,
+         0.07,
+         0.09
+        ],
+        "seg": 7,
+        "pos": [
+         -0.24,
+         0.51,
+         0
+        ],
+        "color": "#d7ceba"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.04,
+         0.03,
+         0.09
+        ],
+        "seg": 6,
+        "pos": [
+         -0.26,
+         0.44,
+         0.13
+        ],
+        "rot": [
+         0.3,
+         0,
+         0
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.04,
+         0.03,
+         0.09
+        ],
+        "seg": 6,
+        "pos": [
+         -0.26,
+         0.44,
+         -0.13
+        ],
+        "rot": [
+         -0.3,
+         0,
+         0
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         -0.16,
+         0.12,
+         0.1
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         -0.16,
+         0.12,
+         -0.1
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         0.16,
+         0.12,
+         0.1
+        ],
+        "color": "#383236"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.045,
+        "rBot": 0.035,
+        "h": 0.24,
+        "seg": 6,
+        "pos": [
+         0.16,
+         0.12,
+         -0.1
+        ],
+        "color": "#383236"
+       }
+      ]
+     }
+    ],
+    "idle": {
+     "type": "breathe",
+     "amp": 0.025,
+     "speed": 1.05
+    },
+    "touch": {
+     "type": "nod",
+     "amp": 0.15,
+     "dur": 1.0
+    }
+   },
+   "bell": {
+    "center": [
+     -1.52,
+     1.42,
+     -8.5
+    ],
+    "attachTo": "sheep-one",
+    "attachOffset": [
+     0.27,
+     0.28,
+     0.0
+    ],
+    "parts": [
+     {
+      "type": "lathe",
+      "seg": 10,
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.25,
+      "points": [
+       [
+        0.01,
+        0.12
+       ],
+       [
+        0.045,
+        0.1
+       ],
+       [
+        0.065,
+        0.04
+       ],
+       [
+        0.095,
+        0.0
+       ],
+       [
+        0.075,
+        0.0
+       ]
+      ]
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.028,
+       0.028,
+       0.028
+      ],
+      "seg": 6,
+      "pos": [
+       0,
+       -0.01,
+       0
+      ],
+      "color": "#cfa64f"
+     }
+    ],
+    "touch": {
+     "type": "sway",
+     "amp": 0.35,
+     "dur": 1.4
+    },
+    "sound": {
+     "kind": "chime",
+     "cooldown": 4.0,
+     "freq": 1046.5
+    }
+   },
+   "moon": {
+    "center": [
+     1.65,
+     6.1,
+     -22.5
+    ],
+    "parts": [
+     {
+      "type": "ball",
+      "size": [
+       1.95,
+       1.95,
+       0.65
+      ],
+      "seg": 16,
+      "pos": [
+       1.15,
+       7.1,
+       -20.5
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.92
+     }
+    ],
+    "idle": {
+     "type": "glow",
+     "amp": 0.06,
+     "speed": 0.45
+    },
+    "touch": {
+     "type": "pulse",
+     "amp": 0.08,
+     "dur": 1.4
+    }
+   },
+   "wall": {
+    "center": [
+     -2.2,
+     1.7,
+     -10.2
+    ],
+    "parts": [
+     {
+      "type": "path",
+      "width": 0.38,
+      "height": 0.56,
+      "color": "#7b767c",
+      "points": [
+       [
+        -4.8,
+        1.45,
+        -10.3
+       ],
+       [
+        -3.3,
+        1.62,
+        -10.1
+       ],
+       [
+        -1.9,
+        1.72,
+        -10.0
+       ],
+       [
+        -0.85,
+        1.76,
+        -10.0
+       ]
+      ]
+     },
+     {
+      "type": "path",
+      "width": 0.38,
+      "height": 0.56,
+      "color": "#7b767c",
+      "points": [
+       [
+        0.85,
+        1.76,
+        -10.0
+       ],
+       [
+        2.0,
+        1.72,
+        -10.05
+       ],
+       [
+        3.4,
+        1.6,
+        -10.2
+       ],
+       [
+        4.8,
+        1.42,
+        -10.4
+       ]
+      ]
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.05,
+     "dur": 1.0
+    }
+   },
+   "gate": {
+    "center": [
+     -0.35,
+     1.95,
+     -10.4
+    ],
+    "parts": [
+     {
+      "type": "box",
+      "size": [
+       0.14,
+       0.92,
+       0.14
+      ],
+      "pos": [
+       -0.82,
+       1.95,
+       -10.0
+      ],
+      "color": "#8e6d53"
+     },
+     {
+      "type": "box",
+      "size": [
+       0.14,
+       0.92,
+       0.14
+      ],
+      "pos": [
+       0.82,
+       1.95,
+       -10.0
+      ],
+      "color": "#8e6d53"
+     },
+     {
+      "type": "group",
+      "name": "gate-leaf",
+      "pos": [
+       -0.76,
+       1.55,
+       -10.0
+      ],
+      "rot": [
+       0,
+       1.08,
+       0
+      ],
+      "children": [
+       {
+        "type": "box",
+        "size": [
+         1.45,
+         0.07,
+         0.06
+        ],
+        "pos": [
+         0.72,
+         0.15,
+         0
+        ],
+        "color": "#a27e60"
+       },
+       {
+        "type": "box",
+        "size": [
+         1.45,
+         0.07,
+         0.06
+        ],
+        "pos": [
+         0.72,
+         0.3,
+         0
+        ],
+        "color": "#a27e60"
+       },
+       {
+        "type": "box",
+        "size": [
+         1.45,
+         0.07,
+         0.06
+        ],
+        "pos": [
+         0.72,
+         0.45,
+         0
+        ],
+        "color": "#a27e60"
+       },
+       {
+        "type": "box",
+        "size": [
+         1.45,
+         0.07,
+         0.06
+        ],
+        "pos": [
+         0.72,
+         0.6,
+         0
+        ],
+        "color": "#a27e60"
+       },
+       {
+        "type": "box",
+        "size": [
+         1.45,
+         0.07,
+         0.06
+        ],
+        "pos": [
+         0.72,
+         0.75,
+         0
+        ],
+        "color": "#a27e60"
+       },
+       {
+        "type": "box",
+        "size": [
+         0.08,
+         0.72,
+         0.07
+        ],
+        "pos": [
+         0.05,
+         0.45,
+         0
+        ],
+        "color": "#947154"
+       },
+       {
+        "type": "box",
+        "size": [
+         0.08,
+         0.72,
+         0.07
+        ],
+        "pos": [
+         1.4,
+         0.45,
+         0
+        ],
+        "color": "#947154"
+       }
+      ]
+     }
+    ],
+    "touch": {
+     "type": "sway",
+     "amp": 0.08,
+     "dur": 1.3
+    }
+   },
+   "pond": {
+    "center": [
+     -1.45,
+     1.62,
+     -12.6
+    ],
+    "parts": [
+     {
+      "type": "ball",
+      "size": [
+       1.35,
+       0.06,
+       0.92
+      ],
+      "seg": 16,
+      "pos": [
+       -1.45,
+       1.61,
+       -12.6
+      ],
+      "color": "#456478"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.36,
+       0.07,
+       0.24
+      ],
+      "seg": 10,
+      "pos": [
+       -1.18,
+       1.63,
+       -12.8
+      ],
+      "color": "#d8bc78",
+      "emissive": 0.3
+     }
+    ],
+    "idle": {
+     "type": "shimmer",
+     "amp": 0.08,
+     "speed": 0.85
+    },
+    "touch": {
+     "type": "pulse",
+     "amp": 0.08,
+     "dur": 1.2
+    }
+   },
+   "frogs": {
+    "center": [
+     -1.25,
+     1.76,
+     -12.45
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "frog-1",
+      "pos": [
+       -1.35,
+       1.69,
+       -12.45
+      ],
+      "children": [
+       {
+        "type": "ball",
+        "size": [
+         0.16,
+         0.12,
+         0.15
+        ],
+        "seg": 10,
+        "pos": [
+         0,
+         0.08,
+         0
+        ],
+        "color": "#6f9a78"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.045,
+         0.045,
+         0.045
+        ],
+        "seg": 6,
+        "pos": [
+         -0.06,
+         0.18,
+         0.07
+        ],
+        "color": "#dfd8c0"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.045,
+         0.045,
+         0.045
+        ],
+        "seg": 6,
+        "pos": [
+         0.06,
+         0.18,
+         0.07
+        ],
+        "color": "#dfd8c0"
+       }
+      ]
+     },
+     {
+      "type": "group",
+      "name": "frog-2",
+      "pos": [
+       -1.02,
+       1.69,
+       -12.4
+      ],
+      "children": [
+       {
+        "type": "ball",
+        "size": [
+         0.15,
+         0.11,
+         0.14
+        ],
+        "seg": 10,
+        "pos": [
+         0,
+         0.08,
+         0
+        ],
+        "color": "#5f8c69"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.042,
+         0.042,
+         0.042
+        ],
+        "seg": 6,
+        "pos": [
+         -0.055,
+         0.17,
+         0.065
+        ],
+        "color": "#dfd8c0"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.042,
+         0.042,
+         0.042
+        ],
+        "seg": 6,
+        "pos": [
+         0.055,
+         0.17,
+         0.065
+        ],
+        "color": "#dfd8c0"
+       }
+      ]
+     }
+    ],
+    "idle": {
+     "type": "bob",
+     "amp": 0.1,
+     "speed": 2.4
+    },
+    "touch": {
+     "type": "hop",
+     "amp": 0.12,
+     "dur": 1.0
+    }
+   },
+   "lily-pad": {
+    "center": [
+     -1.72,
+     1.67,
+     -12.5
+    ],
+    "parts": [
+     {
+      "type": "cone",
+      "rTop": 0.28,
+      "rBot": 0.27,
+      "h": 0.04,
+      "seg": 12,
+      "pos": [
+       -1.72,
+       1.67,
+       -12.5
+      ],
+      "color": "#5a8c62"
+     }
+    ],
+    "idle": {
+     "type": "bob",
+     "amp": 0.015,
+     "speed": 0.7
+    },
+    "touch": {
+     "type": "pulse",
+     "amp": 0.08,
+     "dur": 1.0
+    }
+   },
+   "tree": {
+    "center": [
+     1.85,
+     2.8,
+     -13.2
+    ],
+    "parts": [
+     {
+      "type": "lathe",
+      "seg": 10,
+      "pos": [
+       1.85,
+       1.5,
+       -13.2
+      ],
+      "color": "#6a5244",
+      "points": [
+       [
+        0.46,
+        0.0
+       ],
+       [
+        0.34,
+        0.55
+       ],
+       [
+        0.28,
+        1.35
+       ],
+       [
+        0.35,
+        1.95
+       ],
+       [
+        0.02,
+        2.1
+       ]
+      ]
+     },
+     {
+      "type": "ball",
+      "size": [
+       1.35,
+       0.88,
+       1.15
+      ],
+      "seg": 12,
+      "pos": [
+       1.85,
+       3.65,
+       -13.2
+      ],
+      "color": "#5d8064"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.95,
+       0.7,
+       0.88
+      ],
+      "seg": 10,
+      "pos": [
+       0.95,
+       3.35,
+       -13.0
+      ],
+      "color": "#53765b"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.95,
+       0.72,
+       0.9
+      ],
+      "seg": 10,
+      "pos": [
+       2.7,
+       3.32,
+       -13.35
+      ],
+      "color": "#64896c"
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.82,
+       0.62,
+       0.8
+      ],
+      "seg": 10,
+      "pos": [
+       1.82,
+       4.22,
+       -13.15
+      ],
+      "color": "#6b9072"
+     }
+    ],
+    "idle": {
+     "type": "sway",
+     "amp": 0.035,
+     "speed": 0.55
+    },
+    "touch": {
+     "type": "sway",
+     "amp": 0.08,
+     "dur": 1.5
+    }
+   },
+   "hat-one": {
+    "center": [
+     1.15,
+     2.15,
+     -12.6
+    ],
+    "attachTo": "sheep-one",
+    "attachOffset": [
+     0.28,
+     0.54,
+     0.0
+    ],
+    "revealOnInvite": true,
+    "parts": [
+     {
+      "type": "cone",
+      "rTop": 0.14300000000000002,
+      "rBot": 0.12350000000000001,
+      "h": 0.09100000000000001,
+      "seg": 10,
+      "pos": [
+       0,
+       0.045500000000000006,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.11050000000000001,
+       0.1365,
+       0.0
+      ],
+      "rot": [
+       0,
+       -0.0,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.0341463778784317,
+       0.1365,
+       0.10509174505061449
+      ],
+      "rot": [
+       0,
+       -1.2566370614359172,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       -0.08939637787843169,
+       0.1365,
+       0.0649502703783183
+      ],
+      "rot": [
+       0,
+       -2.5132741228718345,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       -0.08939637787843172,
+       0.1365,
+       -0.06495027037831828
+      ],
+      "rot": [
+       0,
+       -3.7699111843077517,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.03414637787843167,
+       0.1365,
+       -0.10509174505061449
+      ],
+      "rot": [
+       0,
+       -5.026548245743669,
+       0
+      ],
+      "color": "#d96b96"
+     }
+    ],
+    "touch": {
+     "type": "nod",
+     "amp": 0.2,
+     "dur": 1.0
+    }
+   },
+   "hat-two": {
+    "center": [
+     2.25,
+     2.15,
+     -12.5
+    ],
+    "attachTo": "sheep-two",
+    "attachOffset": [
+     -0.28,
+     0.54,
+     0.0
+    ],
+    "revealOnInvite": true,
+    "parts": [
+     {
+      "type": "cone",
+      "rTop": 0.14300000000000002,
+      "rBot": 0.12350000000000001,
+      "h": 0.09100000000000001,
+      "seg": 10,
+      "pos": [
+       0,
+       0.045500000000000006,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.11050000000000001,
+       0.1365,
+       0.0
+      ],
+      "rot": [
+       0,
+       -0.0,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.0341463778784317,
+       0.1365,
+       0.10509174505061449
+      ],
+      "rot": [
+       0,
+       -1.2566370614359172,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       -0.08939637787843169,
+       0.1365,
+       0.0649502703783183
+      ],
+      "rot": [
+       0,
+       -2.5132741228718345,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       -0.08939637787843172,
+       0.1365,
+       -0.06495027037831828
+      ],
+      "rot": [
+       0,
+       -3.7699111843077517,
+       0
+      ],
+      "color": "#d96b96"
+     },
+     {
+      "type": "cone",
+      "rTop": 0.0032500000000000003,
+      "rBot": 0.04875,
+      "h": 0.12350000000000001,
+      "seg": 4,
+      "pos": [
+       0.03414637787843167,
+       0.1365,
+       -0.10509174505061449
+      ],
+      "rot": [
+       0,
+       -5.026548245743669,
+       0
+      ],
+      "color": "#d96b96"
+     }
+    ],
+    "touch": {
+     "type": "nod",
+     "amp": 0.2,
+     "dur": 1.0
+    }
+   },
+   "flock": {
+    "center": [
+     0.0,
+     2.2,
+     -17.5
+    ],
+    "parts": [
+     {
+      "type": "copies",
+      "maxBatchTriangles": 15000,
+      "template": [
+       {
+        "type": "ball",
+        "size": [
+         0.28,
+         0.21,
+         0.2
+        ],
+        "seg": 6,
+        "pos": [
+         0,
+         0.22,
+         0
+        ],
+        "color": "#dbd3c0"
+       },
+       {
+        "type": "ball",
+        "size": [
+         0.11,
+         0.1,
+         0.09
+        ],
+        "seg": 5,
+        "pos": [
+         0.24,
+         0.28,
+         0
+        ],
+        "color": "#3c363a"
+       }
+      ],
+      "scatter": {
+       "count": 240,
+       "seed": 4219,
+       "bounds": [
+        -7.5,
+        7.5,
+        -24.5,
+        -10.6
+       ],
+       "hills": [
+        {
+         "x": 0.0,
+         "z": -11.5,
+         "r": 10.5,
+         "h": 1.65
+        },
+        {
+         "x": -5.5,
+         "z": -14.0,
+         "r": 7.5,
+         "h": 1.15
+        },
+        {
+         "x": 5.5,
+         "z": -13.5,
+         "r": 7.5,
+         "h": 1.1
+        },
+        {
+         "x": 0.0,
+         "z": -22.5,
+         "r": 12.0,
+         "h": 2.45
+        },
+        {
+         "x": -6.5,
+         "z": -21.0,
+         "r": 8.0,
+         "h": 1.75
+        },
+        {
+         "x": 6.5,
+         "z": -21.0,
+         "r": 8.0,
+         "h": 1.8
+        }
+       ],
+       "avoid": [
+        {
+         "x": -1.45,
+         "z": -12.6,
+         "r": 1.9
+        },
+        {
+         "x": 1.85,
+         "z": -13.2,
+         "r": 1.6
+        },
+        {
+         "x": 0.0,
+         "z": -10.2,
+         "r": 1.5
+        }
+       ],
+       "scaleRange": [
+        0.82,
+        1.15
+       ],
+       "yawRange": [
+        -3.14,
+        3.14
+       ]
+      }
+     }
+    ],
+    "idle": {
+     "type": "breathe",
+     "amp": 0.015,
+     "speed": 0.7
+    },
+    "touch": {
+     "type": "pulse",
+     "amp": 0.06,
+     "dur": 1.2
+    }
+   },
+   "flock-hats": {
+    "center": [
+     0.0,
+     2.6,
+     -17.5
+    ],
+    "revealOnInvite": true,
+    "parts": [
+     {
+      "type": "copies",
+      "maxBatchTriangles": 15000,
+      "template": [
+       {
+        "type": "cone",
+        "rTop": 0.09,
+        "rBot": 0.075,
+        "h": 0.11,
+        "seg": 5,
+        "pos": [
+         0.22,
+         0.4,
+         0
+        ],
+        "color": "#d96b96"
+       }
+      ],
+      "scatter": {
+       "count": 240,
+       "seed": 4219,
+       "bounds": [
+        -7.5,
+        7.5,
+        -24.5,
+        -10.6
+       ],
+       "hills": [
+        {
+         "x": 0.0,
+         "z": -11.5,
+         "r": 10.5,
+         "h": 1.65
+        },
+        {
+         "x": -5.5,
+         "z": -14.0,
+         "r": 7.5,
+         "h": 1.15
+        },
+        {
+         "x": 5.5,
+         "z": -13.5,
+         "r": 7.5,
+         "h": 1.1
+        },
+        {
+         "x": 0.0,
+         "z": -22.5,
+         "r": 12.0,
+         "h": 2.45
+        },
+        {
+         "x": -6.5,
+         "z": -21.0,
+         "r": 8.0,
+         "h": 1.75
+        },
+        {
+         "x": 6.5,
+         "z": -21.0,
+         "r": 8.0,
+         "h": 1.8
+        }
+       ],
+       "avoid": [
+        {
+         "x": -1.45,
+         "z": -12.6,
+         "r": 1.9
+        },
+        {
+         "x": 1.85,
+         "z": -13.2,
+         "r": 1.6
+        },
+        {
+         "x": 0.0,
+         "z": -10.2,
+         "r": 1.5
+        }
+       ],
+       "scaleRange": [
+        0.82,
+        1.15
+       ],
+       "yawRange": [
+        -3.14,
+        3.14
+       ]
+      }
+     }
+    ],
+    "touch": {
+     "type": "pulse",
+     "amp": 0.06,
+     "dur": 1.2
+    }
+   },
+   "sill-bell": {
+    "center": [
+     0.18,
+     1.22,
+     -0.92
+    ],
+    "revealOnInvite": true,
+    "keepsake": true,
+    "parts": [
+     {
+      "type": "lathe",
+      "seg": 12,
+      "pos": [
+       0.18,
+       1.15,
+       -0.9
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.85,
+      "points": [
+       [
+        0.01,
+        0.22
+       ],
+       [
+        0.08,
+        0.18
+       ],
+       [
+        0.11,
+        0.07
+       ],
+       [
+        0.16,
+        0.0
+       ],
+       [
+        0.12,
+        0.0
+       ]
+      ]
+     },
+     {
+      "type": "ball",
+      "size": [
+       0.036,
+       0.036,
+       0.036
+      ],
+      "seg": 8,
+      "pos": [
+       0.18,
+       1.15,
+       -0.92
+      ],
+      "color": "#d6ae52",
+      "emissive": 0.45
+     },
+     {
+      "type": "path",
+      "width": 0.024,
+      "height": 0.024,
+      "color": "#c9b38c",
+      "points": [
+       [
+        0.18,
+        1.31,
+        -0.92
+       ],
+       [
+        0.26,
+        1.24,
+        -0.88
+       ],
+       [
+        0.34,
+        1.16,
+        -0.84
+       ],
+       [
+        0.4,
+        1.15,
+        -0.9
+       ]
+      ]
+     }
+    ],
+    "idle": {
+     "type": "glow",
+     "amp": 0.08,
+     "speed": 0.7
+    },
+    "touch": {
+     "type": "sway",
+     "amp": 0.25,
+     "dur": 1.2
+    },
+    "sound": {
+     "kind": "chime",
+     "cooldown": 4.0,
+     "freq": 1046.5
+    }
+   }
+  },
+  "actions": {
+   "roll-one-side": {
+    "dur": 2.0,
+    "targets": [
+     {
+      "part": "kevin-root",
+      "rot": [
+       0.0,
+       0.0,
+       0.42
+      ]
+     }
+    ]
+   },
+   "roll-other-side": {
+    "dur": 2.0,
+    "targets": [
+     {
+      "part": "kevin-root",
+      "rot": [
+       0.0,
+       0.0,
+       -0.42
+      ]
+     }
+    ]
+   },
+   "through-gate": {
+    "dur": 3.5,
+    "byThing": {
+     "sheep-one": [
+      {
+       "part": "sheep-one-root",
+       "pos": [
+        -0.25,
+        1.56,
+        -11.4
+       ],
+       "rot": [
+        0,
+        -0.3,
+        0
+       ]
+      }
+     ],
+     "sheep-two": [
+      {
+       "part": "sheep-two-root",
+       "pos": [
+        0.35,
+        1.56,
+        -11.2
+       ],
+       "rot": [
+        0,
+        0.35,
+        0
+       ]
+      }
+     ]
+    }
+   },
+   "stop-being-busy": {
+    "dur": 2.2,
+    "targets": [
+     {
+      "part": null,
+      "idleScale": 0.08
+     }
+    ]
+   },
+   "chin-on-chin": {
+    "dur": 2.8,
+    "targets": [
+     {
+      "part": "frog-1",
+      "pos": [
+       -1.52,
+       1.7,
+       -12.48
+      ],
+      "rot": [
+       0.12,
+       -0.3,
+       0
+      ]
+     },
+     {
+      "part": "frog-2",
+      "pos": [
+       -1.32,
+       1.73,
+       -12.46
+      ],
+      "rot": [
+       0.15,
+       -0.35,
+       0
+      ]
+     }
+    ]
+   },
+   "sit-under-tree": {
+    "dur": 3.8,
+    "targets": [
+     {
+      "part": "sheep-one-root",
+      "pos": [
+       1.15,
+       1.48,
+       -12.6
+      ],
+      "rot": [
+       0,
+       -0.2,
+       0
+      ]
+     }
+    ]
+   },
+   "sit-beside": {
+    "dur": 3.8,
+    "targets": [
+     {
+      "part": "sheep-two-root",
+      "pos": [
+       2.25,
+       1.48,
+       -12.5
+      ],
+      "rot": [
+       0,
+       0.25,
+       0
+      ]
+     }
+    ]
+   },
+   "lie-down": {
+    "dur": 2.8,
+    "byThing": {
+     "sheep-one": [
+      {
+       "part": "sheep-one-root",
+       "pos": [
+        1.15,
+        1.32,
+        -12.6
+       ],
+       "scale": [
+        1.04,
+        0.78,
+        1.06
+       ]
+      }
+     ],
+     "sheep-two": [
+      {
+       "part": "sheep-two-root",
+       "pos": [
+        2.25,
+        1.32,
+        -12.5
+       ],
+       "scale": [
+        1.04,
+        0.78,
+        1.06
+       ]
+      }
+     ],
+     "bell": [
+      {
+       "part": null,
+       "pos": [
+        0.05,
+        -0.18,
+        0.04
+       ]
+      }
+     ]
+    }
+   },
+   "chin-on-sill": {
+    "dur": 3.5,
+    "targets": [
+     {
+      "part": "kevin-root",
+      "pos": [
+       -0.12,
+       0.32,
+       -0.68
+      ],
+      "rot": [
+       0.1,
+       0.35,
+       0.0
+      ]
+     }
+    ]
+   },
+   "shut-one-eye": {
+    "dur": 1.6,
+    "targets": [
+     {
+      "part": "lid-left",
+      "scale": [
+       1.0,
+       1.05,
+       1.0
+      ]
+     }
+    ]
+   },
+   "shut-other-eye": {
+    "dur": 1.6,
+    "targets": [
+     {
+      "part": "lid-right",
+      "scale": [
+       1.0,
+       1.05,
+       1.0
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "format": "bedtime-story/1",
+ "id": "woods-lantern-1",
+ "title": "The pine clearing",
+ "road": "woods",
+ "place": 1,
+ "length": 30.0,
+ "voice": null,
+ "bed": null,
+ "finds": null,
+ "leaves": {
+  "id": "pine-acorn",
+  "name": "a brass acorn",
+  "look": "a tiny golden acorn resting on the moss"
+ },
+ "things": [
+  {
+   "id": "clearing",
+   "name": "the clearing",
+   "look": "a quiet mossy patch"
+  },
+  {
+   "id": "pine",
+   "name": "the pine",
+   "look": "a tall dark pine tree"
+  },
+  {
+   "id": "acorn",
+   "name": "the acorn",
+   "look": "a tiny golden acorn"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 2.0,
+   "until": 5.5,
+   "words": "Deep in the woods there was a small mossy clearing.",
+   "thing": "clearing",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 9.0,
+   "until": 13.0,
+   "words": "One tall pine stood at its edge.",
+   "thing": "pine",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 15.0,
+   "until": 18.0,
+   "words": "The pine leaned gently in the night air.",
+   "thing": "pine",
+   "what": "do",
+   "do": "lean"
+  },
+  {
+   "n": 3,
+   "at": 20.0,
+   "until": 23.0,
+   "words": "The clearing grew quiet.",
+   "thing": "clearing",
+   "what": "dim"
+  },
+  {
+   "n": 4,
+   "at": 24.5,
+   "until": 28.0,
+   "words": "On the moss lay a little golden acorn.",
+   "thing": "acorn",
+   "what": "leave"
+  }
+ ],
+ "scene": {
+  "format": "scene-format/1",
+  "sky": "#15121c",
+  "fog": {
+   "color": "#181520",
+   "near": 12.0,
+   "far": 28.0
+  },
+  "light": {
+   "dir": [
+    0.3,
+    0.85,
+    0.4
+   ],
+   "color": "#e8c46a",
+   "ambient": "#2b2535"
+  },
+  "camera": {
+   "keyframes": [
+    {
+     "at": 0.0,
+     "dur": 0.0,
+     "pos": [
+      0.0,
+      3.0,
+      8.5
+     ],
+     "target": [
+      0.0,
+      1.0,
+      0.0
+     ],
+     "fov": 48
+    }
+   ]
+  },
+  "things": {
+   "clearing": {
+    "center": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "parts": [
+     {
+      "type": "ground",
+      "size": [
+       10.0,
+       10.0
+      ],
+      "segments": [
+       12,
+       12
+      ],
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "hills": [],
+      "color": "#58785e"
+     }
+    ]
+   },
+   "pine": {
+    "center": [
+     0.0,
+     1.6,
+     -1.2
+    ],
+    "parts": [
+     {
+      "type": "group",
+      "name": "pine-root",
+      "pos": [
+       0.0,
+       0.0,
+       -1.2
+      ],
+      "children": [
+       {
+        "type": "cone",
+        "rTop": 0.14,
+        "rBot": 0.22,
+        "h": 1.1,
+        "seg": 8,
+        "pos": [
+         0,
+         0.55,
+         0
+        ],
+        "color": "#6a5244"
+       },
+       {
+        "type": "cone",
+        "rTop": 0.02,
+        "rBot": 1.1,
+        "h": 2.2,
+        "seg": 10,
+        "pos": [
+         0,
+         2.0,
+         0
+        ],
+        "color": "#4f7a5a"
+       }
+      ]
+     }
+    ],
+    "idle": {
+     "type": "sway",
+     "amp": 0.03,
+     "speed": 0.6
+    }
+   },
+   "acorn": {
+    "center": [
+     0.4,
+     0.2,
+     0.8
+    ],
+    "revealOnInvite": true,
+    "keepsake": true,
+    "parts": [
+     {
+      "type": "ball",
+      "size": [
+       0.16,
+       0.2,
+       0.16
+      ],
+      "seg": 10,
+      "pos": [
+       0.4,
+       0.2,
+       0.8
+      ],
+      "color": "#e8c46a",
+      "emissive": 0.6
+     }
+    ]
+   }
+  },
+  "actions": {
+   "lean": {
+    "dur": 2.0,
+    "targets": [
+     {
+      "part": "pine-root",
+      "rot": [
+       0,
+       0,
+       0.12
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

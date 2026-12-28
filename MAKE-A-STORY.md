@@ -137,7 +137,13 @@ The music's made up fresh for each story, from its name. If you don't like yours
 
 ## 5. Give it a place
 
-The story needs something to colour in. That part's a `scene` in the `.json`, and how to write one will be in `SCENES.md`. **That isn't here yet,** because the app's still being built.
+The story needs something to colour in. That part's a `scene`, and how to write one is in [`SCENES.md`](SCENES.md). It's the hardest bit, so start by changing one of ours: open `scenes/kevin-1.py`, move something, and see what happens. When you've made `scenes/the-lost-glove.json`, put your three files from `out/` in `audio/`, and:
+
+```
+python3 app/build.py kevin-counts-sheep the-lost-glove
+```
+
+That makes a new `baurbug.html` with both stories in.
 
 ## 6. Give it to somebody
 
