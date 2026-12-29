@@ -4,7 +4,7 @@
 
 Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. There are small things to do, and it waits while you do them. If you stop, it works out that you've nodded off, and carries on by itself. If you fall asleep, you've won.
 
-**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Eleven of the stories are in it, and the others need their places building.
+**[Open it here](https://consciousnode.github.io/Baurbug/)**, or download [`baurbug.html`](baurbug.html) and keep it. That's one big file with everything in it, and it works with no internet. Eleven of the stories are in it, and the others need their places building.
 
 The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md) and kept as it came in [`delivery-1/`](delivery-1). What we've mended since is in [`app/CHANGES.md`](app/CHANGES.md).
 
