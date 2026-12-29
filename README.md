@@ -1,10 +1,10 @@
 # Baūrbug
 
-*baūr*, sleep. *bug*, material. The stuff that sleep's made of. (It's Thesuramos. It isn't about insects.)
+*baūr*, sleep. *bug*, material. The stuff that sleep's made of. (It's Thesuramos. It isn't about insects. Except for the one with the moth in.)
 
 Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. There are small things to do, and it waits while you do them. If you stop, it works out that you've nodded off, and carries on by itself. If you fall asleep, you've won.
 
-**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. The first two stories are in it, and the others need their places building.
+**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Three of the stories are in it, and the others need their places building.
 
 The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md) and kept as it came in [`delivery-1/`](delivery-1). What we've mended since is in [`app/CHANGES.md`](app/CHANGES.md).
 
@@ -22,6 +22,7 @@ The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md)
 | The stone in the wood | woods 1 | George |
 | The fox who carried the dark | woods 2 | George |
 | One window on | woods 3 | Emma |
+| [Work in the morning](audio/work-in-the-morning-listen.mp3) | woods 4 | George |
 | [The only star](audio/the-only-star-listen.mp3) | stars 1 | Nicole |
 | The light who looked for the edge | stars 2 | Nicole |
 

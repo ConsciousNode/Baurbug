@@ -1,0 +1,73 @@
+title: Work in the morning
+road: woods 4
+voice: george
+finds: pencil
+leaves: list | a list | a very small list, in green pencil, that only says acorns
+thing: moth | the moth | a small pale moth, who has seen the moon
+thing: tail | his tail | a very big tail, grey at the edges
+---
+tree | There's a tree in the wood, with a light on. | 2
+. | It isn't a big light. It's just enough to find your slippers by. | 2.6
+window>open-up | And if you're very quiet, you can see in. | 3.4
+squirrel | That's where the squirrel lives. | 1.8
+. | He's got work in the morning. | 3
+bookshelf | He's got a bookshelf. It's a red one. | 1.8
+. | There's a book about nuts, and there's a book about trees, and there's one he's never finished. | 2
+. | He likes to know it's there. | 3
+pictures | He's got a picture of his mother, and he's got a picture of his father. | 2
+. | His father's looking at something, just outside the picture. It was probably a nut. | 3.2
+paper | He's got a list. He wrote it himself, with a short green pencil that somebody'd left out. | 1.8
+. | It says, acorns. | 1.4
+. | It says, more acorns. | 1.6
+. | And then it says, ask about acorns. | 3
+blanket | And he's got a blue blanket. It's the best blanket in the wood. | 2.8
+lamp>turn-down | So he turned the lamp down. Not off. Just down. | 2.6
+squirrel>curl-up | And he curled up, as small as he goes. | 4
+moth | And then there was a moth. | 2.6
+. | It had been to look at the moon, and it wanted to tell somebody. | 2.8
+moth>feet | It went over his feet. | 1.8
+moth>books | It went along the books, and it read all the backs. | 2.2
+moth>mother | It had a look at his mother. | 1.6
+. | It thought she had a kind face. | 3
+squirrel+ | And the squirrel didn't say anything. | 1.4
+. | He was being very polite. | 3.2
+moth>nose | And then it sat on his nose. | 3.4
+squirrel>one-eye | The squirrel opened one eye. | 2.2
+. | And the moth said, are you asleep? | 2.2
+. | And the squirrel said, yes. | 3.2
+. | Oh, said the moth. Sorry. | 3.2
+squirrel>turn-over | So he turned over, and he faced the other way. | 2.4
+moth>other-side | And the moth went round to the other side. | 2.2
+. | It said, it's only that I've seen the moon. | 2.8
+. | And the squirrel thought about work. And he thought about acorns. | 2
+. | And he said, go on, then. | 3.4
+moth+ | So the moth told him. | 2
+. | It was big, and it was yellow, and it had four corners. | 2.2
+. | There were two people in it, making something. | 1.6
+. | And there was a dog. | 3
+. | And the squirrel had an idea that that wasn't the moon. | 2.2
+. | But it did sound nice. So he didn't say. | 3.8
+moth+ | And then the moth went quiet. It had sat down, somewhere. | 2.4
+. | It was on the book he's never finished. | 2.6
+. | It's a long way to come, from the moon. | 4
+squirrel+ | And the squirrel remembered something. | 2.4
+tail | He'd got a tail. | 2.6
+. | He'd had it the whole time. | 3
+tail>over | So he picked it up, and he put it over his head. | 4.4
+. | And it was dark in there. And it was warm. | 3.4
+. | And it smelled of him. | 4.4
+squirrel>breathe | In. | 3.4
+. | And out. | 4.4
+moth- | The moth folded itself up, like a letter. | 4
+bookshelf- | The books all leaned on each other. | 4
+pictures+ | And up on the wall, his father had stopped looking at the nut. He was looking at him. | 4.8
+lamp- | The lamp went down a bit more, on its own. | 4.4
+window>close-up | So we'll leave them to it. | 4
+moon | And outside, the real one came up. It was quite round. | 3.4
+. | It had a look at the window. It didn't knock. | 4.8
+list* | The list's still on the shelf. It'll say the same thing in the morning. | 4.6
+. | In. | 4.6
+. | And out. | 5.6
+. | The morning comes by itself. Nobody has to go and get it. | 5.4
+. | In. | 6
+. | And out. | 14

@@ -2,6 +2,12 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.4.0, 29 December 2026
+
+**A third story, "Work in the morning".** Kham sent a video of a squirrel being bothered by a bug while it was trying to sleep. This isn't that squirrel, but it's had the same evening. The front of the tree opens on a hinge, there are books and pictures to light one by one, and at the end you put his tail over his head for him.
+
+It's on the woods road, and you can go straight there. The three before it haven't got places yet.
+
 ## 1.3.0, 28 December 2026
 
 **The second story, "Taking the bell back".** The hill's still coloured in from last night, and this time you go up it.

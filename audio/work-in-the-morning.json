@@ -1,0 +1,545 @@
+{
+ "format": "bedtime-story/1",
+ "id": "work-in-the-morning",
+ "title": "Work in the morning",
+ "road": "woods",
+ "place": 4,
+ "length": 427.5,
+ "voice": "work-in-the-morning-voice.mp3",
+ "bed": "work-in-the-morning-bed.mp3",
+ "finds": "pencil",
+ "leaves": {
+  "id": "list",
+  "name": "a list",
+  "look": "a very small list, in green pencil, that only says acorns"
+ },
+ "things": [
+  {
+   "id": "tree",
+   "name": "tree",
+   "look": "tree"
+  },
+  {
+   "id": "window",
+   "name": "window",
+   "look": "window"
+  },
+  {
+   "id": "squirrel",
+   "name": "squirrel",
+   "look": "squirrel"
+  },
+  {
+   "id": "bookshelf",
+   "name": "bookshelf",
+   "look": "bookshelf"
+  },
+  {
+   "id": "pictures",
+   "name": "pictures",
+   "look": "pictures"
+  },
+  {
+   "id": "paper",
+   "name": "paper",
+   "look": "paper"
+  },
+  {
+   "id": "blanket",
+   "name": "blanket",
+   "look": "blanket"
+  },
+  {
+   "id": "lamp",
+   "name": "lamp",
+   "look": "lamp"
+  },
+  {
+   "id": "moth",
+   "name": "the moth",
+   "look": "a small pale moth, who has seen the moon"
+  },
+  {
+   "id": "tail",
+   "name": "his tail",
+   "look": "a very big tail, grey at the edges"
+  },
+  {
+   "id": "moon",
+   "name": "moon",
+   "look": "moon"
+  },
+  {
+   "id": "list",
+   "name": "a list",
+   "look": "a very small list, in green pencil, that only says acorns"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 9.07,
+   "words": "There's a tree in the wood, with a light on.",
+   "thing": "tree",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 11.07,
+   "until": 15.57,
+   "words": "It isn't a big light. It's just enough to find your slippers by."
+  },
+  {
+   "n": 2,
+   "at": 18.17,
+   "until": 21.14,
+   "words": "And if you're very quiet, you can see in.",
+   "thing": "window",
+   "what": "do",
+   "do": "open-up"
+  },
+  {
+   "n": 3,
+   "at": 24.54,
+   "until": 26.57,
+   "words": "That's where the squirrel lives.",
+   "thing": "squirrel",
+   "what": "colour"
+  },
+  {
+   "n": 4,
+   "at": 28.37,
+   "until": 30.69,
+   "words": "He's got work in the morning."
+  },
+  {
+   "n": 5,
+   "at": 33.69,
+   "until": 36.59,
+   "words": "He's got a bookshelf. It's a red one.",
+   "thing": "bookshelf",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 38.39,
+   "until": 44.47,
+   "words": "There's a book about nuts, and there's a book about trees, and there's one he's never finished."
+  },
+  {
+   "n": 7,
+   "at": 46.47,
+   "until": 48.31,
+   "words": "He likes to know it's there."
+  },
+  {
+   "n": 8,
+   "at": 51.31,
+   "until": 55.57,
+   "words": "He's got a picture of his mother, and he's got a picture of his father.",
+   "thing": "pictures",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 57.57,
+   "until": 63.38,
+   "words": "His father's looking at something, just outside the picture. It was probably a nut."
+  },
+  {
+   "n": 10,
+   "at": 66.58,
+   "until": 73.04,
+   "words": "He's got a list. He wrote it himself, with a short green pencil that somebody'd left out.",
+   "thing": "paper",
+   "what": "colour"
+  },
+  {
+   "n": 11,
+   "at": 74.84,
+   "until": 76.72,
+   "words": "It says, acorns."
+  },
+  {
+   "n": 12,
+   "at": 78.12,
+   "until": 80.27,
+   "words": "It says, more acorns."
+  },
+  {
+   "n": 13,
+   "at": 81.87,
+   "until": 84.79,
+   "words": "And then it says, ask about acorns."
+  },
+  {
+   "n": 14,
+   "at": 87.79,
+   "until": 92.06,
+   "words": "And he's got a blue blanket. It's the best blanket in the wood.",
+   "thing": "blanket",
+   "what": "colour"
+  },
+  {
+   "n": 15,
+   "at": 94.86,
+   "until": 98.59,
+   "words": "So he turned the lamp down. Not off. Just down.",
+   "thing": "lamp",
+   "what": "do",
+   "do": "turn-down"
+  },
+  {
+   "n": 16,
+   "at": 101.19,
+   "until": 104.25,
+   "words": "And he curled up, as small as he goes.",
+   "thing": "squirrel",
+   "what": "do",
+   "do": "curl-up"
+  },
+  {
+   "n": 17,
+   "at": 108.25,
+   "until": 110.23,
+   "words": "And then there was a moth.",
+   "thing": "moth",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 112.83,
+   "until": 116.69,
+   "words": "It had been to look at the moon, and it wanted to tell somebody."
+  },
+  {
+   "n": 19,
+   "at": 119.49,
+   "until": 121.37,
+   "words": "It went over his feet.",
+   "thing": "moth",
+   "what": "do",
+   "do": "feet"
+  },
+  {
+   "n": 20,
+   "at": 123.17,
+   "until": 126.69,
+   "words": "It went along the books, and it read all the backs.",
+   "thing": "moth",
+   "what": "do",
+   "do": "books"
+  },
+  {
+   "n": 21,
+   "at": 128.89,
+   "until": 130.96,
+   "words": "It had a look at his mother.",
+   "thing": "moth",
+   "what": "do",
+   "do": "mother"
+  },
+  {
+   "n": 22,
+   "at": 132.56,
+   "until": 134.86,
+   "words": "It thought she had a kind face."
+  },
+  {
+   "n": 23,
+   "at": 137.86,
+   "until": 140.72,
+   "words": "And the squirrel didn't say anything.",
+   "thing": "squirrel",
+   "what": "again"
+  },
+  {
+   "n": 24,
+   "at": 142.12,
+   "until": 144.25,
+   "words": "He was being very polite."
+  },
+  {
+   "n": 25,
+   "at": 147.45,
+   "until": 149.91,
+   "words": "And then it sat on his nose.",
+   "thing": "moth",
+   "what": "do",
+   "do": "nose"
+  },
+  {
+   "n": 26,
+   "at": 153.31,
+   "until": 155.93,
+   "words": "The squirrel opened one eye.",
+   "thing": "squirrel",
+   "what": "do",
+   "do": "one-eye"
+  },
+  {
+   "n": 27,
+   "at": 158.13,
+   "until": 160.75,
+   "words": "And the moth said, are you asleep?"
+  },
+  {
+   "n": 28,
+   "at": 162.95,
+   "until": 165.24,
+   "words": "And the squirrel said, yes."
+  },
+  {
+   "n": 29,
+   "at": 168.44,
+   "until": 170.83,
+   "words": "Oh, said the moth. Sorry."
+  },
+  {
+   "n": 30,
+   "at": 174.03,
+   "until": 177.35,
+   "words": "So he turned over, and he faced the other way.",
+   "thing": "squirrel",
+   "what": "do",
+   "do": "turn-over"
+  },
+  {
+   "n": 31,
+   "at": 179.75,
+   "until": 183.0,
+   "words": "And the moth went round to the other side.",
+   "thing": "moth",
+   "what": "do",
+   "do": "other-side"
+  },
+  {
+   "n": 32,
+   "at": 185.2,
+   "until": 188.31,
+   "words": "It said, it's only that I've seen the moon."
+  },
+  {
+   "n": 33,
+   "at": 191.11,
+   "until": 195.7,
+   "words": "And the squirrel thought about work. And he thought about acorns."
+  },
+  {
+   "n": 34,
+   "at": 197.7,
+   "until": 200.05,
+   "words": "And he said, go on, then."
+  },
+  {
+   "n": 35,
+   "at": 203.45,
+   "until": 205.34,
+   "words": "So the moth told him.",
+   "thing": "moth",
+   "what": "again"
+  },
+  {
+   "n": 36,
+   "at": 207.34,
+   "until": 211.48,
+   "words": "It was big, and it was yellow, and it had four corners."
+  },
+  {
+   "n": 37,
+   "at": 213.68,
+   "until": 216.67,
+   "words": "There were two people in it, making something."
+  },
+  {
+   "n": 38,
+   "at": 218.27,
+   "until": 220.0,
+   "words": "And there was a dog."
+  },
+  {
+   "n": 39,
+   "at": 223.0,
+   "until": 226.97,
+   "words": "And the squirrel had an idea that that wasn't the moon."
+  },
+  {
+   "n": 40,
+   "at": 229.17,
+   "until": 232.49,
+   "words": "But it did sound nice. So he didn't say."
+  },
+  {
+   "n": 41,
+   "at": 236.29,
+   "until": 240.62,
+   "words": "And then the moth went quiet. It had sat down, somewhere.",
+   "thing": "moth",
+   "what": "again"
+  },
+  {
+   "n": 42,
+   "at": 243.02,
+   "until": 245.93,
+   "words": "It was on the book he's never finished."
+  },
+  {
+   "n": 43,
+   "at": 248.53,
+   "until": 251.58,
+   "words": "It's a long way to come, from the moon."
+  },
+  {
+   "n": 44,
+   "at": 255.58,
+   "until": 258.33,
+   "words": "And the squirrel remembered something.",
+   "thing": "squirrel",
+   "what": "again"
+  },
+  {
+   "n": 45,
+   "at": 260.73,
+   "until": 262.35,
+   "words": "He'd got a tail.",
+   "thing": "tail",
+   "what": "colour"
+  },
+  {
+   "n": 46,
+   "at": 264.95,
+   "until": 267.38,
+   "words": "He'd had it the whole time."
+  },
+  {
+   "n": 47,
+   "at": 270.38,
+   "until": 273.73,
+   "words": "So he picked it up, and he put it over his head.",
+   "thing": "tail",
+   "what": "do",
+   "do": "over"
+  },
+  {
+   "n": 48,
+   "at": 278.13,
+   "until": 281.5,
+   "words": "And it was dark in there. And it was warm."
+  },
+  {
+   "n": 49,
+   "at": 284.9,
+   "until": 286.82,
+   "words": "And it smelled of him."
+  },
+  {
+   "n": 50,
+   "at": 291.22,
+   "until": 292.16,
+   "words": "In.",
+   "thing": "squirrel",
+   "what": "do",
+   "do": "breathe"
+  },
+  {
+   "n": 51,
+   "at": 295.56,
+   "until": 296.88,
+   "words": "And out."
+  },
+  {
+   "n": 52,
+   "at": 301.28,
+   "until": 304.67,
+   "words": "The moth folded itself up, like a letter.",
+   "thing": "moth",
+   "what": "dim"
+  },
+  {
+   "n": 53,
+   "at": 308.67,
+   "until": 311.62,
+   "words": "The books all leaned on each other.",
+   "thing": "bookshelf",
+   "what": "dim"
+  },
+  {
+   "n": 54,
+   "at": 315.62,
+   "until": 321.59,
+   "words": "And up on the wall, his father had stopped looking at the nut. He was looking at him.",
+   "thing": "pictures",
+   "what": "again"
+  },
+  {
+   "n": 55,
+   "at": 326.39,
+   "until": 329.81,
+   "words": "The lamp went down a bit more, on its own.",
+   "thing": "lamp",
+   "what": "dim"
+  },
+  {
+   "n": 56,
+   "at": 334.21,
+   "until": 336.23,
+   "words": "So we'll leave them to it.",
+   "thing": "window",
+   "what": "do",
+   "do": "close-up"
+  },
+  {
+   "n": 57,
+   "at": 340.23,
+   "until": 344.78,
+   "words": "And outside, the real one came up. It was quite round.",
+   "thing": "moon",
+   "what": "colour"
+  },
+  {
+   "n": 58,
+   "at": 348.18,
+   "until": 351.46,
+   "words": "It had a look at the window. It didn't knock."
+  },
+  {
+   "n": 59,
+   "at": 356.26,
+   "until": 361.49,
+   "words": "The list's still on the shelf. It'll say the same thing in the morning.",
+   "thing": "list",
+   "what": "leave"
+  },
+  {
+   "n": 60,
+   "at": 366.09,
+   "until": 367.07,
+   "words": "In."
+  },
+  {
+   "n": 61,
+   "at": 371.67,
+   "until": 373.03,
+   "words": "And out."
+  },
+  {
+   "n": 62,
+   "at": 378.63,
+   "until": 383.73,
+   "words": "The morning comes by itself. Nobody has to go and get it."
+  },
+  {
+   "n": 63,
+   "at": 389.13,
+   "until": 390.11,
+   "words": "In."
+  },
+  {
+   "n": 64,
+   "at": 396.11,
+   "until": 397.48,
+   "words": "And out."
+  }
+ ]
+}
