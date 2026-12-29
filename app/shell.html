@@ -2055,7 +2055,7 @@
       holdSec += dt;
       if (holdSec > GIVE_UP_SEC) { gate.ln.autoE = since(gate.ln, pos); gateDone(gate.ln, false); holdSec = 0; }
     }
-    if (gate && gate.tn) gate.tn.ask = gate.ln.what === "do" ? 0.35 + 0.35 * Math.sin(playClock * 2.4) : 0;
+    if (gate && gate.tn) gate.tn.ask = gate.ln.what === "do" || gate.ln.what === "again" ? 0.35 + 0.35 * Math.sin(playClock * 2.4) : 0;
   }
   function letGo() {
     holding = false; holdSec = 0;
@@ -2203,7 +2203,7 @@
       }
       return false;
     }
-    if (gate.ln.what === "do" && nearHit(gate.tn, x, y, SLEEPY_MARGIN_PX - 1)) {
+    if ((gate.ln.what === "do" || gate.ln.what === "again") && nearHit(gate.tn, x, y, SLEEPY_MARGIN_PX - 1)) {
       const ln = gate.ln, tn = gate.tn;
       if (tn.state === "invited" || tn.state === "unlit") colourIn(tn, null); else { tn.pulseTimer = 0.7; playTouchTone("soft", null, isAnyoneSpeaking(getStoryPosition() || 0)); }
       gateDone(ln, true);
@@ -2216,7 +2216,7 @@
     if (!gate || !gate.tn) return false;
     if (gate.w.type === "carry") { const p = pieces.find(q => q.ln === gate.ln && q.state === "loose"); if (p) sendHome(p); return true; }
     if (gate.w.type === "each") { const left = reachable(); if (left.length) lightPart(gate.tn, left[0]); if (left.length > 1) return true; for (const n of unlitParts()) lightPart(gate.tn, n); }
-    if (gate.w.type !== "touch" || gate.ln.what === "do") { const ln = gate.ln; colourIn(gate.tn, null); gateDone(ln, true); return true; }
+    if (gate.w.type !== "touch" || gate.ln.what === "do" || gate.ln.what === "again") { const ln = gate.ln; colourIn(gate.tn, null); gateDone(ln, true); return true; }
     return false;
   }
   // A small ring that shows you what sort of thing's wanted, if you've been wondering for a bit. No words.
