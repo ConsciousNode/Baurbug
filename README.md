@@ -4,7 +4,7 @@
 
 Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. There are small things to do, and it waits while you do them. If you stop, it works out that you've nodded off, and carries on by itself. If you fall asleep, you've won.
 
-**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Six of the stories are in it, and the others need their places building.
+**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Eleven of the stories are in it, and the others need their places building.
 
 The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md) and kept as it came in [`delivery-1/`](delivery-1). What we've mended since is in [`app/CHANGES.md`](app/CHANGES.md).
 
@@ -16,15 +16,15 @@ The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md)
 | [Taking the bell back](audio/taking-the-bell-back-listen.mp3) | kevin 2 | George |
 | [The night the fridge stopped](audio/the-fridge-stops-listen.mp3) | kevin 3 | George |
 | [Counting the ropes](audio/counting-the-ropes-listen.mp3) | coast 1 | Emma |
-| The bath that went to sea | coast 2 | Emma |
+| [The bath that went to sea](audio/the-bath-that-went-to-sea-listen.mp3) | coast 2 | Emma |
 | [A plate left out](audio/a-plate-left-out-listen.mp3) | snow 1 | George |
 | The bear looks out | snow 2 | George |
-| The stone in the wood | woods 1 | George |
-| The fox who carried the dark | woods 2 | George |
-| One window on | woods 3 | Emma |
+| [The stone in the wood](audio/the-stone-in-the-wood-listen.mp3) | woods 1 | George |
+| [The fox who carried the dark](audio/the-fox-who-carried-the-dark-listen.mp3) | woods 2 | George |
+| [One window on](audio/one-window-on-listen.mp3) | woods 3 | Emma |
 | [Work in the morning](audio/work-in-the-morning-listen.mp3) | woods 4 | George |
 | [The only star](audio/the-only-star-listen.mp3) | stars 1 | Nicole |
-| The light who looked for the edge | stars 2 | Nicole |
+| [The light who looked for the edge](audio/the-light-who-looked-for-the-edge-listen.mp3) | stars 2 | Nicole |
 
 They're in [`stories/`](stories), as plain text you can just read. The ones with a link have been read out loud already. Each one leaves something small behind, and the next one on its road finds it.
 

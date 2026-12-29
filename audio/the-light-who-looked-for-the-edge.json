@@ -1,0 +1,428 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-light-who-looked-for-the-edge",
+ "title": "The light who looked for the edge",
+ "road": "stars",
+ "place": 2,
+ "length": 413.3,
+ "voice": "the-light-who-looked-for-the-edge-voice.mp3",
+ "bed": "the-light-who-looked-for-the-edge-bed.mp3",
+ "finds": "speck-of-light",
+ "leaves": {
+  "id": "crumb-of-dark",
+  "name": "a crumb of the dark",
+  "look": "a small piece of night, smooth like a pebble, with one star in it"
+ },
+ "things": [
+  {
+   "id": "light",
+   "name": "light",
+   "look": "light"
+  },
+  {
+   "id": "dark",
+   "name": "dark",
+   "look": "dark"
+  },
+  {
+   "id": "moon",
+   "name": "moon",
+   "look": "moon"
+  },
+  {
+   "id": "rings",
+   "name": "rings",
+   "look": "rings"
+  },
+  {
+   "id": "cloud",
+   "name": "cloud",
+   "look": "cloud"
+  },
+  {
+   "id": "more",
+   "name": "more",
+   "look": "more"
+  },
+  {
+   "id": "whale",
+   "name": "whale",
+   "look": "whale"
+  },
+  {
+   "id": "stars",
+   "name": "stars",
+   "look": "stars"
+  },
+  {
+   "id": "crumb-of-dark",
+   "name": "a crumb of the dark",
+   "look": "a small piece of night, smooth like a pebble, with one star in it"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 9.99,
+   "words": "There was a little light, who wanted to find the edge.",
+   "thing": "light",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 12.79,
+   "until": 15.61,
+   "words": "Everything's got an edge, it thought."
+  },
+  {
+   "n": 2,
+   "at": 17.41,
+   "until": 21.65,
+   "words": "A table's got one. A pond's got one."
+  },
+  {
+   "n": 3,
+   "at": 24.05,
+   "until": 28.34,
+   "words": "So all of this must have one, too. Somewhere.",
+   "thing": "dark",
+   "what": "colour"
+  },
+  {
+   "n": 4,
+   "at": 31.94,
+   "until": 33.94,
+   "words": "And it set off to have a look.",
+   "thing": "light",
+   "what": "do",
+   "do": "set-off"
+  },
+  {
+   "n": 5,
+   "at": 37.14,
+   "until": 43.76,
+   "words": "It went past a moon, that was all by itself, and quite happy.",
+   "thing": "moon",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 46.16,
+   "until": 48.25,
+   "words": "It said, is this the edge?"
+  },
+  {
+   "n": 7,
+   "at": 50.05,
+   "until": 54.7,
+   "words": "And the moon said, no, this is just where I live."
+  },
+  {
+   "n": 8,
+   "at": 58.1,
+   "until": 61.9,
+   "words": "It went past a world with a hat brim on.",
+   "thing": "rings",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 63.9,
+   "until": 65.99,
+   "words": "It said, is it near here?"
+  },
+  {
+   "n": 10,
+   "at": 67.79,
+   "until": 76.32,
+   "words": "And the world said, I've never seen one. But I've not been far. I mostly go round."
+  },
+  {
+   "n": 11,
+   "at": 79.92,
+   "until": 85.7,
+   "words": "It went through a big, soft cloud, where the stars get made.",
+   "thing": "cloud",
+   "what": "colour"
+  },
+  {
+   "n": 12,
+   "at": 88.1,
+   "until": 93.03,
+   "words": "They were only half done. They were still warm in the middle."
+  },
+  {
+   "n": 13,
+   "at": 95.63,
+   "until": 97.7,
+   "words": "It went through on tiptoe."
+  },
+  {
+   "n": 14,
+   "at": 101.5,
+   "until": 104.31,
+   "words": "And it went on, and it went on.",
+   "thing": "light",
+   "what": "again"
+  },
+  {
+   "n": 15,
+   "at": 107.31,
+   "until": 114.23,
+   "words": "And every time it thought, this is it. This'll be the edge, just here."
+  },
+  {
+   "n": 16,
+   "at": 116.83,
+   "until": 118.13,
+   "words": "And it got there."
+  },
+  {
+   "n": 17,
+   "at": 120.13,
+   "until": 121.64,
+   "words": "And there was some more.",
+   "thing": "more",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 125.64,
+   "until": 132.21,
+   "words": "It met something very old, and very slow, going the other way.",
+   "thing": "whale",
+   "what": "colour"
+  },
+  {
+   "n": 19,
+   "at": 135.01,
+   "until": 140.33,
+   "words": "It was like a whale, if a whale was mostly made of evening."
+  },
+  {
+   "n": 20,
+   "at": 143.33,
+   "until": 146.03,
+   "words": "And the light said, excuse me."
+  },
+  {
+   "n": 21,
+   "at": 147.83,
+   "until": 149.78,
+   "words": "Have you ever seen the edge?"
+  },
+  {
+   "n": 22,
+   "at": 152.78,
+   "until": 157.23,
+   "words": "And it thought about that, for about a thousand years.",
+   "thing": "whale",
+   "what": "again"
+  },
+  {
+   "n": 23,
+   "at": 160.63,
+   "until": 162.77,
+   "words": "It didn't mind being asked."
+  },
+  {
+   "n": 24,
+   "at": 165.37,
+   "until": 169.46,
+   "words": "And then it said, what would be on the other side?"
+  },
+  {
+   "n": 25,
+   "at": 173.46,
+   "until": 175.26,
+   "words": "And the light said, well."
+  },
+  {
+   "n": 26,
+   "at": 177.66,
+   "until": 179.38,
+   "words": "Nothing, I suppose."
+  },
+  {
+   "n": 27,
+   "at": 181.98,
+   "until": 185.44,
+   "words": "And it said, and where would you put that?"
+  },
+  {
+   "n": 28,
+   "at": 190.44,
+   "until": 195.47,
+   "words": "And the light opened its mouth, and it shut it again.",
+   "thing": "light",
+   "what": "again"
+  },
+  {
+   "n": 29,
+   "at": 199.07,
+   "until": 202.25,
+   "words": "And they went along together, for a bit."
+  },
+  {
+   "n": 30,
+   "at": 206.25,
+   "until": 213.12,
+   "words": "And the old thing said, you know, I looked for it too. When I was small."
+  },
+  {
+   "n": 31,
+   "at": 216.12,
+   "until": 218.6,
+   "words": "And I'll tell you what I found."
+  },
+  {
+   "n": 32,
+   "at": 221.6,
+   "until": 227.55,
+   "words": "Wherever I stopped, it went the same way off in every direction."
+  },
+  {
+   "n": 33,
+   "at": 230.55,
+   "until": 236.27,
+   "words": "It went that far in front, and it went that far behind."
+  },
+  {
+   "n": 34,
+   "at": 238.87,
+   "until": 241.3,
+   "words": "So I was always in the middle."
+  },
+  {
+   "n": 35,
+   "at": 245.3,
+   "until": 246.58,
+   "words": "Every time."
+  },
+  {
+   "n": 36,
+   "at": 249.98,
+   "until": 252.9,
+   "words": "I've never once been anywhere else."
+  },
+  {
+   "n": 37,
+   "at": 257.5,
+   "until": 259.36,
+   "words": "So the little light stopped.",
+   "thing": "light",
+   "what": "do",
+   "do": "stop"
+  },
+  {
+   "n": 38,
+   "at": 262.76,
+   "until": 264.42,
+   "words": "Just where it was."
+  },
+  {
+   "n": 39,
+   "at": 266.82,
+   "until": 269.23,
+   "words": "It wasn't anywhere special."
+  },
+  {
+   "n": 40,
+   "at": 272.23,
+   "until": 273.81,
+   "words": "And it looked round.",
+   "thing": "stars",
+   "what": "colour"
+  },
+  {
+   "n": 41,
+   "at": 276.41,
+   "until": 284.15,
+   "words": "And it all went off, the same, in every direction. As far as there was."
+  },
+  {
+   "n": 42,
+   "at": 288.15,
+   "until": 290.57,
+   "words": "And it was right in the middle."
+  },
+  {
+   "n": 43,
+   "at": 295.17,
+   "until": 297.9,
+   "words": "It hadn't been lost, at all."
+  },
+  {
+   "n": 44,
+   "at": 300.9,
+   "until": 307.7,
+   "words": "You can't be. There's nowhere to be lost to. It's all still in here."
+  },
+  {
+   "n": 45,
+   "at": 312.7,
+   "until": 318.57,
+   "words": "And the old thing went on, very slowly, being evening.",
+   "thing": "whale",
+   "what": "dim"
+  },
+  {
+   "n": 46,
+   "at": 323.17,
+   "until": 325.13,
+   "words": "And the world went round.",
+   "thing": "rings",
+   "what": "dim"
+  },
+  {
+   "n": 47,
+   "at": 329.13,
+   "until": 331.78,
+   "words": "And the moon stayed where it lived.",
+   "thing": "moon",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 336.38,
+   "until": 346.13,
+   "words": "There's a crumb of the dark, there, that got left over. It's quite soft. You can have it.",
+   "thing": "crumb-of-dark",
+   "what": "leave"
+  },
+  {
+   "n": 49,
+   "at": 351.13,
+   "until": 356.31,
+   "words": "And the little light lay down, in the middle of everything.",
+   "thing": "light",
+   "what": "do",
+   "do": "rest"
+  },
+  {
+   "n": 50,
+   "at": 361.31,
+   "until": 362.85,
+   "words": "And so are you."
+  },
+  {
+   "n": 51,
+   "at": 367.85,
+   "until": 369.36,
+   "words": "Right where you are."
+  },
+  {
+   "n": 52,
+   "at": 375.36,
+   "until": 376.94,
+   "words": "That's the middle."
+  },
+  {
+   "n": 53,
+   "at": 383.94,
+   "until": 385.26,
+   "words": "You're there."
+  }
+ ]
+}

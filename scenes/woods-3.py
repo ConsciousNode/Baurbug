@@ -75,14 +75,14 @@ T['drawing']=dict(center=[PX,PY+.02,PZ],glow=1.,litWith=None,touch=dict(type='pu
 for i in range(len(LV)):AC[f'leaf-{i}']=dict(dur=.7,targets=[mv(f'leaf-{i}',None,None,(1,1,1))]);C(end('And the other one says, oh',.1)+i*.32,'drawing',f'leaf-{i}')
 for i in range(8):AC[f'oops-{i}']=dict(dur=.3,targets=[mv(f'oops-{i}',None,None,(1,1,1))]);C(at('And then something in the drawing',1.2)+i*.3,'drawing',f'oops-{i}')
 # rubbing it out
-RB=(.62,DY+.03,.12);def_=lambda i:(PX+wrong[i][0],PY+.04,PZ+wrong[i][1])
+RB=(.2,DY+.045,.2);def_=lambda i:(PX+wrong[i][0],PY+.04,PZ+wrong[i][1])
 T['rubber']=dict(center=list(RB),glow=1.,touch=dict(type='hop',amp=.04,dur=.7),parts=[group('rub',RB,[box((.11,.045,.06),(.02,0,0),'#d9849c'),box((.05,.046,.061),(-.055,0,0),'#7fa0c0')],rot=(0,.4,0))])
 r0=end('So they rub it out',.35)
 for k,i in enumerate((7,6,5,4,3)):
     AC[f'rub-{i}']=dict(dur=.42,hop=1,targets=[mv('rub',def_(i),(0,.4+(k%2)*.5,0))]);C(r0+k*.44,'rubber',f'rub-{i}');AC[f'gone-{i}']=dict(dur=.35,targets=[mv(f'oops-{i}',None,None,TINY)]);C(r0+k*.44+.15,'drawing',f'gone-{i}')
 AC['rub-rest']=dict(dur=1.4,targets=[mv('rub',RB,(0,.9,0))]);C(r0+2.5,'rubber','rub-rest')
 # the mug, and him
-MG=(.86,DY,.1);mug=[lathe([(.01,.005),(.055,.0),(.06,.01),(.063,.13),(.055,.13),(.052,.03),(.01,.02)],(0,0,0),'#5f86b0',seg=16),cone(.052,.052,.01,(0,.1,0),'#6b4632',seg=14),path([(.06,.105,0),(.1,.09,0),(.1,.045,0),(.06,.03,0)],.016,.016,'#5f86b0')]
+MG=(.7,DY,.12);mug=[lathe([(.01,.005),(.055,.0),(.06,.01),(.063,.13),(.055,.13),(.052,.03),(.01,.02)],(0,0,0),'#5f86b0',seg=16),cone(.052,.052,.01,(0,.1,0),'#6b4632',seg=14),path([(.06,.105,0),(.1,.09,0),(.1,.045,0),(.06,.03,0)],.016,.016,'#5f86b0')]
 T['mug']=dict(center=[MG[0],DY+.08,MG[2]],glow=1.,touch=dict(type='nod',amp=.05,dur=.9),parts=[group('mug',MG,mug,rot=(0,-.6,0))]);AC['on-the-corner']=dict(dur=2.6,targets=[mv('mug',(PX+PW/2-.07,PY+.01,PZ+PD/2-.08),(0,-.6,0))]);C(at('So they put the paper flat',2.4),'mug','on-the-corner')
 TAN,TAN2='#c29a68','#a88152';DG=(.08,F,.12)
 dog=[ball((.44,.19,.26),(0,.18,0),TAN,seg=18),ball((.2,.18,.2),(.27,.17,.05),TAN,seg=14),ball((.17,.08,.11),(.22,.07,.2),TAN2,seg=11),ball((.13,.05,.06),(-.12,.05,.27),TAN,seg=9),ball((.13,.05,.06),(-.2,.045,.2),TAN2,seg=9),path([(.42,.12,-.02),(.52,.07,.12),(.45,.05,.27),(.3,.05,.34)],.07,.06,TAN2),

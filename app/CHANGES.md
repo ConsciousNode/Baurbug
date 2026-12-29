@@ -2,6 +2,18 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.8.0, 29 December 2026
+
+Five more places. That's nearly all of the island.
+
+- **"The bath that went to sea."** The third house along, with the front off. Somebody very small, a boat on a string, and Grandfather being in charge.
+- **"The stone in the wood."** A stone, and everybody who comes to sit down on it. Have a look at people's shoes.
+- **"The fox who carried the dark."** A whole hill, from the top to the river, and the sun going down behind it.
+- **"One window on."** A house at the edge of the wood, with two people in it, making something.
+- **"The light who looked for the edge."** All of it.
+
+`scenes/parts.py` has a fox, a lantern, some trees and a star in it now, and `Story`, which knows when the lines are.
+
 ## 1.7.0, 29 December 2026
 
 **"The night the fridge stopped."** Kevin's kitchen, at two in the morning. You can open the fridge, and you can shut it again. When he hums, you can hear him, and when the fridge joins in you can hear that too, all the way to the end. (`tools/hum.py`.)

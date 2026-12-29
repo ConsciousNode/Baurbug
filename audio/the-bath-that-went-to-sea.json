@@ -1,0 +1,490 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-bath-that-went-to-sea",
+ "title": "The bath that went to sea",
+ "road": "coast",
+ "place": 2,
+ "length": 338.0,
+ "voice": "the-bath-that-went-to-sea-voice.mp3",
+ "bed": "the-bath-that-went-to-sea-bed.mp3",
+ "finds": "small-knot",
+ "leaves": {
+  "id": "wooden-boat",
+  "name": "a very small boat",
+  "look": "a carved wooden boat, as long as a thumb, with a string on it"
+ },
+ "things": [
+  {
+   "id": "house",
+   "name": "house",
+   "look": "house"
+  },
+  {
+   "id": "child",
+   "name": "child",
+   "look": "child"
+  },
+  {
+   "id": "bath",
+   "name": "bath",
+   "look": "bath"
+  },
+  {
+   "id": "steam",
+   "name": "steam",
+   "look": "steam"
+  },
+  {
+   "id": "window",
+   "name": "window",
+   "look": "window"
+  },
+  {
+   "id": "boat",
+   "name": "boat",
+   "look": "boat"
+  },
+  {
+   "id": "knot",
+   "name": "knot",
+   "look": "knot"
+  },
+  {
+   "id": "grandfather",
+   "name": "grandfather",
+   "look": "grandfather"
+  },
+  {
+   "id": "plug",
+   "name": "plug",
+   "look": "plug"
+  },
+  {
+   "id": "house-next",
+   "name": "house next",
+   "look": "house next"
+  },
+  {
+   "id": "houses",
+   "name": "houses",
+   "look": "houses"
+  },
+  {
+   "id": "towel",
+   "name": "towel",
+   "look": "towel"
+  },
+  {
+   "id": "bed",
+   "name": "bed",
+   "look": "bed"
+  },
+  {
+   "id": "drain",
+   "name": "drain",
+   "look": "drain"
+  },
+  {
+   "id": "sea",
+   "name": "sea",
+   "look": "sea"
+  },
+  {
+   "id": "wooden-boat",
+   "name": "a very small boat",
+   "look": "a carved wooden boat, as long as a thumb, with a string on it"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 9.03,
+   "words": "In the third house along, somebody was having a bath.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 11.03,
+   "until": 13.82,
+   "words": "They were very small, and they'd had a very big day.",
+   "thing": "child",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 16.62,
+   "until": 22.04,
+   "words": "It's a good bath. It's wide, and it's made of wood, and it used to be the front half of a boat.",
+   "thing": "bath",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 24.24,
+   "until": 26.4,
+   "words": "Every now and again, it remembers."
+  },
+  {
+   "n": 4,
+   "at": 29.4,
+   "until": 31.1,
+   "words": "There was steam on the window.",
+   "thing": "steam",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 32.5,
+   "until": 34.49,
+   "words": "Somebody had drawn a fish in it.",
+   "thing": "window",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 35.89,
+   "until": 38.47,
+   "words": "It was a good fish. It was starting to run."
+  },
+  {
+   "n": 7,
+   "at": 41.47,
+   "until": 44.37,
+   "words": "There was a little boat in the bath, on a bit of string.",
+   "thing": "boat",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 46.17,
+   "until": 49.29,
+   "words": "And there was a knot in the string, so it couldn't go far.",
+   "thing": "knot",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 52.29,
+   "until": 54.99,
+   "words": "Grandfather was in the chair, being in charge.",
+   "thing": "grandfather",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 56.79,
+   "until": 59.82,
+   "words": "He'd got his eyes shut, but he said he was still doing it."
+  },
+  {
+   "n": 11,
+   "at": 62.82,
+   "until": 64.49,
+   "words": "Then the plug came out.",
+   "thing": "plug",
+   "what": "colour"
+  },
+  {
+   "n": 12,
+   "at": 66.49,
+   "until": 68.54,
+   "words": "And the water started to leave.",
+   "thing": "bath",
+   "what": "again"
+  },
+  {
+   "n": 13,
+   "at": 71.14,
+   "until": 75.0,
+   "words": "Now, everybody on this shore knows what you do when the water's leaving."
+  },
+  {
+   "n": 14,
+   "at": 76.8,
+   "until": 78.14,
+   "words": "You sing.",
+   "thing": "child",
+   "what": "do",
+   "do": "sing"
+  },
+  {
+   "n": 15,
+   "at": 80.74,
+   "until": 84.18,
+   "words": "It's a very old song. It's for pulling houses home."
+  },
+  {
+   "n": 16,
+   "at": 85.98,
+   "until": 90.14,
+   "words": "It takes a hundred people, usually, and a rope as thick as your leg."
+  },
+  {
+   "n": 17,
+   "at": 92.54,
+   "until": 94.63,
+   "words": "But you've got to learn it somewhere."
+  },
+  {
+   "n": 18,
+   "at": 97.63,
+   "until": 100.46,
+   "words": "So they took hold of the string, in both hands.",
+   "thing": "boat",
+   "what": "do",
+   "do": "pull"
+  },
+  {
+   "n": 19,
+   "at": 102.26,
+   "until": 103.27,
+   "words": "Pull."
+  },
+  {
+   "n": 20,
+   "at": 105.87,
+   "until": 107.53,
+   "words": "And rest."
+  },
+  {
+   "n": 21,
+   "at": 110.53,
+   "until": 111.53,
+   "words": "Pull."
+  },
+  {
+   "n": 22,
+   "at": 114.13,
+   "until": 115.8,
+   "words": "And rest."
+  },
+  {
+   "n": 23,
+   "at": 119.2,
+   "until": 123.42,
+   "words": "Grandfather did the low bit. He did it without opening his eyes.",
+   "thing": "grandfather",
+   "what": "again"
+  },
+  {
+   "n": 24,
+   "at": 126.42,
+   "until": 130.69,
+   "words": "And next door, somebody heard it through the wall, and did the bit after that.",
+   "thing": "house-next",
+   "what": "colour"
+  },
+  {
+   "n": 25,
+   "at": 133.29,
+   "until": 135.02,
+   "words": "And then the house after.",
+   "thing": "houses",
+   "what": "colour"
+  },
+  {
+   "n": 26,
+   "at": 137.02,
+   "until": 141.18,
+   "words": "You can't help it. If somebody starts, you've got to put your hand to it."
+  },
+  {
+   "n": 27,
+   "at": 144.58,
+   "until": 146.54,
+   "words": "The little boat went round.",
+   "thing": "boat",
+   "what": "do",
+   "do": "turn"
+  },
+  {
+   "n": 28,
+   "at": 148.34,
+   "until": 149.47,
+   "words": "And round."
+  },
+  {
+   "n": 29,
+   "at": 152.07,
+   "until": 154.25,
+   "words": "It was being very brave about it."
+  },
+  {
+   "n": 30,
+   "at": 157.25,
+   "until": 158.29,
+   "words": "Pull."
+  },
+  {
+   "n": 31,
+   "at": 161.29,
+   "until": 163.0,
+   "words": "And rest."
+  },
+  {
+   "n": 32,
+   "at": 166.8,
+   "until": 172.88,
+   "words": "And the last of the water went, and the boat came down on the bottom of the bath, just exactly in the middle.",
+   "thing": "boat",
+   "what": "do",
+   "do": "land"
+  },
+  {
+   "n": 33,
+   "at": 174.88,
+   "until": 175.69,
+   "words": "Pup."
+  },
+  {
+   "n": 34,
+   "at": 178.29,
+   "until": 181.34,
+   "words": "That's the word for down. It's the noise it makes."
+  },
+  {
+   "n": 35,
+   "at": 184.74,
+   "until": 186.36,
+   "words": "So they'd saved it."
+  },
+  {
+   "n": 36,
+   "at": 188.36,
+   "until": 192.29,
+   "words": "It was home, and it was the right way up, and nobody had got lost."
+  },
+  {
+   "n": 37,
+   "at": 195.89,
+   "until": 200.28,
+   "words": "There was a towel. It had been by the fire, and it was as warm as bread.",
+   "thing": "towel",
+   "what": "colour"
+  },
+  {
+   "n": 38,
+   "at": 203.28,
+   "until": 205.07,
+   "words": "It went round them twice.",
+   "thing": "child",
+   "what": "do",
+   "do": "wrapped"
+  },
+  {
+   "n": 39,
+   "at": 208.07,
+   "until": 212.94,
+   "words": "Grandfather carried them up the ladder. He said the song had made him strong again.",
+   "thing": "grandfather",
+   "what": "do",
+   "do": "carry"
+  },
+  {
+   "n": 40,
+   "at": 215.34,
+   "until": 216.89,
+   "words": "It does do that."
+  },
+  {
+   "n": 41,
+   "at": 220.29,
+   "until": 224.43,
+   "words": "The bed's just a big basket, with everything soft they own in it.",
+   "thing": "bed",
+   "what": "colour"
+  },
+  {
+   "n": 42,
+   "at": 227.43,
+   "until": 230.53,
+   "words": "You get in, and it closes up a bit, like a hand."
+  },
+  {
+   "n": 43,
+   "at": 234.53,
+   "until": 237.38,
+   "words": "Down in the pipe, the bath water was still going.",
+   "thing": "drain",
+   "what": "colour"
+  },
+  {
+   "n": 44,
+   "at": 239.18,
+   "until": 242.75,
+   "words": "It went under the floor, and under the steps, and out through the reeds."
+  },
+  {
+   "n": 45,
+   "at": 245.15,
+   "until": 247.94,
+   "words": "And it got to the sea, and told it everything.",
+   "thing": "sea",
+   "what": "colour"
+  },
+  {
+   "n": 46,
+   "at": 251.54,
+   "until": 253.93,
+   "words": "The fish on the window had swum off.",
+   "thing": "window",
+   "what": "dim"
+  },
+  {
+   "n": 47,
+   "at": 257.93,
+   "until": 260.15,
+   "words": "The room got its corners back.",
+   "thing": "steam",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 263.75,
+   "until": 266.89,
+   "words": "All along the shore, one at a time, they stopped singing.",
+   "thing": "houses",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 271.29,
+   "until": 277.39,
+   "words": "The little boat's on the shelf, with its string wound round it. It's not going anywhere without you.",
+   "thing": "wooden-boat",
+   "what": "leave"
+  },
+  {
+   "n": 50,
+   "at": 281.99,
+   "until": 283.1,
+   "words": "Pull."
+  },
+  {
+   "n": 51,
+   "at": 287.7,
+   "until": 289.47,
+   "words": "And rest."
+  },
+  {
+   "n": 52,
+   "at": 295.07,
+   "until": 296.67,
+   "words": "You've done the pulling."
+  },
+  {
+   "n": 53,
+   "at": 300.67,
+   "until": 302.86,
+   "words": "So it's just the other one, now."
+  },
+  {
+   "n": 54,
+   "at": 308.86,
+   "until": 309.95,
+   "words": "Rest."
+  }
+ ]
+}

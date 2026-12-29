@@ -42,9 +42,6 @@ AC['let-go']=dict(dur=4.5,targets=[mv('gleam',None,None,(.02,1,.5))]);AC['hang-o
 # the sky, in layers. Each one comes up in front of the last
 def rise(name,cols,h,z,e,top=0,b=1.2):
     n=len(cols);return group(name,(0,b+top,z),[box((46,h/n+.02,.05),(0,h*(i+.5)/n-top,0),c,emissive=e) for i,c in enumerate(cols)],scale=(1,.02,1))
-def mix(a,b,f):
-    p=lambda h:[int(h[i:i+2],16) for i in(1,3,5)]
-    return '#%02x%02x%02x'%tuple(round(x+(y-x)*f) for x,y in zip(p(a),p(b)))
 def grad(stops,n):
     o=[]
     for i in range(n):
@@ -58,23 +55,8 @@ T['sky']=dict(litWith='dusk',dimTo=.6,center=[0,7,-24],glow=.3,touch=dict(type='
 for n,d,t in(('orange',6.,at('And the sky went orange')),('pink',6.,at('And it went pink')),('blue',8.,at('And then it went that blue'))):AC[n+'-up']=dict(dur=d,targets=[mv(n,None,None,(1,1,1))]);C(t,'sky',n+'-up')
 AC['sun-down']=dict(dur=9.,targets=[mv('sun',(1.7,1.2,-25))]);C(at('And the sky went orange'),'dusk','sun-down')
 # him
-FU,FU2,CR,DK='#c9703a','#b05f33','#e8dcc4','#4a332c'
-def shutter(n,s):return [group(n+'-'+q,(s*.0,0,0),[],scale=(1,1,1)) for q in()]
-hd_=[ball((.15,.13,.14),(0,0,0),FU,seg=16),cone(.02,.1,.2,(.17,-.035,0),FU,seg=12,rot=(0,0,-1.62)),ball((.1,.05,.09),(.1,-.075,0),CR,seg=11),ball((.028,.026,.028),(.272,-.028,0),INK,seg=8),ball((.09,.075,.05),(.0,-.045,.105),CR,seg=9),ball((.09,.075,.05),(.0,-.045,-.105),CR,seg=9)]
-for s in(-1,1):hd_+=[cone(.006,.065,.19,(-.045,.165,s*.085),FU2,seg=5,rot=(s*.18,0,.12)),cone(.004,.04,.12,(-.02,.155,s*.09),DK,seg=5,rot=(s*.18,0,.12))]
-hd_+=[group('awake',(0,0,0),[ball((.02,.026,.018),(.112,.03,s*.088),INK,seg=8) for s in(-1,1)]+[ball(.006,(.124,.042,s*.098),'#f2ead8',seg=5) for s in(-1,1)]),group('asleep',(0,0,0),[path([(.085,.03,s*.108),(.108,.018,s*.103),(.134,.024,s*.088)],.011,.009,DK) for s in(-1,1)],scale=TINY)]
-tail_=[ball((.075+.05*math.sin(min(1,i/6)*pi*.72),)*3,(-.085*i,.012*i*i*.25,0),mix(FU,FU2,i/8) if i<6 else CR,seg=10) for i in range(7)]+[ball(.075,(-.6,.6*.25-.04,0),CR,seg=9),ball(.045,(-.665,.17-.04,0),CR,seg=8)]
-leg=lambda n,x,z:group(n,(x,.3,z),[cone(.045,.03,.3,(0,-.15,0),FU2 if x<0 else FU,seg=8),cone(.032,.03,.12,(0,-.25,0),DK,seg=8),ball((.045,.025,.035),(.02,-.3,0),DK,seg=8)])
-fox=[group('body',(0,.42,0),[ball((.33,.155,.15),(0,0,0),FU,seg=18),ball((.17,.165,.155),(.2,.02,0),FU,seg=14),ball((.1,.12,.11),(.3,-.02,0),CR,seg=11),ball((.17,.15,.155),(-.2,.0,0),FU2,seg=13)]),group('head',(.38,.62,0),hd_),group('tail',(-.34,.46,0),tail_,rot=(0,0,.35)),leg('la',.22,.08),leg('lb',.24,-.08),leg('lc',-.2,.08),leg('ld',-.22,-.08)]
 FS=1.15;TOP=on(.0,-8.7,.0);F0=on(px(-7.4),-7.4,.02)
-T['fox']=dict(center=list(F0),glow=1.,idle=dict(type='breathe',amp=.008,speed=1.),touch=dict(type='nod',amp=.04,dur=1.),parts=[group('fox',F0,fox,rot=(0,-.35,0),scale=(FS,)*3)])
-STAND=[mv('body',(0,.42,0),(0,0,0)),mv('tail',(-.34,.46,0),(0,0,.35)),mv('la',(.22,.3,.08),(0,0,0),1),mv('lb',(.24,.3,-.08),(0,0,0),1),mv('lc',(-.2,.3,.08),(0,0,0),1),mv('ld',(-.22,.3,-.08),(0,0,0),1)]
-HU=lambda x=0,y=0,z=0:mv('head',(.38,.62,0),(x,y,z))
-SITP=[mv('body',(-.03,.36,0),(0,0,.75)),mv('tail',(-.3,.12,0),(0,.9,.1)),mv('la',(.16,.3,.08),(0,0,0),1),mv('lb',(.18,.3,-.08),(0,0,0),1),mv('lc',(-.12,.12,.13),(0,0,1.2),(.9,.8,1)),mv('ld',(-.12,.12,-.13),(0,0,1.2),(.9,.8,1))]
-HS=lambda x=0,y=0,z=0:mv('head',(.24,.74,0),(x,y,z))
-LIE=[mv('body',(0,.17,0),(0,0,0),(1.08,.95,1.1)),mv('la',(.36,.09,.1),(0,-.1,1.45),(1,.9,1)),mv('lb',(.38,.09,-.06),(0,.1,1.45),(1,.9,1)),mv('lc',(-.18,.1,.16),(0,0,1.3),(1,.7,1)),mv('ld',(-.2,.1,-.14),(0,0,1.3),(1,.7,1)),mv('tail',(-.34,.12,.12),(0,2.62,.02))]
-HD=lambda x=0,y=0,z=0:mv('head',(.45,.2,.03),(x,y,z))
-SH=[mv('awake',None,None,TINY),mv('asleep',None,None,1)];OP=[mv('awake',None,None,1),mv('asleep',None,None,TINY)]
+T['fox']=dict(center=list(F0),glow=1.,idle=dict(type='breathe',amp=.008,speed=1.),touch=dict(type='nod',amp=.04,dur=1.),parts=[group('fox',F0,fox(),rot=(0,-.35,0),scale=(FS,)*3)])
 def fx(p,ry,rz=0):return mv('fox',p,(0,ry,rz))
 # down he comes, a bit at a time
 zs=[-7.4,-6.,-4.6,-3.2,-1.8,-.4,.9];RUN=.62

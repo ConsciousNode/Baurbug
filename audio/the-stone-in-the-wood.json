@@ -1,0 +1,424 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-stone-in-the-wood",
+ "title": "The stone in the wood",
+ "road": "woods",
+ "place": 1,
+ "length": 364.7,
+ "voice": "the-stone-in-the-wood-voice.mp3",
+ "bed": "the-stone-in-the-wood-bed.mp3",
+ "finds": null,
+ "leaves": {
+  "id": "acorn",
+  "name": "an acorn",
+  "look": "one acorn, with its cup on"
+ },
+ "things": [
+  {
+   "id": "wood",
+   "name": "wood",
+   "look": "wood"
+  },
+  {
+   "id": "stone",
+   "name": "stone",
+   "look": "stone"
+  },
+  {
+   "id": "beetle",
+   "name": "beetle",
+   "look": "beetle"
+  },
+  {
+   "id": "bird",
+   "name": "bird",
+   "look": "bird"
+  },
+  {
+   "id": "moss",
+   "name": "moss",
+   "look": "moss"
+  },
+  {
+   "id": "rain",
+   "name": "rain",
+   "look": "rain"
+  },
+  {
+   "id": "girl",
+   "name": "girl",
+   "look": "girl"
+  },
+  {
+   "id": "fox",
+   "name": "fox",
+   "look": "fox"
+  },
+  {
+   "id": "deer",
+   "name": "deer",
+   "look": "deer"
+  },
+  {
+   "id": "mushrooms",
+   "name": "mushrooms",
+   "look": "mushrooms"
+  },
+  {
+   "id": "woman",
+   "name": "woman",
+   "look": "woman"
+  },
+  {
+   "id": "stars",
+   "name": "stars",
+   "look": "stars"
+  },
+  {
+   "id": "acorn",
+   "name": "an acorn",
+   "look": "one acorn, with its cup on"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 8.9,
+   "words": "In the middle of the wood, there was a stone.",
+   "thing": "wood",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 10.9,
+   "until": 15.17,
+   "words": "It was about as high as your knee, and it was flat on the top.",
+   "thing": "stone",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 17.77,
+   "until": 20.78,
+   "words": "It had been there longer than the wood had."
+  },
+  {
+   "n": 3,
+   "at": 23.78,
+   "until": 25.31,
+   "words": "And it was waiting."
+  },
+  {
+   "n": 4,
+   "at": 27.11,
+   "until": 31.55,
+   "words": "It was quite sure it was waiting. It just couldn't remember what for."
+  },
+  {
+   "n": 5,
+   "at": 34.95,
+   "until": 39.15,
+   "words": "In the mornings, a beetle came and stood on it, to get warm.",
+   "thing": "beetle",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 40.95,
+   "until": 45.3,
+   "words": "And the stone thought, is it you? Are you what I'm waiting for?"
+  },
+  {
+   "n": 7,
+   "at": 47.5,
+   "until": 50.94,
+   "words": "And the beetle said, no, I've just come for the sun."
+  },
+  {
+   "n": 8,
+   "at": 53.94,
+   "until": 57.57,
+   "words": "Then there was a bird, that came to crack a snail.",
+   "thing": "bird",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 58.97,
+   "until": 64.21,
+   "words": "The snail got away, I'm glad to say. It wasn't a very serious bird."
+  },
+  {
+   "n": 10,
+   "at": 66.41,
+   "until": 69.06,
+   "words": "And the stone thought, is it you?"
+  },
+  {
+   "n": 11,
+   "at": 71.06,
+   "until": 74.92,
+   "words": "And the bird said, no, I'm only stopping for a minute."
+  },
+  {
+   "n": 12,
+   "at": 78.12,
+   "until": 82.62,
+   "words": "And the moss came, and it didn't say anything. It just stayed.",
+   "thing": "moss",
+   "what": "colour"
+  },
+  {
+   "n": 13,
+   "at": 85.62,
+   "until": 88.37,
+   "words": "Then it rained for a year or two.",
+   "thing": "rain",
+   "what": "colour"
+  },
+  {
+   "n": 14,
+   "at": 90.17,
+   "until": 94.01,
+   "words": "The stone thought that might be it. But it was only weather."
+  },
+  {
+   "n": 15,
+   "at": 97.41,
+   "until": 101.64,
+   "words": "There was a girl, once, who sat down on it to do up her shoe.",
+   "thing": "girl",
+   "what": "colour"
+  },
+  {
+   "n": 16,
+   "at": 103.44,
+   "until": 106.57,
+   "words": "She'd been running, and she was all out of breath."
+  },
+  {
+   "n": 17,
+   "at": 108.37,
+   "until": 111.64,
+   "words": "And she said, oh. Thank goodness for you."
+  },
+  {
+   "n": 18,
+   "at": 114.64,
+   "until": 116.15,
+   "words": "And then she went."
+  },
+  {
+   "n": 19,
+   "at": 117.75,
+   "until": 121.02,
+   "words": "And the stone thought about that all winter."
+  },
+  {
+   "n": 20,
+   "at": 124.82,
+   "until": 129.45,
+   "words": "A fox slept against it, on the side where the wind wasn't.",
+   "thing": "fox",
+   "what": "colour"
+  },
+  {
+   "n": 21,
+   "at": 132.05,
+   "until": 137.06,
+   "words": "A deer had her baby beside it, because it was somewhere to be beside.",
+   "thing": "deer",
+   "what": "colour"
+  },
+  {
+   "n": 22,
+   "at": 140.06,
+   "until": 142.75,
+   "words": "Some mushrooms held a meeting.",
+   "thing": "mushrooms",
+   "what": "colour"
+  },
+  {
+   "n": 23,
+   "at": 144.55,
+   "until": 149.58,
+   "words": "It went on for three days. Nobody ever found out what was decided."
+  },
+  {
+   "n": 24,
+   "at": 152.98,
+   "until": 155.61,
+   "words": "And the stone went on waiting.",
+   "thing": "stone",
+   "what": "again"
+  },
+  {
+   "n": 25,
+   "at": 157.61,
+   "until": 164.86,
+   "words": "It asked every one of them. And they all said, no. No, I don't think so. I only came to sit down."
+  },
+  {
+   "n": 26,
+   "at": 168.86,
+   "until": 174.6,
+   "words": "And then one evening, when the light was going, an old woman came through the trees.",
+   "thing": "woman",
+   "what": "colour"
+  },
+  {
+   "n": 27,
+   "at": 176.8,
+   "until": 181.7,
+   "words": "She was walking slowly. She'd got a good stick, and nowhere to be."
+  },
+  {
+   "n": 28,
+   "at": 184.3,
+   "until": 188.93,
+   "words": "And she sat down on the stone, and put her hand flat on the moss."
+  },
+  {
+   "n": 29,
+   "at": 191.33,
+   "until": 193.25,
+   "words": "And she said, oh."
+  },
+  {
+   "n": 30,
+   "at": 195.25,
+   "until": 196.7,
+   "words": "There you are."
+  },
+  {
+   "n": 31,
+   "at": 200.3,
+   "until": 203.53,
+   "words": "I sat on you once. I was only little."
+  },
+  {
+   "n": 32,
+   "at": 205.33,
+   "until": 207.48,
+   "words": "I had to do up my shoe."
+  },
+  {
+   "n": 33,
+   "at": 211.08,
+   "until": 213.17,
+   "words": "I've told people about you."
+  },
+  {
+   "n": 34,
+   "at": 215.57,
+   "until": 220.99,
+   "words": "They say, how do you get through the wood? And I say, well, there's a stone."
+  },
+  {
+   "n": 35,
+   "at": 223.39,
+   "until": 229.02,
+   "words": "You go as far as the stone. And you have a sit down. And then it isn't far."
+  },
+  {
+   "n": 36,
+   "at": 233.02,
+   "until": 235.97,
+   "words": "And the stone didn't say anything.",
+   "thing": "stone",
+   "what": "again"
+  },
+  {
+   "n": 37,
+   "at": 238.37,
+   "until": 239.88,
+   "words": "It was thinking."
+  },
+  {
+   "n": 38,
+   "at": 242.88,
+   "until": 247.19,
+   "words": "It was thinking that perhaps it hadn't been waiting, at all."
+  },
+  {
+   "n": 39,
+   "at": 249.79,
+   "until": 254.33,
+   "words": "Perhaps this was it. Perhaps it had been this the whole time."
+  },
+  {
+   "n": 40,
+   "at": 258.73,
+   "until": 262.55,
+   "words": "They sat there, the two of them, and let it get dark.",
+   "thing": "woman",
+   "what": "do",
+   "do": "rest"
+  },
+  {
+   "n": 41,
+   "at": 265.95,
+   "until": 272.33,
+   "words": "You can see the stars from there. There's a gap in the trees, just the shape of a stone.",
+   "thing": "stars",
+   "what": "colour"
+  },
+  {
+   "n": 42,
+   "at": 276.33,
+   "until": 281.43,
+   "words": "The fox came back, and lay down on the side where the wind wasn't.",
+   "thing": "fox",
+   "what": "dim"
+  },
+  {
+   "n": 43,
+   "at": 285.03,
+   "until": 287.65,
+   "words": "The moss stayed where it was.",
+   "thing": "moss",
+   "what": "dim"
+  },
+  {
+   "n": 44,
+   "at": 291.05,
+   "until": 297.2,
+   "words": "And the wood got quieter and quieter, until you could hear the leaves deciding.",
+   "thing": "wood",
+   "what": "dim"
+  },
+  {
+   "n": 45,
+   "at": 301.6,
+   "until": 308.83,
+   "words": "One of them let go of an acorn. It landed in the middle of the stone, and it didn't roll off.",
+   "thing": "acorn",
+   "what": "leave"
+  },
+  {
+   "n": 46,
+   "at": 313.23,
+   "until": 315.26,
+   "words": "You've come far enough."
+  },
+  {
+   "n": 47,
+   "at": 318.66,
+   "until": 321.05,
+   "words": "It isn't far, from here."
+  },
+  {
+   "n": 48,
+   "at": 326.05,
+   "until": 327.73,
+   "words": "Have a sit down."
+  },
+  {
+   "n": 49,
+   "at": 334.73,
+   "until": 336.71,
+   "words": "There isn't any hurry."
+  }
+ ]
+}
