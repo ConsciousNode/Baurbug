@@ -2,6 +2,12 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.6.0, 29 December 2026
+
+**Somewhere for all of it to be.** The front page was a grey plate with five roads on it. Now it's a small island: the coast round the bottom, then Kevin's hill, the woods, the snow, and steps going up from there into the sky. It's all dark to begin with. When you've finished a story, its bit of the island's coloured in, and it's still coloured in tomorrow. A small light's floating over each one you can go to.
+
+`app/world.py` makes it, out of the same shapes as the stories. A story with nothing of its own there gets a lantern, in the next space along its road.
+
 ## 1.5.0, 29 December 2026
 
 **Two new places.** "The only star" is up the sky steps, and it's mostly dark to begin with. "Counting the ropes" is down on the coast: five floating houses with the tide out, an old woman with a lamp, nine pairs of shoes and nine rungs. You can go straight to either of them.
