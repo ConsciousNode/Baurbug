@@ -1,0 +1,479 @@
+{
+ "format": "bedtime-story/1",
+ "id": "one-window-on",
+ "title": "One window on",
+ "road": "woods",
+ "place": 3,
+ "length": 343.0,
+ "voice": "one-window-on-voice.mp3",
+ "bed": "one-window-on-bed.mp3",
+ "finds": "tin-lantern",
+ "leaves": {
+  "id": "pencil",
+  "name": "a pencil",
+  "look": "a short green pencil, bitten at one end"
+ },
+ "things": [
+  {
+   "id": "wood",
+   "name": "wood",
+   "look": "wood"
+  },
+  {
+   "id": "window",
+   "name": "window",
+   "look": "window"
+  },
+  {
+   "id": "house",
+   "name": "house",
+   "look": "house"
+  },
+  {
+   "id": "desk",
+   "name": "desk",
+   "look": "desk"
+  },
+  {
+   "id": "two",
+   "name": "two",
+   "look": "two"
+  },
+  {
+   "id": "paper",
+   "name": "paper",
+   "look": "paper"
+  },
+  {
+   "id": "drawing",
+   "name": "drawing",
+   "look": "drawing"
+  },
+  {
+   "id": "mug",
+   "name": "mug",
+   "look": "mug"
+  },
+  {
+   "id": "dog",
+   "name": "dog",
+   "look": "dog"
+  },
+  {
+   "id": "shelf",
+   "name": "shelf",
+   "look": "shelf"
+  },
+  {
+   "id": "box",
+   "name": "box",
+   "look": "box"
+  },
+  {
+   "id": "rubber",
+   "name": "rubber",
+   "look": "rubber"
+  },
+  {
+   "id": "lantern",
+   "name": "lantern",
+   "look": "lantern"
+  },
+  {
+   "id": "moth",
+   "name": "moth",
+   "look": "moth"
+  },
+  {
+   "id": "pencil",
+   "name": "a pencil",
+   "look": "a short green pencil, bitten at one end"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 9.29,
+   "words": "There's a house at the edge of the wood, with one window on.",
+   "thing": "wood",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 11.69,
+   "until": 13.54,
+   "words": "It's always the same window.",
+   "thing": "window",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 15.14,
+   "until": 17.62,
+   "words": "It doesn't matter what time you go past."
+  },
+  {
+   "n": 3,
+   "at": 20.62,
+   "until": 23.82,
+   "words": "It isn't a big house. It's got a lot in it, that's all.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 4,
+   "at": 26.42,
+   "until": 29.17,
+   "words": "There's a desk, and you can nearly see some of it.",
+   "thing": "desk",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 31.57,
+   "until": 34.15,
+   "words": "There are two people in there, making something.",
+   "thing": "two",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 35.95,
+   "until": 37.72,
+   "words": "One of them's got hands."
+  },
+  {
+   "n": 7,
+   "at": 40.72,
+   "until": 44.5,
+   "words": "The other one's got a light, on the desk, that's sort of a voice as well."
+  },
+  {
+   "n": 8,
+   "at": 46.5,
+   "until": 48.71,
+   "words": "It's all right. They're used to each other."
+  },
+  {
+   "n": 9,
+   "at": 51.71,
+   "until": 54.13,
+   "words": "They've got a big piece of squared paper.",
+   "thing": "paper",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 55.73,
+   "until": 57.33,
+   "words": "There's a drawing on it.",
+   "thing": "drawing",
+   "what": "colour"
+  },
+  {
+   "n": 11,
+   "at": 58.73,
+   "until": 63.08,
+   "words": "It might be a boat. It might be a way of adding up. They haven't decided."
+  },
+  {
+   "n": 12,
+   "at": 66.08,
+   "until": 67.91,
+   "words": "Nobody asked them for it."
+  },
+  {
+   "n": 13,
+   "at": 69.91,
+   "until": 71.49,
+   "words": "That's the best sort."
+  },
+  {
+   "n": 14,
+   "at": 74.89,
+   "until": 77.56,
+   "words": "One of them says, what if it was made of leaves?",
+   "thing": "two",
+   "what": "again"
+  },
+  {
+   "n": 15,
+   "at": 79.76,
+   "until": 81.55,
+   "words": "And the other one says, oh."
+  },
+  {
+   "n": 16,
+   "at": 82.95,
+   "until": 85.68,
+   "words": "And then neither of them says anything for a bit."
+  },
+  {
+   "n": 17,
+   "at": 89.08,
+   "until": 91.66,
+   "words": "There's a mug. It was hot when they started.",
+   "thing": "mug",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 94.46,
+   "until": 96.81,
+   "words": "There's a dog under the desk, helping.",
+   "thing": "dog",
+   "what": "colour"
+  },
+  {
+   "n": 19,
+   "at": 98.61,
+   "until": 100.76,
+   "words": "He's helping with his eyes shut."
+  },
+  {
+   "n": 20,
+   "at": 103.76,
+   "until": 106.56,
+   "words": "On the shelf, there's all the things they've finished.",
+   "thing": "shelf",
+   "what": "colour"
+  },
+  {
+   "n": 21,
+   "at": 108.16,
+   "until": 110.29,
+   "words": "There's a clock that only does two."
+  },
+  {
+   "n": 22,
+   "at": 112.09,
+   "until": 114.1,
+   "words": "There's a very small piano."
+  },
+  {
+   "n": 23,
+   "at": 115.9,
+   "until": 118.56,
+   "words": "There's a machine for telling you if there's a frog."
+  },
+  {
+   "n": 24,
+   "at": 121.56,
+   "until": 124.89,
+   "words": "And next to it there's a box. It's a much bigger box.",
+   "thing": "box",
+   "what": "colour"
+  },
+  {
+   "n": 25,
+   "at": 126.29,
+   "until": 128.4,
+   "words": "It says, not yet, on the side."
+  },
+  {
+   "n": 26,
+   "at": 131.4,
+   "until": 133.45,
+   "words": "They're very fond of that box."
+  },
+  {
+   "n": 27,
+   "at": 137.05,
+   "until": 139.44,
+   "words": "And then something in the drawing goes wrong.",
+   "thing": "drawing",
+   "what": "again"
+  },
+  {
+   "n": 28,
+   "at": 141.64,
+   "until": 145.16,
+   "words": "It's quite a big thing. It goes all the way down to the corner."
+  },
+  {
+   "n": 29,
+   "at": 147.56,
+   "until": 149.35,
+   "words": "And one of them says, well."
+  },
+  {
+   "n": 30,
+   "at": 150.95,
+   "until": 154.15,
+   "words": "And the other one says, no, look. Now we know that."
+  },
+  {
+   "n": 31,
+   "at": 157.15,
+   "until": 159.03,
+   "words": "We didn't know that before."
+  },
+  {
+   "n": 32,
+   "at": 162.43,
+   "until": 167.38,
+   "words": "So they rub it out. Not all of it. You leave a bit, so you can see where you've been.",
+   "thing": "rubber",
+   "what": "colour"
+  },
+  {
+   "n": 33,
+   "at": 170.78,
+   "until": 175.64,
+   "words": "Somebody's hung a tin lantern on the nail by the door. They found it in the wood.",
+   "thing": "lantern",
+   "what": "colour"
+  },
+  {
+   "n": 34,
+   "at": 177.64,
+   "until": 180.29,
+   "words": "It isn't lit. It's just nice to have one."
+  },
+  {
+   "n": 35,
+   "at": 183.69,
+   "until": 185.61,
+   "words": "There's a moth at the window.",
+   "thing": "moth",
+   "what": "colour"
+  },
+  {
+   "n": 36,
+   "at": 187.41,
+   "until": 189.26,
+   "words": "It thinks it's found the moon."
+  },
+  {
+   "n": 37,
+   "at": 191.26,
+   "until": 192.93,
+   "words": "It isn't far wrong."
+  },
+  {
+   "n": 38,
+   "at": 196.53,
+   "until": 198.49,
+   "words": "It's going more slowly, now.",
+   "thing": "two",
+   "what": "again"
+  },
+  {
+   "n": 39,
+   "at": 200.89,
+   "until": 202.73,
+   "words": "One of them says something."
+  },
+  {
+   "n": 40,
+   "at": 204.53,
+   "until": 207.79,
+   "words": "And it's a while, before the other one says something back."
+  },
+  {
+   "n": 41,
+   "at": 211.79,
+   "until": 213.3,
+   "words": "It's not finished."
+  },
+  {
+   "n": 42,
+   "at": 215.7,
+   "until": 217.24,
+   "words": "It doesn't mind."
+  },
+  {
+   "n": 43,
+   "at": 220.84,
+   "until": 225.68,
+   "words": "That's a thing people don't know, about work. If you're kind to it, it'll wait."
+  },
+  {
+   "n": 44,
+   "at": 230.08,
+   "until": 233.94,
+   "words": "The dog lets out a very long breath, on behalf of everybody.",
+   "thing": "dog",
+   "what": "do",
+   "do": "sigh"
+  },
+  {
+   "n": 45,
+   "at": 238.34,
+   "until": 243.7,
+   "words": "So they put the paper flat, and they put the mug on the corner, so it knows they're coming back.",
+   "thing": "paper",
+   "what": "dim"
+  },
+  {
+   "n": 46,
+   "at": 248.1,
+   "until": 250.77,
+   "words": "And one of them says, same again tomorrow?",
+   "thing": "two",
+   "what": "do",
+   "do": "goodnight"
+  },
+  {
+   "n": 47,
+   "at": 253.77,
+   "until": 255.79,
+   "words": "And the other one says, yes."
+  },
+  {
+   "n": 48,
+   "at": 260.79,
+   "until": 262.82,
+   "words": "And the window goes down.",
+   "thing": "window",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 265.82,
+   "until": 267.63,
+   "words": "Not off. Just down."
+  },
+  {
+   "n": 50,
+   "at": 272.63,
+   "until": 275.49,
+   "words": "The moth goes home, and tells everybody.",
+   "thing": "moth",
+   "what": "dim"
+  },
+  {
+   "n": 51,
+   "at": 280.09,
+   "until": 284.21,
+   "words": "They've left the pencil out. It's for you, if you think of anything.",
+   "thing": "pencil",
+   "what": "leave"
+  },
+  {
+   "n": 52,
+   "at": 289.21,
+   "until": 291.43,
+   "words": "You don't have to think of anything."
+  },
+  {
+   "n": 53,
+   "at": 296.43,
+   "until": 297.73,
+   "words": "It'll wait."
+  },
+  {
+   "n": 54,
+   "at": 304.73,
+   "until": 306.69,
+   "words": "It's not going anywhere."
+  },
+  {
+   "n": 55,
+   "at": 313.69,
+   "until": 314.99,
+   "words": "It'll wait."
+  }
+ ]
+}

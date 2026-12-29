@@ -5,7 +5,7 @@ from playwright.sync_api import sync_playwright
 from PIL import Image
 html,story=os.path.abspath(sys.argv[1]),sys.argv[2];to=next((q for q in sys.argv[3:] if not q.startswith('--')),None)
 S=json.load(open(f'{os.path.dirname(html)}/scenes/{story}.json'));PLAY=S.get('play',{});shots=[];bad=[]
-PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps([q for q in ['kevin-counts-sheep','taking-the-bell-back'] if q!=story])+",settings:{}}))}catch(_){}}"
+PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps(sorted(q.split('/')[-1][:-5] for q in __import__('glob').glob(__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/../scenes/*.json') if not q.endswith(story+'.json')))+",settings:{}}))}catch(_){}}"
 with sync_playwright() as p:
     B=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required']);pg=B.new_page(viewport=dict(width=390,height=844));pg.add_init_script('('+PRE+')()');log=[];pg.on('pageerror',lambda e:log.append(str(e)))
     E=pg.evaluate;st=lambda:E("()=>({...window.baurbug.state(),...window.baurbug.waiting()})")

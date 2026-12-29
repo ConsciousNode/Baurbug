@@ -6,7 +6,7 @@ from PIL import Image,ImageDraw
 import numpy as np
 html,story,to=sys.argv[1:4];ts=[float(x) for x in sys.argv[4:]]
 lin=lambda a:np.where(a<=.04045,a/12.92,((a+.055)/1.055)**2.4)
-PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps([q for q in ['kevin-counts-sheep','taking-the-bell-back'] if q!=story])+",settings:{}}))}catch(_){}}"
+PRE="()=>{try{if(!localStorage.getItem('baurbug_v1'))localStorage.setItem('baurbug_v1',JSON.stringify({finished:"+json.dumps(sorted(q.split('/')[-1][:-5] for q in __import__('glob').glob(__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/../scenes/*.json') if not q.endswith(story+'.json')))+",settings:{}}))}catch(_){}}"
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist','--autoplay-policy=no-user-gesture-required'])
     pg=b.new_page(viewport=dict(width=390,height=844),device_scale_factor=1);pg.add_init_script('('+PRE+')()');log=[];pg.on('console',lambda m:log.append(m.text));pg.on('pageerror',lambda e:log.append('ERROR '+str(e)))

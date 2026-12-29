@@ -50,6 +50,61 @@ def sheep(name,wool='#cfc6b4',face='#3a3338',flip=1):
         ball((.05,.018,.026),(0,.03,.095),face,seg=7,rot=(.4,0,0)),ball((.05,.018,.026),(0,.03,-.095),face,seg=7,rot=(-.4,0,0)),
         group(name+'-awake',(0,0,0),[ball(.016,(.1,.035,.062),'#ddd5c2',seg=6),ball(.016,(.1,.035,-.062),'#ddd5c2',seg=6)])])
     return [group(name,(0,0,0),b+[legs,head])]
+TIN,TIN2='#8d9a9c','#6f7c80'
+def lantern(name,pos,rot=(0,0,0),scale=1.):
+    """The tin lantern. Not lit. Its bottom's at pos, and it's about .5 tall with the handle up."""
+    q=[cone(.12,.14,.05,(0,.025,0),TIN,seg=14),cone(.11,.11,.03,(0,.31,0),TIN,seg=14),lathe([(.13,0),(.1,.05),(.05,.09),(.045,.12),(.055,.125),(.01,.14)],(0,.32,0),TIN,seg=14),cone(.03,.035,.1,(0,.1,0),'#d9cfb4',seg=8),box((.006,.03,.006),(0,.16,0),'#3a3338')]
+    q+=[cone(.008,.008,.25,(math.cos(a)*.105,.18,math.sin(a)*.105),TIN2,seg=5) for a in [i*math.pi/3 for i in range(6)]]
+    q+=[path([(math.cos(a)*.13,.32+math.sin(a)*.2,0) for a in [math.pi*i/9 for i in range(10)]],.012,.012,TIN2)]
+    return group(name,pos,q,rot=rot,scale=(scale,)*3)
+def firs(R,xs,zs,n,skip=1.5,lo=6,hi=11,round_=.5):
+    """Some trees, a good way back."""
+    o=[]
+    for i in range(n):
+        x,z,h=R.uniform(*xs),R.uniform(*zs),R.uniform(lo,hi)
+        if abs(x)<skip:x+=2*skip*(1 if x>0 else -1)
+        o.append(cone(.12,.3,h*.7,(x,h*.35-.1,z),R.choice(['#3f3a44','#46404a','#393641']),seg=7));c=R.choice(['#3e5347','#465b49','#394c44'])
+        if R.random()<round_:o.append(ball((h*.17,h*.16,h*.15),(x,h*.8,z),c,seg=9))
+        else:o+=[cone(.02,h*.17-j*.25,h*.3,(x,h*(.45+.19*j),z),c,seg=8) for j in range(3)]
+    return o
+def sky_stars(R,xs,ys,zs,n,size=.05,lo=.5,hi=1.4):
+    return dict(type='copies',maxBatchTriangles=9000,template=[ball(size,(0,0,0),'#cbbd98',seg=5,emissive=.75)],instances=[dict(pos=[round(R.uniform(*xs),2),round(R.uniform(*ys),2),round(R.uniform(*zs),2)],scale=[q:=round(R.uniform(lo,hi),2),q,q]) for _ in range(n)])
+class Story:
+    """The bits every place needs: when the lines are, and somewhere to put things."""
+    def __init__(s,id,here):
+        s.id,s.here=id,here;s.J=json.load(open(f'{here}/../audio/{id}.json'));s.L=s.J['lines'];s.T={};s.A={};s.CU=[]
+    def ln(s,w,k=0):
+        q=[l for l in s.L if l['words'].startswith(w)]
+        if len(q)<=k:raise SystemExit(f'no line starts "{w}"')
+        return q[k]
+    def at(s,w,d=0,k=0):return round(s.ln(w,k)['at']+d,2)
+    def end(s,w,d=0,k=0):return round(s.ln(w,k)['until']+d,2)
+    def no(s,w,k=0):return s.ln(w,k)['n']
+    def C(s,t,thing,do):s.CU.append(dict(at=round(t,2),thing=thing,do=do))
+    def save(s,cam,play,scenery,waits,sky='#15121c',fog=('#191522',20.,52.),light=((.3,.7,.65),'#e8c46a','#4a4152')):
+        out(dict(format='scene-format/1',sky=sky,fog=dict(color=fog[0],near=fog[1],far=fog[2]),light=dict(dir=list(light[0]),color=light[1],ambient=light[2]),camera=dict(keyframes=sorted(cam,key=lambda c:c['at'])),things=s.T,actions=s.A,cues=sorted(s.CU,key=lambda c:c['at']),waitsUntil=waits,play={str(k):v for k,v in play.items()},scenery=scenery,keepsakes={}),f'{s.here}/{s.id}.json')
+def mix(a,b,f):
+    p=lambda h:[int(h[i:i+2],16) for i in(1,3,5)]
+    return '#%02x%02x%02x'%tuple(round(x+(y-x)*f) for x,y in zip(p(a),p(b)))
+NIGHT='#1b1626'
+def star(name,r,color,eyes=True,points=7,seg=22,turn=0,halo=3):
+    """A star, facing +z, with its middle at 0. The way you'd draw one if you were four: a round light, and lines coming off it, not touching. The rings behind are cut felt, for the glow."""
+    b=[ball((r*(1.5+.4*i),r*(1.5+.4*i),.012),(0,0,-r*(.5+.12*i)),mix(color,NIGHT,(.6,.79,.9)[i]),seg=28,emissive=.55) for i in range(halo)]
+    for i in range(points*2):                                # long, short, long, short
+        a=turn+i/points*pi;L=.4 if i%2==0 else .2;m=1.42+L/2;b.append(ball((r*.05,r*L/2,r*.05),(math.sin(a)*r*m,math.cos(a)*r*m,-r*.22),mix(color,'#fff3d8',.3),seg=8,rot=(0,0,-a),emissive=.55))
+    b.append(ball(r,(0,0,0),color,seg=seg,emissive=.52));k=[]
+    if eyes:                                                 # the face goes round on her like a hat would, so it's never inside
+        on=lambda x,y,q=1.:(x*r,y*r,math.sqrt(max(0,q*q-x*x-y*y))*r)
+        e=lambda s:group(name+('-one' if s<0 else '-other'),on(s*.36,.03,.985),[ball((r*.07,r*.076,r*.05),(0,0,0),INK,seg=10,rot=(0,s*.36,0))])
+        z=lambda s:group(name+('-shut-one' if s<0 else '-shut-other'),on(s*.36,.0,1.),[path([(q*r,h*r,-abs(q)*r*.25+(.012-s*q*.38)*r) for q,h in((-.12,.045),(-.06,-.01),(0,-.028),(.06,-.01),(.12,.045))],r*.036,r*.036,INK)],scale=(.02,.02,.02))
+        ch=[ball((r*.13,r*.085,r*.03),on(s*.53,-.19,.985),mix(color,'#d8574a',.42),seg=10,rot=(0,s*.56,0),emissive=.4) for s in(-1,1)]
+        k=[group(name+'-face',(0,0,0),[e(-1),e(1),z(-1),z(1)]+ch+[path([on(q,h,1.005) for q,h in((-.075,-.14),(-.035,-.168),(0,-.176),(.035,-.168),(.075,-.14))],r*.03,r*.03,mix(color,INK,.75))])]
+    return b+k
+def look(name,r,x=0,y=0):return mv(name+'-face',None,(-y*.36,x*.5,0))
+def blink(name,a):return [mv(name+q,None,None,(1,max(a,.02),1) if a>.05 else (.02,)*3) for q in('-one','-other')]+[mv(name+q,None,None,(1.02-a,)*3) for q in('-shut-one','-shut-other')]
+def r3(v):return [round(q,3) for q in v]
+def mv(part,pos=None,rot=None,scale=None):return dict(part=part,**({'pos':r3(pos)} if pos else {}),**({'rot':r3(rot)} if rot else {}),**({'scale':r3([scale]*3 if not hasattr(scale,'__len__') else scale)} if scale is not None else {}))
+def K(t,dur,pos,target,fov=46):return dict(at=round(t,2),dur=dur,pos=r3(pos),target=r3(target),fov=fov)
 def star_field(n,seed,box_,size=(.6,1.4),color='#cbbd98'):
     return dict(type='copies',maxBatchTriangles=15000,template=[ball(.035,(0,0,0),color,seg=5,emissive=.75)],instances=None)
 def out(scene,to):json.dump(scene,open(to,'w'),indent=1);print(to,len(json.dumps(scene)))

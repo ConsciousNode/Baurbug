@@ -1,0 +1,476 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-fox-who-carried-the-dark",
+ "title": "The fox who carried the dark",
+ "road": "woods",
+ "place": 2,
+ "length": 396.4,
+ "voice": "the-fox-who-carried-the-dark-voice.mp3",
+ "bed": "the-fox-who-carried-the-dark-bed.mp3",
+ "finds": "acorn",
+ "leaves": {
+  "id": "tin-lantern",
+  "name": "a tin lantern",
+  "look": "a small tin lantern, not lit"
+ },
+ "things": [
+  {
+   "id": "wood",
+   "name": "wood",
+   "look": "wood"
+  },
+  {
+   "id": "fox",
+   "name": "fox",
+   "look": "fox"
+  },
+  {
+   "id": "dusk",
+   "name": "dusk",
+   "look": "dusk"
+  },
+  {
+   "id": "hill",
+   "name": "hill",
+   "look": "hill"
+  },
+  {
+   "id": "ditch",
+   "name": "ditch",
+   "look": "ditch"
+  },
+  {
+   "id": "hedge",
+   "name": "hedge",
+   "look": "hedge"
+  },
+  {
+   "id": "river",
+   "name": "river",
+   "look": "river"
+  },
+  {
+   "id": "owl",
+   "name": "owl",
+   "look": "owl"
+  },
+  {
+   "id": "hedgehog",
+   "name": "hedgehog",
+   "look": "hedgehog"
+  },
+  {
+   "id": "acorn",
+   "name": "acorn",
+   "look": "acorn"
+  },
+  {
+   "id": "sky",
+   "name": "sky",
+   "look": "sky"
+  },
+  {
+   "id": "stars",
+   "name": "stars",
+   "look": "stars"
+  },
+  {
+   "id": "tin-lantern",
+   "name": "a tin lantern",
+   "look": "a small tin lantern, not lit"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 9.41,
+   "words": "There was a fox, who had a very important job.",
+   "thing": "wood",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 11.41,
+   "until": 16.36,
+   "words": "Nobody had given it to him. He'd just noticed that it needed doing.",
+   "thing": "fox",
+   "what": "colour"
+  },
+  {
+   "n": 2,
+   "at": 19.36,
+   "until": 22.63,
+   "words": "Every evening, somebody had to bring the dark.",
+   "thing": "dusk",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 25.03,
+   "until": 27.91,
+   "words": "And as far as he could see, it was him."
+  },
+  {
+   "n": 4,
+   "at": 30.91,
+   "until": 36.01,
+   "words": "He'd worked it out. He'd start at the top of the hill, when the sun was going.",
+   "thing": "hill",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 37.81,
+   "until": 40.58,
+   "words": "And he'd run down through the trees.",
+   "thing": "fox",
+   "what": "do",
+   "do": "run"
+  },
+  {
+   "n": 6,
+   "at": 42.18,
+   "until": 46.91,
+   "words": "And when he looked behind him, there it was. It had followed him down.",
+   "thing": "dusk",
+   "what": "again"
+  },
+  {
+   "n": 7,
+   "at": 49.91,
+   "until": 51.66,
+   "words": "So it was heavy work."
+  },
+  {
+   "n": 8,
+   "at": 53.26,
+   "until": 57.06,
+   "words": "He had to do the oak trees, and he had to do the ditch."
+  },
+  {
+   "n": 9,
+   "at": 58.46,
+   "until": 62.3,
+   "words": "You can't miss the ditch. It fills up from the bottom.",
+   "thing": "ditch",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 64.9,
+   "until": 69.34,
+   "words": "He had to do under the hedge, and he had to do behind the shed.",
+   "thing": "hedge",
+   "what": "colour"
+  },
+  {
+   "n": 11,
+   "at": 71.14,
+   "until": 76.86,
+   "words": "And he had to do the river last, because it hangs on to the light as long as it can.",
+   "thing": "river",
+   "what": "colour"
+  },
+  {
+   "n": 12,
+   "at": 79.86,
+   "until": 83.87,
+   "words": "And then he had to stay up, all night, in case it slipped."
+  },
+  {
+   "n": 13,
+   "at": 86.87,
+   "until": 90.22,
+   "words": "And he never told anybody he was tired.",
+   "thing": "fox",
+   "what": "again"
+  },
+  {
+   "n": 14,
+   "at": 92.02,
+   "until": 95.3,
+   "words": "He thought, if I stop, it won't get dark."
+  },
+  {
+   "n": 15,
+   "at": 96.9,
+   "until": 101.06,
+   "words": "And if it doesn't get dark, nobody'll be able to go to sleep."
+  },
+  {
+   "n": 16,
+   "at": 103.06,
+   "until": 105.15,
+   "words": "And it'll be my fault."
+  },
+  {
+   "n": 17,
+   "at": 109.15,
+   "until": 111.65,
+   "words": "The owl said, you look dreadful.",
+   "thing": "owl",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 113.45,
+   "until": 115.5,
+   "words": "He said, I'm fine."
+  },
+  {
+   "n": 19,
+   "at": 117.9,
+   "until": 122.18,
+   "words": "The hedgehog said, have you thought about having a lie down?",
+   "thing": "hedgehog",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 123.98,
+   "until": 127.38,
+   "words": "He said, I can't. I've got the dark to do."
+  },
+  {
+   "n": 21,
+   "at": 129.78,
+   "until": 137.73,
+   "words": "And the hedgehog looked at him for a long time. Hedgehogs do know things, but they like you to get there by yourself."
+  },
+  {
+   "n": 22,
+   "at": 141.33,
+   "until": 147.46,
+   "words": "And then one evening he got to the top of the hill, and he sat down, just for a second.",
+   "thing": "hill",
+   "what": "again"
+  },
+  {
+   "n": 23,
+   "at": 149.86,
+   "until": 152.99,
+   "words": "He found an acorn, and he looked at that.",
+   "thing": "acorn",
+   "what": "colour"
+  },
+  {
+   "n": 24,
+   "at": 155.39,
+   "until": 159.49,
+   "words": "And the sun was very low, and the grass was still warm."
+  },
+  {
+   "n": 25,
+   "at": 162.49,
+   "until": 165.15,
+   "words": "And he put his chin on his paws.",
+   "thing": "fox",
+   "what": "do",
+   "do": "lie-down"
+  },
+  {
+   "n": 26,
+   "at": 168.15,
+   "until": 169.88,
+   "words": "Just for a second."
+  },
+  {
+   "n": 27,
+   "at": 173.88,
+   "until": 175.53,
+   "words": "And he went to sleep.",
+   "thing": "fox",
+   "what": "do",
+   "do": "sleep"
+  },
+  {
+   "n": 28,
+   "at": 179.93,
+   "until": 182.25,
+   "words": "And the sky went orange.",
+   "thing": "sky",
+   "what": "colour"
+  },
+  {
+   "n": 29,
+   "at": 185.25,
+   "until": 186.79,
+   "words": "And it went pink."
+  },
+  {
+   "n": 30,
+   "at": 189.79,
+   "until": 193.43,
+   "words": "And then it went that blue that hasn't got a name."
+  },
+  {
+   "n": 31,
+   "at": 197.43,
+   "until": 200.19,
+   "words": "And the ditch filled up, from the bottom.",
+   "thing": "ditch",
+   "what": "again"
+  },
+  {
+   "n": 32,
+   "at": 203.59,
+   "until": 208.43,
+   "words": "And it got dark under the hedge. And it got dark behind the shed.",
+   "thing": "hedge",
+   "what": "again"
+  },
+  {
+   "n": 33,
+   "at": 211.43,
+   "until": 217.25,
+   "words": "And the river hung on to the light, as long as it could. And then it let go.",
+   "thing": "river",
+   "what": "again"
+  },
+  {
+   "n": 34,
+   "at": 221.25,
+   "until": 224.86,
+   "words": "And the stars came out, in no particular order.",
+   "thing": "stars",
+   "what": "colour"
+  },
+  {
+   "n": 35,
+   "at": 228.26,
+   "until": 233.17,
+   "words": "And it was a lovely dark. It was one of the best they'd ever had."
+  },
+  {
+   "n": 36,
+   "at": 237.17,
+   "until": 241.5,
+   "words": "And the owl looked down, and saw him, and didn't say a word.",
+   "thing": "owl",
+   "what": "again"
+  },
+  {
+   "n": 37,
+   "at": 244.5,
+   "until": 249.08,
+   "words": "And the hedgehog came all the way up the hill. It took ages.",
+   "thing": "hedgehog",
+   "what": "again"
+  },
+  {
+   "n": 38,
+   "at": 250.88,
+   "until": 254.34,
+   "words": "And it lay down next to him, but not too near."
+  },
+  {
+   "n": 39,
+   "at": 258.34,
+   "until": 262.82,
+   "words": "And in the very middle of the night, the fox opened one eye.",
+   "thing": "fox",
+   "what": "do",
+   "do": "wake-a-bit"
+  },
+  {
+   "n": 40,
+   "at": 265.22,
+   "until": 266.82,
+   "words": "And it was dark."
+  },
+  {
+   "n": 41,
+   "at": 270.22,
+   "until": 271.82,
+   "words": "And he hadn't done it."
+  },
+  {
+   "n": 42,
+   "at": 275.82,
+   "until": 279.25,
+   "words": "And he lay there, and waited to feel terrible."
+  },
+  {
+   "n": 43,
+   "at": 282.25,
+   "until": 283.85,
+   "words": "And it didn't come."
+  },
+  {
+   "n": 44,
+   "at": 287.25,
+   "until": 289.34,
+   "words": "What came was, oh."
+  },
+  {
+   "n": 45,
+   "at": 292.34,
+   "until": 294.05,
+   "words": "It knows the way."
+  },
+  {
+   "n": 46,
+   "at": 298.45,
+   "until": 302.61,
+   "words": "It always did. I was only ever running in front of it."
+  },
+  {
+   "n": 47,
+   "at": 307.21,
+   "until": 311.88,
+   "words": "He could have got up. But there wasn't anything that needed him to.",
+   "thing": "sky",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 315.88,
+   "until": 317.82,
+   "words": "It was all being done.",
+   "thing": "river",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 321.82,
+   "until": 329.06,
+   "words": "There was a little tin lantern, by the path, that nobody had lit. Nobody had needed to.",
+   "thing": "tin-lantern",
+   "what": "leave"
+  },
+  {
+   "n": 50,
+   "at": 333.66,
+   "until": 339.05,
+   "words": "So he put his chin back where it had been. The place was still warm.",
+   "thing": "fox",
+   "what": "do",
+   "do": "sleep"
+  },
+  {
+   "n": 51,
+   "at": 343.65,
+   "until": 345.79,
+   "words": "You can put it down, now."
+  },
+  {
+   "n": 52,
+   "at": 349.79,
+   "until": 351.41,
+   "words": "Whatever it is."
+  },
+  {
+   "n": 53,
+   "at": 356.41,
+   "until": 358.16,
+   "words": "It knows the way."
+  },
+  {
+   "n": 54,
+   "at": 365.16,
+   "until": 368.36,
+   "words": "It's dark, and you didn't have to do a thing."
+  }
+ ]
+}
