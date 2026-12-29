@@ -34,7 +34,7 @@ frogs | Behind the houses, in the wet ground, the frogs have started. | 1.8
 rope-four | The fourth rope's got a knot in it, that nobody can undo. | 1.8
 . | Nobody's tried very hard. It isn't doing any harm. | 2.8
 house-four | It's a big house, the fourth one. There's nine of them in it. | 1.6
-. | And there's a pair of shoes outside for every one. She counts the shoes. | 2.8
+shoes | And there's a pair of shoes outside for every one. She counts the shoes. | 2.8
 . | That's everybody. | 3.4
 rope-five | The last rope is hers. | 1.8
 . | She made this end of it herself. She was very small, and it's a bit lumpy. | 2.4

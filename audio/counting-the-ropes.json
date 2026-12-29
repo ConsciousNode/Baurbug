@@ -85,6 +85,11 @@
    "look": "house four"
   },
   {
+   "id": "shoes",
+   "name": "shoes",
+   "look": "shoes"
+  },
+  {
    "id": "rope-five",
    "name": "rope five",
    "look": "rope five"
@@ -323,7 +328,9 @@
    "n": 30,
    "at": 164.34,
    "until": 168.62,
-   "words": "And there's a pair of shoes outside for every one. She counts the shoes."
+   "words": "And there's a pair of shoes outside for every one. She counts the shoes.",
+   "thing": "shoes",
+   "what": "colour"
   },
   {
    "n": 31,

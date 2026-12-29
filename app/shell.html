@@ -282,7 +282,7 @@
 (() => {
   "use strict";
 
-  const VERSION = "1.4.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
+  const VERSION = "1.5.0"; // 1.0.0 is Neon's, exactly as delivered, in delivery-1/. What we changed, and why: app/CHANGES.md
   const STORAGE_KEY = "baurbug_v1";
   const MAX_TOUCH_VOICES = 4;
   const REST_TIMEOUT_MS = 45000;
@@ -2038,6 +2038,7 @@
   }
   const GATE_REST = 1.1; // a moment to look at what you did
   function wait(dt, pos) {
+    if (gate && gate.tn) gate.tn.ask = 0;
     gate = null;
     if (screenMode !== "story" || !activeStory) return;
     for (const ln of timeline) {
@@ -2140,7 +2141,7 @@
   function lightPart(tn, name) {
     if (!tn.partLit) tn.partLit = new Map();
     tn.partLit.set(name, playClock);
-    playTouchTone("soft", null, isAnyoneSpeaking(getStoryPosition() || 0));
+    playTouchTone("soft", (gate && gate.w.notes && gate.w.notes[gate.w.parts.indexOf(name)]) || null, isAnyoneSpeaking(getStoryPosition() || 0));
   }
   function eachAt(x, y) {
     const left = unlitParts(), name = partAt(gate.tn, x, y, left, 22);
@@ -2337,7 +2338,7 @@
       } else if (ln.what === "dim") {
         // M10: down to <= 25% of lit brightness over 6..10 s (use 8.0 s)
         const dT = smoothstep(0, 8.0, elapsed);
-        tn.dimFactor = lerp(1.0, 0.22, dT);
+        tn.dimFactor = lerp(1.0, tn.def.dimTo ?? 0.22, dT);
         if (dT >= 0.05) {
           if (tn.amount < 1.0) tn.amount = 1.0;
           tn.state = "dimmed";
@@ -2954,7 +2955,9 @@
 
     for (const sn of sceneryNodes) {
       const w = sn.def.with ? storyNodeById.get(sn.def.with) : null;
-      const m = sn.def.attachTo ? (thingWorldMat.get(sn.def.attachTo) || mat4Identity()) : mat4Identity();
+      let m = sn.def.attachTo ? (thingWorldMat.get(sn.def.attachTo) || mat4Identity()) : mat4Identity();
+      // Snow. It falls as far as `height`, and then it's back where it started, so make the same pattern again above itself and nobody'll see
+      if (sn.def.fall && !reducedMotion) { const f = sn.def.fall; m = mat4Compose([Math.sin(t * 0.23) * (f.drift || 0), -((t * (f.speed || 0.3)) % f.height), Math.cos(t * 0.17) * (f.drift || 0)], [0, 0, 0], [1, 1, 1]); }
       for (const sm of sn.subMeshes) {
         let model = m;
         for (const g of sm.groupChain || []) model = mat4Mul(model, mat4Compose(g.curPos, g.curRot, g.curScale));

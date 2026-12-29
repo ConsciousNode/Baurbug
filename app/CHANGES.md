@@ -2,6 +2,18 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.5.0, 29 December 2026
+
+**Two new places.** "The only star" is up the sky steps, and it's mostly dark to begin with. "Counting the ropes" is down on the coast: five floating houses with the tide out, an old woman with a lamp, nine pairs of shoes and nine rungs. You can go straight to either of them.
+
+- `notes` on an `each`: every part can have its own note. The ladder's rungs go up as you do.
+- An `again` line can wait for a touch now, like a `do` line can.
+- `dimTo` on a thing: how low it goes when it's dimmed, if a quarter's too dark for it.
+- `fall` on scenery, for snow. It isn't used yet.
+- "And there's a pair of shoes outside for every one" lights the shoes now. The words are the same.
+
+**Mended:** if you skipped about in a story, something could be left glowing as if it was still asking.
+
 ## 1.4.0, 29 December 2026
 
 **A third story, "Work in the morning".** Kham sent a video of a squirrel being bothered by a bug while it was trying to sleep. This isn't that squirrel, but it's had the same evening. The front of the tree opens on a hinge, there are books and pictures to light one by one, and at the end you put his tail over his head for him.

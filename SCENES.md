@@ -256,6 +256,10 @@ More, from 1.3.0:
 - `also`, on an action: `{ "gate": [ ...targets ] }` moves another thing at the same time. `hop`: how many little steps to take on the way.
 - `litWith`, on a thing: it's coloured in when that other thing is.
 - `crowd`, on a thing: a list of its groups. Touch one, and only that one stirs.
+- `notes`, on an `each`: a list of pitches, 200 to 1500, one for each part. A ladder can go up.
+- `dimTo`, on a thing: how bright it stays when a line dims it. It's 0.22 if you don't say.
+- `fall`, on scenery: `{ "height": 8, "speed": 0.34, "drift": 0.2 }`. It comes down that far and starts again, so make everything in it twice, the second lot `height` above the first.
+- `play` can go on an `again` line as well.
 - `"fixed": true` on a group that never moves: it's baked in with its neighbours, so the phone has less to draw.
 
 `python3 tests/play.py baurbug.html <story>` plays it through with a mouse, and says if there's anything it couldn't do.
