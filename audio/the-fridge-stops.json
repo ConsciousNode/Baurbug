@@ -1,0 +1,489 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-fridge-stops",
+ "title": "The night the fridge stopped",
+ "road": "kevin",
+ "place": 3,
+ "length": 358.1,
+ "voice": "the-fridge-stops-voice.mp3",
+ "bed": "the-fridge-stops-bed.mp3",
+ "finds": "bit-of-wool",
+ "leaves": {
+  "id": "fridge-magnet",
+  "name": "a magnet off the fridge",
+  "look": "a round fridge magnet, the shape of a small moon"
+ },
+ "things": [
+  {
+   "id": "house",
+   "name": "house",
+   "look": "house"
+  },
+  {
+   "id": "kevin",
+   "name": "kevin",
+   "look": "kevin"
+  },
+  {
+   "id": "clock",
+   "name": "clock",
+   "look": "clock"
+  },
+  {
+   "id": "tap",
+   "name": "tap",
+   "look": "tap"
+  },
+  {
+   "id": "fridge",
+   "name": "fridge",
+   "look": "fridge"
+  },
+  {
+   "id": "hat",
+   "name": "hat",
+   "look": "hat"
+  },
+  {
+   "id": "floor",
+   "name": "floor",
+   "look": "floor"
+  },
+  {
+   "id": "light",
+   "name": "light",
+   "look": "light"
+  },
+  {
+   "id": "shelves",
+   "name": "shelves",
+   "look": "shelves"
+  },
+  {
+   "id": "butter",
+   "name": "butter",
+   "look": "butter"
+  },
+  {
+   "id": "beans",
+   "name": "beans",
+   "look": "beans"
+  },
+  {
+   "id": "onion",
+   "name": "onion",
+   "look": "onion"
+  },
+  {
+   "id": "window",
+   "name": "window",
+   "look": "window"
+  },
+  {
+   "id": "wool",
+   "name": "wool",
+   "look": "wool"
+  },
+  {
+   "id": "fridge-magnet",
+   "name": "a magnet off the fridge",
+   "look": "a round fridge magnet, the shape of a small moon"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 7.69,
+   "words": "It was very quiet.",
+   "thing": "house",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 9.89,
+   "until": 11.7,
+   "words": "That was what woke him up."
+  },
+  {
+   "n": 2,
+   "at": 14.3,
+   "until": 16.97,
+   "words": "Kevin lay there and listened to it.",
+   "thing": "kevin",
+   "what": "colour"
+  },
+  {
+   "n": 3,
+   "at": 18.57,
+   "until": 20.21,
+   "words": "There was a lot of it."
+  },
+  {
+   "n": 4,
+   "at": 23.01,
+   "until": 28.09,
+   "words": "The clock was still going. It had got to two. Kevin liked that about it.",
+   "thing": "clock",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 30.69,
+   "until": 34.38,
+   "words": "The tap was still dripping, but only when it remembered.",
+   "thing": "tap",
+   "what": "colour"
+  },
+  {
+   "n": 6,
+   "at": 36.98,
+   "until": 38.53,
+   "words": "It was the fridge.",
+   "thing": "fridge",
+   "what": "colour"
+  },
+  {
+   "n": 7,
+   "at": 40.13,
+   "until": 42.42,
+   "words": "The fridge had stopped humming."
+  },
+  {
+   "n": 8,
+   "at": 45.62,
+   "until": 48.33,
+   "words": "He put his hat on, and went to see.",
+   "thing": "hat",
+   "what": "colour"
+  },
+  {
+   "n": 9,
+   "at": 50.93,
+   "until": 53.4,
+   "words": "The kitchen floor was cold.",
+   "thing": "floor",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 54.6,
+   "until": 60.66,
+   "words": "It was so cold it felt like it was wet, but it wasn't. He checked with both feet."
+  },
+  {
+   "n": 11,
+   "at": 63.46,
+   "until": 65.87,
+   "words": "He stood in front of the fridge.",
+   "thing": "fridge",
+   "what": "again"
+  },
+  {
+   "n": 12,
+   "at": 67.47,
+   "until": 69.97,
+   "words": "The fridge stood in front of him."
+  },
+  {
+   "n": 13,
+   "at": 72.97,
+   "until": 77.04,
+   "words": "He put his head on the door. That's where you listen to a fridge."
+  },
+  {
+   "n": 14,
+   "at": 79.24,
+   "until": 80.75,
+   "words": "It wasn't broken."
+  },
+  {
+   "n": 15,
+   "at": 82.35,
+   "until": 84.51,
+   "words": "It was only having a think."
+  },
+  {
+   "n": 16,
+   "at": 87.71,
+   "until": 90.44,
+   "words": "He opened it, and the light came on.",
+   "thing": "light",
+   "what": "colour"
+  },
+  {
+   "n": 17,
+   "at": 91.84,
+   "until": 93.85,
+   "words": "It was all still in there.",
+   "thing": "shelves",
+   "what": "colour"
+  },
+  {
+   "n": 18,
+   "at": 95.05,
+   "until": 96.65,
+   "words": "There was the butter.",
+   "thing": "butter",
+   "what": "colour"
+  },
+  {
+   "n": 19,
+   "at": 98.05,
+   "until": 103.04,
+   "words": "There was a bowl of beans, with a plate on top, so they wouldn't worry.",
+   "thing": "beans",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 105.24,
+   "until": 107.24,
+   "words": "There was half an onion.",
+   "thing": "onion",
+   "what": "colour"
+  },
+  {
+   "n": 21,
+   "at": 108.84,
+   "until": 114.09,
+   "words": "Somebody else has got the other half. That's how you know you've got a friend."
+  },
+  {
+   "n": 22,
+   "at": 117.29,
+   "until": 120.51,
+   "words": "He shut the door again, and the light went off.",
+   "thing": "light",
+   "what": "dim"
+  },
+  {
+   "n": 23,
+   "at": 122.31,
+   "until": 126.94,
+   "words": "At least, he thinks it did. Nobody's ever been able to find out."
+  },
+  {
+   "n": 24,
+   "at": 130.34,
+   "until": 135.01,
+   "words": "So Kevin sat down on the floor, with his back against the fridge.",
+   "thing": "kevin",
+   "what": "again"
+  },
+  {
+   "n": 25,
+   "at": 137.01,
+   "until": 139.55,
+   "words": "And he thought about how it goes."
+  },
+  {
+   "n": 26,
+   "at": 141.95,
+   "until": 143.25,
+   "words": "And he hummed.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "hum"
+  },
+  {
+   "n": 27,
+   "at": 145.85,
+   "until": 149.95,
+   "words": "He hasn't got any lungs, so nobody knows how he does it."
+  },
+  {
+   "n": 28,
+   "at": 151.95,
+   "until": 157.47,
+   "words": "It wasn't very loud. It was only one note. It wasn't even all of the note."
+  },
+  {
+   "n": 29,
+   "at": 160.47,
+   "until": 162.18,
+   "words": "The clock listened.",
+   "thing": "clock",
+   "what": "again"
+  },
+  {
+   "n": 30,
+   "at": 163.78,
+   "until": 165.83,
+   "words": "The tap forgot to drip.",
+   "thing": "tap",
+   "what": "again"
+  },
+  {
+   "n": 31,
+   "at": 168.63,
+   "until": 172.41,
+   "words": "And after a bit, the fridge thought, I know this one."
+  },
+  {
+   "n": 32,
+   "at": 175.41,
+   "until": 177.22,
+   "words": "And it joined in.",
+   "thing": "fridge",
+   "what": "do",
+   "do": "hum"
+  },
+  {
+   "n": 33,
+   "at": 181.62,
+   "until": 183.92,
+   "words": "They did that for a while."
+  },
+  {
+   "n": 34,
+   "at": 186.32,
+   "until": 193.28,
+   "words": "They weren't in tune. It didn't matter. It was the middle of the night, and there was nobody to mind."
+  },
+  {
+   "n": 35,
+   "at": 196.88,
+   "until": 202.57,
+   "words": "Outside the window, there was the hill. It's always there, now he's noticed it.",
+   "thing": "window",
+   "what": "colour"
+  },
+  {
+   "n": 36,
+   "at": 205.37,
+   "until": 208.4,
+   "words": "He'd still got a bit of wool on his hat.",
+   "thing": "wool",
+   "what": "colour"
+  },
+  {
+   "n": 37,
+   "at": 210.2,
+   "until": 213.64,
+   "words": "It was very warm, for something so small."
+  },
+  {
+   "n": 38,
+   "at": 217.04,
+   "until": 219.51,
+   "words": "Kevin stopped humming, to see.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "stop-humming"
+  },
+  {
+   "n": 39,
+   "at": 222.91,
+   "until": 225.15,
+   "words": "And the fridge carried on."
+  },
+  {
+   "n": 40,
+   "at": 229.15,
+   "until": 233.95,
+   "words": "It didn't need him to do it. It had only needed somebody to start."
+  },
+  {
+   "n": 41,
+   "at": 237.95,
+   "until": 242.01,
+   "words": "A fridge is warm at the back. People don't know that.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "lean"
+  },
+  {
+   "n": 42,
+   "at": 244.21,
+   "until": 249.6,
+   "words": "All the cold's on the inside, so the warm has got to go somewhere."
+  },
+  {
+   "n": 43,
+   "at": 252.0,
+   "until": 254.88,
+   "words": "It goes to whoever's sitting there."
+  },
+  {
+   "n": 44,
+   "at": 258.88,
+   "until": 262.81,
+   "words": "It was still two o'clock. It might've been a different one.",
+   "thing": "clock",
+   "what": "dim"
+  },
+  {
+   "n": 45,
+   "at": 266.41,
+   "until": 268.31,
+   "words": "He shut the one eye.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-one-eye"
+  },
+  {
+   "n": 46,
+   "at": 272.31,
+   "until": 273.99,
+   "words": "And he shut the other.",
+   "thing": "kevin",
+   "what": "do",
+   "do": "shut-other-eye"
+  },
+  {
+   "n": 47,
+   "at": 278.99,
+   "until": 281.04,
+   "words": "The hill went to sleep.",
+   "thing": "window",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 284.44,
+   "until": 288.79,
+   "words": "The floor wasn't cold any more. Or he'd stopped asking it.",
+   "thing": "floor",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 293.39,
+   "until": 297.4,
+   "words": "In the morning, there'll be a little round moon in his hand.",
+   "thing": "fridge-magnet",
+   "what": "leave"
+  },
+  {
+   "n": 50,
+   "at": 299.4,
+   "until": 302.92,
+   "words": "It's off the fridge. It wanted him to have it."
+  },
+  {
+   "n": 51,
+   "at": 307.92,
+   "until": 310.48,
+   "words": "You can stop listening, now."
+  },
+  {
+   "n": 52,
+   "at": 313.08,
+   "until": 314.41,
+   "words": "It's got it."
+  },
+  {
+   "n": 53,
+   "at": 320.41,
+   "until": 321.73,
+   "words": "It's humming."
+  },
+  {
+   "n": 54,
+   "at": 328.73,
+   "until": 330.05,
+   "words": "It's humming."
+  }
+ ]
+}

@@ -4,7 +4,7 @@
 
 Bedtime stories you colour in, in one HTML file, with no account, no adverts, no internet, and nothing that counts how many nights you've done. There are small things to do, and it waits while you do them. If you stop, it works out that you've nodded off, and carries on by itself. If you fall asleep, you've won.
 
-**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Five of the stories are in it, and the others need their places building.
+**[Open it here](https://consciousnode.github.io/Baurbug/baurbug.html)**, or download `baurbug.html` and keep it. It's one file, and it works with no internet. Six of the stories are in it, and the others need their places building.
 
 The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md) and kept as it came in [`delivery-1/`](delivery-1). What we've mended since is in [`app/CHANGES.md`](app/CHANGES.md).
 
@@ -14,7 +14,7 @@ The engine's by Gemini Neon, built in one go from [`spec/SPEC.md`](spec/SPEC.md)
 |---|---|---|
 | [Kevin counts sheep](audio/kevin-counts-sheep-listen.mp3) | kevin 1 | George |
 | [Taking the bell back](audio/taking-the-bell-back-listen.mp3) | kevin 2 | George |
-| The night the fridge stopped | kevin 3 | George |
+| [The night the fridge stopped](audio/the-fridge-stops-listen.mp3) | kevin 3 | George |
 | [Counting the ropes](audio/counting-the-ropes-listen.mp3) | coast 1 | Emma |
 | The bath that went to sea | coast 2 | Emma |
 | [A plate left out](audio/a-plate-left-out-listen.mp3) | snow 1 | George |
