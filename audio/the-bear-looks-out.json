@@ -1,0 +1,508 @@
+{
+ "format": "bedtime-story/1",
+ "id": "the-bear-looks-out",
+ "title": "The bear looks out",
+ "road": "snow",
+ "place": 2,
+ "length": 388.7,
+ "voice": "the-bear-looks-out-voice.mp3",
+ "bed": "the-bear-looks-out-bed.mp3",
+ "finds": "wooden-spoon",
+ "leaves": {
+  "id": "blue-button",
+  "name": "a blue button",
+  "look": "a big blue coat button, with a bit of thread still in it"
+ },
+ "things": [
+  {
+   "id": "hill",
+   "name": "hill",
+   "look": "hill"
+  },
+  {
+   "id": "hole",
+   "name": "hole",
+   "look": "hole"
+  },
+  {
+   "id": "breath",
+   "name": "breath",
+   "look": "breath"
+  },
+  {
+   "id": "den",
+   "name": "den",
+   "look": "den"
+  },
+  {
+   "id": "leaves",
+   "name": "leaves",
+   "look": "leaves"
+  },
+  {
+   "id": "spoon",
+   "name": "spoon",
+   "look": "spoon"
+  },
+  {
+   "id": "bear",
+   "name": "bear",
+   "look": "bear"
+  },
+  {
+   "id": "sky",
+   "name": "sky",
+   "look": "sky"
+  },
+  {
+   "id": "valley",
+   "name": "valley",
+   "look": "valley"
+  },
+  {
+   "id": "village",
+   "name": "village",
+   "look": "village"
+  },
+  {
+   "id": "porch",
+   "name": "porch",
+   "look": "porch"
+  },
+  {
+   "id": "river",
+   "name": "river",
+   "look": "river"
+  },
+  {
+   "id": "fish",
+   "name": "fish",
+   "look": "fish"
+  },
+  {
+   "id": "bird",
+   "name": "bird",
+   "look": "bird"
+  },
+  {
+   "id": "snowflake",
+   "name": "snowflake",
+   "look": "snowflake"
+  },
+  {
+   "id": "snow",
+   "name": "snow",
+   "look": "snow"
+  },
+  {
+   "id": "blue-button",
+   "name": "a blue button",
+   "look": "a big blue coat button, with a bit of thread still in it"
+  }
+ ],
+ "lines": [
+  {
+   "n": 0,
+   "at": 6.0,
+   "until": 10.57,
+   "words": "There's a place on the hill where the snow's a slightly different shape.",
+   "thing": "hill",
+   "what": "colour"
+  },
+  {
+   "n": 1,
+   "at": 12.57,
+   "until": 13.95,
+   "words": "That's the bear."
+  },
+  {
+   "n": 2,
+   "at": 16.95,
+   "until": 22.54,
+   "words": "You can't see him. He's underneath. He's been in there since the leaves came down."
+  },
+  {
+   "n": 3,
+   "at": 25.34,
+   "until": 29.95,
+   "words": "There's just one small hole in the snow, about as big as a cup.",
+   "thing": "hole",
+   "what": "colour"
+  },
+  {
+   "n": 4,
+   "at": 31.75,
+   "until": 35.65,
+   "words": "And every now and again, a bit of warm comes out of it.",
+   "thing": "breath",
+   "what": "colour"
+  },
+  {
+   "n": 5,
+   "at": 39.05,
+   "until": 39.95,
+   "words": "In."
+  },
+  {
+   "n": 6,
+   "at": 42.95,
+   "until": 44.17,
+   "words": "And out."
+  },
+  {
+   "n": 7,
+   "at": 47.97,
+   "until": 50.65,
+   "words": "It's not a bad place, inside.",
+   "thing": "den",
+   "what": "colour"
+  },
+  {
+   "n": 8,
+   "at": 52.05,
+   "until": 55.4,
+   "words": "It's exactly the same size as a bear."
+  },
+  {
+   "n": 9,
+   "at": 57.4,
+   "until": 60.99,
+   "words": "He's got leaves, and he's got a bit of an old rug.",
+   "thing": "leaves",
+   "what": "colour"
+  },
+  {
+   "n": 10,
+   "at": 62.79,
+   "until": 65.84,
+   "words": "And he's got a wooden spoon, that he found.",
+   "thing": "spoon",
+   "what": "colour"
+  },
+  {
+   "n": 11,
+   "at": 67.44,
+   "until": 71.66,
+   "words": "It still smells a bit of beans. He's got his nose on it."
+  },
+  {
+   "n": 12,
+   "at": 75.06,
+   "until": 79.93,
+   "words": "And then, one day, right in the middle of the winter, the bear woke up.",
+   "thing": "bear",
+   "what": "colour"
+  },
+  {
+   "n": 13,
+   "at": 82.93,
+   "until": 84.55,
+   "words": "He didn't mean to."
+  },
+  {
+   "n": 14,
+   "at": 86.35,
+   "until": 90.1,
+   "words": "It was only half of him. It was mostly the ears."
+  },
+  {
+   "n": 15,
+   "at": 93.1,
+   "until": 95.17,
+   "words": "He thought, is it time?"
+  },
+  {
+   "n": 16,
+   "at": 97.77,
+   "until": 102.27,
+   "words": "You can't tell, from the inside. That's the trouble with inside."
+  },
+  {
+   "n": 17,
+   "at": 105.27,
+   "until": 108.77,
+   "words": "So he put his nose up to the hole, and he pushed.",
+   "thing": "bear",
+   "what": "do",
+   "do": "push"
+  },
+  {
+   "n": 18,
+   "at": 111.57,
+   "until": 113.81,
+   "words": "And the snow went, flump.",
+   "thing": "hole",
+   "what": "do",
+   "do": "open"
+  },
+  {
+   "n": 19,
+   "at": 116.81,
+   "until": 118.79,
+   "words": "And there was the sky.",
+   "thing": "sky",
+   "what": "colour"
+  },
+  {
+   "n": 20,
+   "at": 121.19,
+   "until": 126.68,
+   "words": "It was grey, and it was pink at the bottom. It hadn't quite made its mind up."
+  },
+  {
+   "n": 21,
+   "at": 129.68,
+   "until": 134.93,
+   "words": "And there was the whole valley. It was all still there. He was glad about that.",
+   "thing": "valley",
+   "what": "colour"
+  },
+  {
+   "n": 22,
+   "at": 137.93,
+   "until": 141.7,
+   "words": "There were the houses, with their smoke going straight up.",
+   "thing": "village",
+   "what": "colour"
+  },
+  {
+   "n": 23,
+   "at": 143.5,
+   "until": 148.37,
+   "words": "One of them had got its light on, in the daytime. He knew that one.",
+   "thing": "porch",
+   "what": "colour"
+  },
+  {
+   "n": 24,
+   "at": 151.57,
+   "until": 154.36,
+   "words": "There was the river. It had got a lid on.",
+   "thing": "river",
+   "what": "colour"
+  },
+  {
+   "n": 25,
+   "at": 155.96,
+   "until": 161.1,
+   "words": "And the fish were under it, going very slowly, and thinking about nothing.",
+   "thing": "fish",
+   "what": "colour"
+  },
+  {
+   "n": 26,
+   "at": 163.3,
+   "until": 165.93,
+   "words": "He thought about the fish for a bit."
+  },
+  {
+   "n": 27,
+   "at": 169.33,
+   "until": 172.12,
+   "words": "There was one bird, on one tree.",
+   "thing": "bird",
+   "what": "colour"
+  },
+  {
+   "n": 28,
+   "at": 173.92,
+   "until": 177.03,
+   "words": "It looked at the bear. The bear looked at it."
+  },
+  {
+   "n": 29,
+   "at": 179.03,
+   "until": 182.96,
+   "words": "Neither of them had got anything they needed to say."
+  },
+  {
+   "n": 30,
+   "at": 186.36,
+   "until": 192.1,
+   "words": "And then a single bit of snow came down, and it landed on the end of his nose.",
+   "thing": "snowflake",
+   "what": "colour"
+  },
+  {
+   "n": 31,
+   "at": 194.5,
+   "until": 195.91,
+   "words": "It sat there."
+  },
+  {
+   "n": 32,
+   "at": 197.91,
+   "until": 201.7,
+   "words": "It was a very good one. It'd got all its corners."
+  },
+  {
+   "n": 33,
+   "at": 204.7,
+   "until": 206.94,
+   "words": "And it didn't melt straight away."
+  },
+  {
+   "n": 34,
+   "at": 209.74,
+   "until": 212.11,
+   "words": "And the bear thought, ah."
+  },
+  {
+   "n": 35,
+   "at": 214.51,
+   "until": 216.09,
+   "words": "It's not time."
+  },
+  {
+   "n": 36,
+   "at": 219.49,
+   "until": 222.88,
+   "words": "It's nobody's fault. It just isn't, yet."
+  },
+  {
+   "n": 37,
+   "at": 225.28,
+   "until": 228.12,
+   "words": "And do you know, there's nothing nicer."
+  },
+  {
+   "n": 38,
+   "at": 229.92,
+   "until": 234.72,
+   "words": "To wake up, and have a look, and find out there's still lots left."
+  },
+  {
+   "n": 39,
+   "at": 238.72,
+   "until": 243.26,
+   "words": "So he went back in, backwards. It's the only way to do it.",
+   "thing": "bear",
+   "what": "do",
+   "do": "back-in"
+  },
+  {
+   "n": 40,
+   "at": 245.86,
+   "until": 248.23,
+   "words": "The leaves had kept his place.",
+   "thing": "leaves",
+   "what": "again"
+  },
+  {
+   "n": 41,
+   "at": 250.23,
+   "until": 251.85,
+   "words": "They were still warm."
+  },
+  {
+   "n": 42,
+   "at": 255.25,
+   "until": 257.05,
+   "words": "He went round once.",
+   "thing": "bear",
+   "what": "do",
+   "do": "curl"
+  },
+  {
+   "n": 43,
+   "at": 259.45,
+   "until": 261.56,
+   "words": "And he went round the other way."
+  },
+  {
+   "n": 44,
+   "at": 264.36,
+   "until": 270.35,
+   "words": "And he let go of himself, all in one go, like a big coat coming off a hook."
+  },
+  {
+   "n": 45,
+   "at": 274.35,
+   "until": 276.83,
+   "words": "And it started to snow again.",
+   "thing": "snow",
+   "what": "colour"
+  },
+  {
+   "n": 46,
+   "at": 279.23,
+   "until": 284.73,
+   "words": "And it filled in the hole, very nearly. It left him the bit he needed.",
+   "thing": "hole",
+   "what": "do",
+   "do": "close"
+  },
+  {
+   "n": 47,
+   "at": 288.73,
+   "until": 291.25,
+   "words": "The smoke went on going up.",
+   "thing": "village",
+   "what": "dim"
+  },
+  {
+   "n": 48,
+   "at": 294.65,
+   "until": 298.81,
+   "words": "The sky made its mind up. It was going to be night.",
+   "thing": "sky",
+   "what": "dim"
+  },
+  {
+   "n": 49,
+   "at": 302.81,
+   "until": 305.07,
+   "words": "The bird put its head away.",
+   "thing": "bird",
+   "what": "dim"
+  },
+  {
+   "n": 50,
+   "at": 309.07,
+   "until": 317.45,
+   "words": "There's a blue button, out there on the snow. He's no idea where it's come from. He'll wonder about it in the spring.",
+   "thing": "blue-button",
+   "what": "leave"
+  },
+  {
+   "n": 51,
+   "at": 322.05,
+   "until": 326.06,
+   "words": "And down in the valley, that one little light's still on.",
+   "thing": "porch",
+   "what": "again"
+  },
+  {
+   "n": 52,
+   "at": 330.06,
+   "until": 331.05,
+   "words": "In.",
+   "thing": "breath",
+   "what": "again"
+  },
+  {
+   "n": 53,
+   "at": 336.05,
+   "until": 337.41,
+   "words": "And out."
+  },
+  {
+   "n": 54,
+   "at": 343.41,
+   "until": 345.31,
+   "words": "There's lots left."
+  },
+  {
+   "n": 55,
+   "at": 351.31,
+   "until": 352.29,
+   "words": "In."
+  },
+  {
+   "n": 56,
+   "at": 359.29,
+   "until": 360.66,
+   "words": "And out."
+  }
+ ]
+}

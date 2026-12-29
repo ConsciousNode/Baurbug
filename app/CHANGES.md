@@ -2,6 +2,13 @@
 
 `delivery-1/` is Neon's 1.0.0, exactly as it came. `app/shell.html` is the same engine with these mended, and no story in it. `app/build.py` puts the stories in.
 
+## 1.9.0, 29 December 2026
+
+**The snow.** That's all of the island.
+
+- **"A plate left out."** A road, a house at the end of it, and a plate. It comes out of Rasputane, which is SD Pixie Rapp's holiday, and it's here because she said yes.
+- **"The bear looks out."** Half a hill, with a bear in it. He can see the house from there.
+
 ## 1.8.0, 29 December 2026
 
 Five more places. That's nearly all of the island.
